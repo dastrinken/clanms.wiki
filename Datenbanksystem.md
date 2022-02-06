@@ -17,3 +17,4 @@ Im folgenden Abschnitt wird genauer auf die zum Zeitpunkt der Entwicklung verwen
 * Apache2 Webserver 2.4.41 (Ubuntu) oder vergleichbar
 ## Datenbankmodell
 Das Datenbankmodell soll alle Bauteile der Software und deren Beziehung zueinander aus Sicht der Datenbank abbilden.
+![Datenbankmodell](http://87.106.169.186/images/datenbankmodellClanMS.png)
