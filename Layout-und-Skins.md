@@ -1,0 +1,1 @@
+Hier folgen technische Beschreibungen des Layouts und der vorgefertigten Skins.
