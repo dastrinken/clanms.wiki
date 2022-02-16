@@ -28,6 +28,10 @@ Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei
 | Datenbank                   | Datenbanksystem zur Verwaltung von Nutzer- und Systemdaten.                                                                                                         |
 | Bootstrap                   | Liefert Designinformationen, Layout und JavaScript-Komponenten.                                                                                                     |
 
+# Lösungsstrategie
+
+TODO: Abschnitt ausfüllen!
+
 # Module / Teilsysteme
 ## Benutzerkonto: Registrieren und Login
 ### Anforderungen
