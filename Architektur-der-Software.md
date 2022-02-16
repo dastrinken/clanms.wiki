@@ -17,16 +17,18 @@ Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei
 
 ## Systemkontext - Fachlich und Technisch
 
-![ClanMS - UML Systemkontext](http://87.106.169.186/images/ClanMS-Systemkontext_1.jpg)
+![ClanMS - UML Systemkontext](http://87.106.169.186/images/ClanMS-Systemkontext_2.jpg)
 
 - TODO: Diagramm tabellarisch beschreiben
 
-| Akteur / System | Beschreibung Interaktion / Beziehung |
-|-----------------|--------------------------------------|
-|                 |                                      |
-|                 |                                      |
-|                 |                                      |
-|                 |                                      |
+| Bezeichnung Akteur / System |                                                                             Beschreibung                                                                            |
+|:---------------------------:|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+| Besucher                    | Besucher fordert Homepage an und bekommt diese vom System geliefert.                                                                                                |
+| Admin                       | Administratoren haben die Möglichkeit Änderungen am laufenden System vorzunehmen. Beispiel: Änderungen am Design, Module hinzufügen/entfernen, Datenbank verwalten. |
+| Admin-GUI                   | Schnittstelle zwischen Administrator und System                                                                                                                     |
+| Homepage                    | System bestehend aus einzelnen Teilmodulen.                                                                                                                         |
+| Datenbank                   | Datenbanksystem zur Verwaltung von Nutzer- und Systemdaten.                                                                                                         |
+| Bootstrap                   | Liefert Designinformationen, Layout und JavaScript-Komponenten.                                                                                                     |
 
 # Module / Teilsysteme
 ## Benutzerkonto: Registrieren und Login
