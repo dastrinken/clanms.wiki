@@ -34,7 +34,9 @@ TODO: Abschnitt ausfüllen!
 
 # Bausteinsicht - Module / Teilsysteme
 ## Homepage
-TODO: Homepage
+![UML - Use Case Homepage](http://87.106.169.186/images/ClanMS-Use%20Case%20Homepage.jpg)
+
+
 
 ## Benutzerkonto: Registrieren und Login
 ### Anforderungen
