@@ -36,6 +36,19 @@ TODO: Abschnitt ausfüllen!
 ## Homepage
 ![UML - Use Case Homepage](http://87.106.169.186/images/ClanMS-Use%20Case%20Homepage.jpg)
 
+| **Bezeichnung Akteur - Beziehung** |                                               **Beschreibung**                                               |
+|:----------------------------------:|:------------------------------------------------------------------------------------------------------------:|
+| Besucher - Registrieren            | Nutzer hat die Möglichkeit sich zu registrieren.                                                             |
+| Besucher - Einloggen               | Nutzer kann sich mit Name und Passwort anmelden.                                                             |
+| Besucher - Anmeldung Kalenderevent | Nutzer kann sich für ein Event im Kalender anmelden, vorheriges Einloggen notwendig (include).               |
+| Anmeldung - Kalender               | Anmeldung für ein Kalenderevent erweitert den Kalender um den Punkt "Anmeldung".                             |
+| Besucher - Inhalt                  | Nutzer kann Inhalte der Seite betrachten.                                                                    |
+| Besucher - Kommentare              | Je nach Inhalt (extends Inhalt) können Kommentare verfasst werden, vorheriges Einloggen notwendig (include). |
+| Besucher - Design                  | Nutzer kann zwischen angebotenen Designs wählen.                                                             |
+| Admin - Design                     | Admin kann Designs zur Verfügung stellen / vorschreiben und bearbeiten.                                      |
+| Admin - Kalender                   | Admin kann den Kalender zur Verfügung stellen und Verwalten.                                                 |
+| Admin - Kommentare                 | Admin kann Kommentare verfassen und verwalten (freischalten, löschen usw.)                                   |
+| Admin - Inhalt                     | Admin kann Inhalte verfassen und bereitstellen.                                                              |
 
 
 ## Benutzerkonto: Registrieren und Login
