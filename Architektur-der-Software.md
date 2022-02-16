@@ -12,7 +12,7 @@ Folgende in der Projektfindungsphase formulierte Randbedingungen waren entscheid
 2. Das System soll auf jedem herkömmlichen Webserver möglichst effizient laufen
 3. Layout und Design sollen jederzeit anpassbar sein
 
-# Module
+# Module / Teilsysteme
 ## Benutzerkonto: Registrieren und Login
 ### Anforderungen
 Als Anforderung wurden folgende Userstories ermittelt:
