@@ -2,11 +2,11 @@
 ClanMS ist ein Content-Management-System für Spielergemeinschaften jeglicher Art. 
 Nachfolgendes Dokument soll einen Überblick über das gesamte System und auch jedes individuelle Modul bieten.
 
-#Anforderungen und Ziele
+# Anforderungen und Ziele
 Auf Grund der agilen Vorgehensweise des Teams werden Anforderungen meist als User Stories formuliert und in dieses Dokument übernommen.
 Ziel des Systems ist es, der Spielergemeinschaft die Möglichkeit zu bieten eine Internetpräsenz nach heutigen Standards aufzubauen und zu verwalten. Das System kann auch als kontextunabhängiges CMS genutzt werden.
 
-#Randbedingungen
+# Randbedingungen
 Folgende in der Projektfindungsphase formulierte Randbedingungen waren entscheident:
 1. Das System soll so einfach wie möglich aufzusetzen und zu bedienen sein (Verwendung von robusten und bewährten Technologien)
 2. Das System soll auf jedem herkömmlichen Webserver möglichst effizient laufen
