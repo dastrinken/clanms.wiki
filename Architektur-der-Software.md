@@ -1,9 +1,16 @@
-# Inhalt
-Auf dieser Seite wird beschrieben welche Technologien zum Einsatz kommen und wie welche Komponenten der Software in Verbindung stehen. Ziel ist es, erst einen Überblick über das gesamte System zu geben und anschließend jedes Teilmodul genauer zu beschreiben (Top-Down).
+# Überblick und Beschreibung
+ClanMS ist ein Content-Management-System für Spielergemeinschaften jeglicher Art. 
+Nachfolgendes Dokument soll einen Überblick über das gesamte System und auch jedes individuelle Modul bieten.
 
-# Genereller Überblick über das System
+#Anforderungen und Ziele
+Auf Grund der agilen Vorgehensweise des Teams werden Anforderungen meist als User Stories formuliert und in dieses Dokument übernommen.
+Ziel des Systems ist es, der Spielergemeinschaft die Möglichkeit zu bieten eine Internetpräsenz nach heutigen Standards aufzubauen und zu verwalten. Das System kann auch als kontextunabhängiges CMS genutzt werden.
 
-TODO: Wiki schreiben.
+#Randbedingungen
+Folgende in der Projektfindungsphase formulierte Randbedingungen waren entscheident:
+1. Das System soll so einfach wie möglich aufzusetzen und zu bedienen sein (Verwendung von robusten und bewährten Technologien)
+2. Das System soll auf jedem herkömmlichen Webserver möglichst effizient laufen
+3. Layout und Design sollen jederzeit anpassbar sein
 
 # Module
 ## Benutzerkonto: Registrieren und Login
