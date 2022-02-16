@@ -12,6 +12,17 @@ Folgende in der Projektfindungsphase formulierte Randbedingungen waren entscheid
 2. Das System soll auf jedem herkömmlichen Webserver möglichst effizient laufen
 3. Layout und Design sollen jederzeit anpassbar sein
 
+# Kontextabgrenzungen
+Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei sowohl der fachliche (Benutzer / Akteure) als auch der technische Kontext (Systeme / Schnittstellen).
+
+## Fachlicher Kontext
+
+![UML Diagramm - Systemkontext](http://87.106.169.186/images/ClanMS-Systemkontext.jpg)
+
+## Technischer Kontext
+
+TODO: Beschreibung und Modell
+
 # Module / Teilsysteme
 ## Benutzerkonto: Registrieren und Login
 ### Anforderungen
