@@ -32,7 +32,10 @@ Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei
 
 TODO: Abschnitt ausfüllen!
 
-# Module / Teilsysteme
+# Bausteinsicht - Module / Teilsysteme
+## Homepage
+TODO: Homepage
+
 ## Benutzerkonto: Registrieren und Login
 ### Anforderungen
 Als Anforderung wurden folgende Userstories ermittelt:
