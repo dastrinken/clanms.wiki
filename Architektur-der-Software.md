@@ -15,13 +15,11 @@ Folgende in der Projektfindungsphase formulierte Randbedingungen waren entscheid
 # Kontextabgrenzungen
 Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei sowohl der fachliche (Benutzer / Akteure) als auch der technische Kontext (Systeme / Schnittstellen).
 
-## Fachlicher Kontext
+## Systemkontext - Fachlich und Technisch
 
 ![ClanMS - UML Systemkontext](http://87.106.169.186/images/ClanMS-Systemkontext_1.jpg)
 
-## Technischer Kontext
-
-TODO: Beschreibung und Modell
+- TODO: Diagramm tabellarisch beschreiben
 
 # Module / Teilsysteme
 ## Benutzerkonto: Registrieren und Login
