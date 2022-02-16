@@ -17,7 +17,7 @@ Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei
 
 ## Fachlicher Kontext
 
-![ClanMS - UML Systemkontext](http://87.106.169.186/images/ClanMS-Systemkontext.jpg)
+![ClanMS - UML Systemkontext](http://87.106.169.186/images/ClanMS-Systemkontext_1.jpg)
 
 ## Technischer Kontext
 
