@@ -7,3 +7,4 @@ TODO: Wiki schreiben.
 
 # Module
 ## Benutzerkonto: Registrieren und Login
+![UML - Aktivitätsdiagramm Login und Registrieren](http://87.106.169.186/images/ClanMS-UML%20-%20Login.jpg)
