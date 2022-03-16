@@ -1,0 +1,1 @@
+Hier finden sie die Bedeutung von wichtigen Begriffen und fachlichen Abkürzungen.
