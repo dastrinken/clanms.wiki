@@ -1,1 +1,2 @@
-Ziel des Projektes ist die Entwicklung eines benutzerfreundlichen und leicht bedienbaren Content Management Systems, welches sich spezifisch an Spielergemeinschaften richtet. Das System dient dazu mehreren Spielern einen gemeinsamen digitalen Raum zu bieten, wo sie sich mit Community Teilnehmer austauschen können, ihre Erfolge und Erlebnisse teilen, und gemeinsame Ereignisse festlegen können.
+Ziel des Projektes ist die Entwicklung eines benutzerfreundlichen und leicht bedienbaren Content Management Systems, welches sich spezifisch an Spielergemeinschaften richtet. 
+
