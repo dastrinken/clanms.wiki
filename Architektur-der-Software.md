@@ -41,7 +41,9 @@ Nachfolgendes Dokument soll einen Überblick über das gesamte System und auch j
 
 ### 2.1 Technische Randbedingungen
 
-------- Formatierung fehlt!!
+
+
+**--------------------------------- Formatierung fehlt!!**
 
 2.1 Technische Randbedingungen 
 Randbedingungen - Erläuterungen, Hintergrund
@@ -91,7 +93,7 @@ Architekturdokumentation Gliederung nach dem deutschen arc-42 Template in der Ve
 
 Kodierrichtlinien für Php, Javascript
 
----------------------
+**--------------------------------- Formatierung fehlt!!**
 
 
 
