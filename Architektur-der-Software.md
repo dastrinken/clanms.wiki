@@ -36,12 +36,64 @@ Nachfolgendes Dokument soll einen Überblick über das gesamte System und auch j
 | THM | Möchte eine eigenständig entwickelte Software eines Teams aus Studenten, um ihren Lernerfolg zu beurteilen und benoten. |
 | Potentielle Nutzer | Sind Interessenten, die selbst eine Spielergemeinschaft gründen möchten und dafür eine Webseite mit Admin Bereich ohne Entwicklungskenntnissen erstellen wollen. Nutzer die einer bereits vorhandenen Spielergemeinschaft beitreten möchten und Besucher, die sich für Spielergemeinschaften interessieren, aber nicht (oder noch nicht) beitreten möchten. |
 
-Auf Grund der agilen Vorgehensweise des Teams werden Anforderungen meist als User Stories formuliert und in dieses Dokument übernommen.
-
 
 ## 2. Randbedingungen
 
 ### 2.1 Technische Randbedingungen
+
+------- Formatierung fehlt!!
+
+2.1 Technische Randbedingungen 
+Randbedingungen - Erläuterungen, Hintergrund
+
+Moderate und unterschiedliche Hardware Ausstattung:
+Das Team besitzt unterschiedliche Geräte (PC’s und Laptops), auf denen Clan MS entwickelt wird 
+
+Unterschiedliche Betriebssoftware:
+Die Teammitglieder arbeiten mit unterschiedlicher Betriebssoftware, von Linux über Windows bis hin zu macOS.
+
+Implementierung in php und Javascript:
+Für die Webseite werden neben HTML und CSS hauptsächlich php in der Version 7.0 und, wo benötigt, Javascript eingesetzt.
+
+Bootstrap:
+Um sich viel Arbeit für das Design zu sparen, hat sich das Team für die Nutzung von Bootstrap entschieden 
+
+2.2 Organisatorische Randbedingungen
+
+Team:
+- Armin Prinz
+- Silas Waldschmidt
+- Irina Imranov
+- Sven Kwiatkowski
+- Rayan Ahmed Bhatti
+- Angela Rutkowski 
+
+Zeitplan:
+Ideenerstellung sowie Teamentscheidung für das Projekt Clan MS im Dezember 2021, Rücksprache mit Carsten Lucke, sowie Prototypen des Designs Ende Januar, erster Sprint Anfang Februar, erster Prototyp für die Installation Ende Februar, fertiger Kalender und GUI für den Adminbereich im März, Projektabgabe geplant für den 17.04.2022
+
+Vorgehensmodell:
+(Auf Grund der agilen Vorgehensweise des Teams werden Anforderungen meist als User Stories formuliert und in dieses Dokument übernommen.)
+Agile Entwicklung nach dem Scrum Modell, beginnend mit einem Brainstorming der Teammitglieder, Erstellung der Anforderungen in Form von User Stories und herunter brechen von Teilaufgaben in 2-wöchentlichen Sprints. Am Ende jedes Sprints folgt ein Sprint Review und Sprint Backlog. Zur Dokumentation kommt die arc42 Vorlage inklusive Gliederung zum Einsatz
+
+Entwicklungswerkzeuge:
+Datenaustausch über Github bzw. Github Desktop, Implementierung in Visual Studio Code, Design unter Hinzunahme von Bootstrap.
+
+Testwerkzeuge und Prozesse:
+Zum Testen werden die Seiteninhalte mit unterschiedlichen Browsern und unterschiedlichen Endgeräten manuell aufgerufen, die Admin-Gui getestet..
+
+Veröffentlichung als Open Source:
+Die Software wird Interessenten online als open Source zum Download zur Verfügung gestellt, gehostet über GitHub. http://…. 
+
+2.3 Konventionen 
+
+Konvention - Erläuterung, Hintergrund
+Architekturdokumentation Gliederung nach dem deutschen arc-42 Template in der Version 6.0
+
+Kodierrichtlinien für Php, Javascript
+
+---------------------
+
+
 
 
 Folgende in der Projektfindungsphase formulierte Randbedingungen waren entscheident:
