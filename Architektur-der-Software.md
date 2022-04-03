@@ -9,7 +9,7 @@ Nachfolgendes Dokument soll einen Überblick über das gesamte System und auch j
 **Was ist Clan MS?**
 - Clan MS ist ein Content Management System zur gemeinschaftlichen Erstellung, Bearbeitung, Organisation und Darstellung digitaler Inhalte auf einer Webseite im Interesse von Spielergemeinschaften wie Clans und Gilden.
 - Es bietet die Möglichkeit, unterschiedlichen Webseitenbesuchern und Nutzern unterschiedliche Rollen und Verantwortungen zu vergeben.
-- Ziel des Systems ist es, der Spielergemeinschaft die Möglichkeit zu bieten eine Internetpräsenz nach heutigen Standards aufzubauen und zu verwalten.
+- Ziel des Systems ist es, der Spielergemeinschaft die Möglichkeit zu bieten, eine Internetpräsenz nach heutigen Standards aufzubauen und zu verwalten.
 - Das System kann auch als kontextunabhängiges CMS genutzt werden.
 
 **Wesentliche Features:**
