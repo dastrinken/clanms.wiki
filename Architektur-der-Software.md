@@ -2,11 +2,48 @@
 ClanMS ist ein Content-Management-System für Spielergemeinschaften jeglicher Art. 
 Nachfolgendes Dokument soll einen Überblick über das gesamte System und auch jedes individuelle Modul bieten.
 
-# Anforderungen und Ziele
-Auf Grund der agilen Vorgehensweise des Teams werden Anforderungen meist als User Stories formuliert und in dieses Dokument übernommen.
-Ziel des Systems ist es, der Spielergemeinschaft die Möglichkeit zu bieten eine Internetpräsenz nach heutigen Standards aufzubauen und zu verwalten. Das System kann auch als kontextunabhängiges CMS genutzt werden.
+## 1. Einführung und Ziele
 
-# Randbedingungen
+### 1.1 Aufgabenstellung
+
+**Was ist Clan MS?**
+- Clan MS ist ein Content Management System zur gemeinschaftlichen Erstellung, Bearbeitung, Organisation und Darstellung digitaler Inhalte auf einer Webseite im Interesse von Spielergemeinschaften wie Clans und Gilden.
+- Es bietet die Möglichkeit, unterschiedlichen Webseitenbesuchern und Nutzern unterschiedliche Rollen und Verantwortungen zu vergeben.
+- Ziel des Systems ist es, der Spielergemeinschaft die Möglichkeit zu bieten eine Internetpräsenz nach heutigen Standards aufzubauen und zu verwalten.
+- Das System kann auch als kontextunabhängiges CMS genutzt werden.
+
+**Wesentliche Features:**
+- Neue Nutzer haben die Möglichkeit, sich über die Spielergemeinschaft zu informieren, sich zu registrieren und Teil des Clans/der Gilde zu werden.
+- Wiederkehrende Nutzer bzw. Mitglieder können sich einloggen, ihr Profilbild ändern, sich untereinander austauschen, Inhalte wie Bilder und Kommentare erstellen und sich für anstehende Events anmelden.
+- Der Admin kann zusätzlich zu den Features der Mitglieder Seiteninhalte wie FAQ, Bildergalerien, Newsbeiträge, Events und About us hinzufügen, bearbeiten oder löschen, sowie die Rechte der einzelnen Mitglieder verwalten, Mitglieder als Moderatoren zu ernennen oder einzelne Mitglieder bannen.
+
+
+### 1.2 Qualitätsziele
+
+| Qualitätsziel          |        Motivation und Erläuterung                                                                            |
+|:----------------------:|:------------------------------------------------------------------------------------------------------------:|
+| Resposive Web Design   | Die Webseite soll auf möglichst allen Endgeräten problemlos und überschaubar dargestellt werden                                                                           |
+| Einfache Bedienung/Funktionalität   | Da Clan MS von jeder beliebigen Person ohne jegliche Vorkenntnisse bedient werden können soll, ist eine selbst erklärende GUI des Adminbereichs notwendig |
+| Sicherheit  | Authentifizierung beim Login Vorgang, damit  nur Berechtigte Nutzer Zugang zu bestimmten Features/zum Admin-GUI haben                                                                                                                    |
+| Nutzerinteraktion | Um Besuchern einen Anreiz zur Registrierung zu geben, erhalten eingeloggte Mitglieder mehr Funktionen als Gäste, einschließlich sich untereinander im Chat oder in Form von Kommentaren auszutauschen, Inhalte wie Bilder hochzuladen, Kommentare schreiben, sich für Events anzumelden und ihre Profile zu bearbeiten.                                                                                                                         |
+
+
+### 1.2 Stakeholder
+
+| Wer?          |        Interesse, Bezug                                                                            |
+|:----------------------:|:------------------------------------------------------------------------------------------------------------:|
+| Das Projektteam | Das Team benötigt ein Projekt für das Modul Swep und hat ein hohes Interesse daran, ein voll umfängliches, Bug-freies CMS für potentielle Nutzer zu entwickeln, um das Modul zu bestehen. | 
+| THM | Möchte eine eigenständig entwickelte Software eines Teams aus Studenten, um ihren Lernerfolg zu beurteilen und benoten. |
+| Potentielle Nutzer | Sind Interessenten, die selbst eine Spielergemeinschaft gründen möchten und dafür eine Webseite mit Admin Bereich ohne Entwicklungskenntnissen erstellen wollen. Nutzer die einer bereits vorhandenen Spielergemeinschaft beitreten möchten und Besucher, die sich für Spielergemeinschaften interessieren, aber nicht (oder noch nicht) beitreten möchten. |
+
+Auf Grund der agilen Vorgehensweise des Teams werden Anforderungen meist als User Stories formuliert und in dieses Dokument übernommen.
+
+
+## 2. Randbedingungen
+
+### 2.1 Technische Randbedingungen
+
+
 Folgende in der Projektfindungsphase formulierte Randbedingungen waren entscheident:
 1. Das System soll so einfach wie möglich aufzusetzen und zu bedienen sein (Verwendung von robusten und bewährten Technologien)
 2. Das System soll auf jedem herkömmlichen Webserver möglichst effizient laufen
