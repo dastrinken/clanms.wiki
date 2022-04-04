@@ -146,3 +146,7 @@ Als Anforderung wurden folgende Userstories ermittelt:
 ### Aktivitätsdiagramm
 Basierend auf o.g. Userstories wurde folgendes UML-Aktivitätsdiagramm erstellt:
 ![UML - Aktivitätsdiagramm Login und Registrieren](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Login%20-%20Aktivit%C3%A4tsdiagramm.jpg)
+
+### Zustandsdiagramm
+Folgendes Modell beschreibt die jeweiligen Systemzustände im Laufe des Login-Vorgangs:
+![UML - Zustandsdiagramm Login-System](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-UML%20-%20Login_Zustand.jpg)
