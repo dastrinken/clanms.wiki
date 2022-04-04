@@ -127,7 +127,7 @@ TODO: Abschnitt ausfüllen!
 
 # Bausteinsicht - Module / Teilsysteme
 ## Homepage
-![UML - Use Case Homepage](http://87.106.169.186/images/ClanMS-Use%20Case%20Homepage.jpg)
+![UML - Use Case Homepage](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/usecase_homepage.jpg)
 
 | **Bezeichnung Akteur - Beziehung** |                                               **Beschreibung**                                               |
 |:----------------------------------:|:------------------------------------------------------------------------------------------------------------:|
