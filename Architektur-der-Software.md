@@ -109,7 +109,7 @@ Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei
 **Gast**
 - Ein Gast ist ein Besucher ohne Account und hat die wenigsten Rechte. Abgesehen von der Möglichkeit, sich zu registrieren, hat er ausschließlich Leserechte.
 
-**Registrierter Besucher**
+**Registrierter User**
 - Registrierte Besucher besitzen neben Leserechten noch ein Profil mit eigenem Profilbild und können Kommentare unter Newsbeiträgen und Bildern verfassen.
 
 **Mitglied**
@@ -117,6 +117,14 @@ Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei
 
 **Moderator**
 - Moderatoren besitzen die gleichen Rechte wie Mitglieder. Zusätzlich können sie Kommentare von Mitgliedern ändern und löschen, sowie eigene Newsbeiträge und Galerien erstellen, eigene Bilder hochladen und verwalten. Moderatoren haben die Aufgabe, Kommentare und Bilder von allen Nutzern zu überprüfen und freizuschalten, ändern oder löschen.
+
+
+### 3.2 Technischer Kontext
+
+**Datenbank**
+- Für sämtliche Seiteninhalte und Daten, sowie Profile und Profilbilder für registrierte User wird eine Datenbank an die Webseite angebunden, in der über das Admin-Gui sämtliche Inhalte verwaltet werden können.
+
+
 
 
 ## UML - Kontextdiagramm und Beschreibung
