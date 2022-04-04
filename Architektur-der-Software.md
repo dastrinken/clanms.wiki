@@ -124,6 +124,11 @@ Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei
 **Datenbank**
 - Für sämtliche Seiteninhalte und Daten, sowie Profile und Profilbilder für registrierte User wird eine Datenbank an die Webseite angebunden, in der über das Admin-Gui sämtliche Inhalte verwaltet werden können.
 
+**Bootstrap**
+- Bootstrap wird als CSS Datei für das Design integriert
+
+**Admin-GUI**
+- Das Admin-GUI ist eine ausschließlich für den Admin angefertigte Benutzeroberfläche, mit der der Admin sämtliche Seiteninhalte auf vereinfachte Weise ohne jegliche Programmier- oder HTML und CSS Kenntnisse verwalten kann. Das Admin GUI ändert die Daten in der Datenbank.
 
 
 
