@@ -113,10 +113,10 @@ Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei
 - Registrierte Besucher besitzen neben Leserechten noch ein Profil mit eigenem Profilbild und können Kommentare unter Newsbeiträgen und Bildern verfassen.
 
 **Mitglied**
-Mitglieder sind bereits registrierte und eingeloggte Besucher, die vom Admin als Mitglied des Clans oder der Gilde ernannt werden. Sie besitzen ein eigenes Profil mit Profilbild, welches sie löschen oder ändern können. Zusätzlich zu den Rechten von registrierten Benutzern können sie sich für Events anmelden.
+- Mitglieder sind bereits registrierte und eingeloggte Besucher, die vom Admin als Mitglied des Clans oder der Gilde ernannt werden. Sie besitzen ein eigenes Profil mit Profilbild, welches sie löschen oder ändern können. Zusätzlich zu den Rechten von registrierten Benutzern können sie sich für Events anmelden.
 
 **Moderator**
-Moderatoren besitzen die gleichen Rechte wie Mitglieder. Zusätzlich können sie Kommentare von Mitgliedern ändern und löschen, sowie eigene Newsbeiträge und Galerien erstellen, eigene Bilder hochladen und verwalten. Moderatoren haben die Aufgabe, Kommentare und Bilder von allen Nutzern zu überprüfen und freizuschalten, ändern oder löschen.
+- Moderatoren besitzen die gleichen Rechte wie Mitglieder. Zusätzlich können sie Kommentare von Mitgliedern ändern und löschen, sowie eigene Newsbeiträge und Galerien erstellen, eigene Bilder hochladen und verwalten. Moderatoren haben die Aufgabe, Kommentare und Bilder von allen Nutzern zu überprüfen und freizuschalten, ändern oder löschen.
 
 
 ## UML - Kontextdiagramm und Beschreibung
