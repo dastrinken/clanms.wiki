@@ -14,7 +14,7 @@ Nachfolgendes Dokument soll einen Überblick über das gesamte System und auch j
 
 **Wesentliche Features:**
 - Neue Nutzer haben die Möglichkeit, sich über die Spielergemeinschaft zu informieren, sich zu registrieren und Teil des Clans/der Gilde zu werden.
-- Wiederkehrende Nutzer bzw. Mitglieder können sich einloggen, ihr Profilbild ändern, sich untereinander austauschen, Inhalte wie Bilder und Kommentare erstellen und sich für anstehende Events anmelden.
+- Wiederkehrende Nutzer bzw. Mitglieder können sich einloggen, ihr Profilbild ändern, sich untereinander im Chat austauschen, Inhalte wie Bilder und Kommentare erstellen und hochladen sowie sich für anstehende Events anmeldenn.
 - Der Admin kann zusätzlich zu den Features der Mitglieder Seiteninhalte wie FAQ, Bildergalerien, Newsbeiträge, Events und About us hinzufügen, bearbeiten oder löschen, sowie die Rechte der einzelnen Mitglieder verwalten, Mitglieder als Moderatoren zu ernennen oder einzelne Mitglieder bannen.
 
 
@@ -22,9 +22,10 @@ Nachfolgendes Dokument soll einen Überblick über das gesamte System und auch j
 
 | Qualitätsziel          |        Motivation und Erläuterung                                                                            |
 |:----------------------:|:------------------------------------------------------------------------------------------------------------:|
-| Resposive Web Design   | Die Webseite soll auf möglichst allen Endgeräten problemlos und überschaubar dargestellt werden                                                                           |
-| Einfache Bedienung/Funktionalität   | Da Clan MS von jeder beliebigen Person ohne jegliche Vorkenntnisse bedient werden können soll, ist eine selbst erklärende GUI des Adminbereichs notwendig |
+| Resposive Web Design   | Die Webseite soll auf möglichst allen Endgeräten problemlos und überschaubar dargestellt werden, dafür muss das Layout und Design jederzeit anpassbar sein.                                                                           |
+| Einfache Bedienung/Funktionalität   | Da Clan MS von jeder beliebigen Person ohne jegliche Vorkenntnisse bedient werden können soll, ist eine selbst erklärende GUI des Adminbereichs sowie eine einfache Aufsetzung des Systems unter Verwendung von robusten und bewährten Technologien notwendig |
 | Sicherheit  | Authentifizierung beim Login Vorgang, damit  nur Berechtigte Nutzer Zugang zu bestimmten Features/zum Admin-GUI haben                                                                                                                    |
+| Kompatibilität | Das System soll auf jedem möglichen Webserver möglichst effizient laufen |
 | Nutzerinteraktion | Um Besuchern einen Anreiz zur Registrierung zu geben, erhalten eingeloggte Mitglieder mehr Funktionen als Gäste, einschließlich sich untereinander im Chat oder in Form von Kommentaren auszutauschen, Inhalte wie Bilder hochzuladen, Kommentare schreiben, sich für Events anzumelden und ihre Profile zu bearbeiten.                                                                                                                         |
 
 
@@ -42,29 +43,16 @@ Nachfolgendes Dokument soll einen Überblick über das gesamte System und auch j
 ### 2.1 Technische Randbedingungen
 
 
+| Randbedingungen | Erläuterungen, Hintergrund |
+|:----------------------:|:------------------------------------------------------------------------------------------------------------:|
+| Moderate und unterschiedliche Hardware Ausstattung | Das Team besitzt unterschiedliche Geräte (PC’s und Laptops), auf denen Clan MS entwickelt wird |
+| Unterschiedliche Betriebssoftware | Die Teammitglieder arbeiten mit unterschiedlicher Betriebssoftware, von Linux über Windows bis hin zu macOS |
+| Implementierung in php und Javascript | Für die Webseite werden neben HTML und CSS hauptsächlich php in der Version 7.0 und, wo benötigt, Javascript eingesetzt |
+| Bootstrap | Um sich viel Arbeit für das Design zu sparen, hat sich das Team für die Integrierung von Bootstrap entschieden | 
 
-**--------------------------------- Formatierung fehlt!!**
+### 2.2 Organisatorische Randbedingungen
 
-
-
-2.1 Technische Randbedingungen 
-Randbedingungen - Erläuterungen, Hintergrund
-
-Moderate und unterschiedliche Hardware Ausstattung:
-Das Team besitzt unterschiedliche Geräte (PC’s und Laptops), auf denen Clan MS entwickelt wird 
-
-Unterschiedliche Betriebssoftware:
-Die Teammitglieder arbeiten mit unterschiedlicher Betriebssoftware, von Linux über Windows bis hin zu macOS.
-
-Implementierung in php und Javascript:
-Für die Webseite werden neben HTML und CSS hauptsächlich php in der Version 7.0 und, wo benötigt, Javascript eingesetzt.
-
-Bootstrap:
-Um sich viel Arbeit für das Design zu sparen, hat sich das Team für die Nutzung von Bootstrap entschieden 
-
-2.2 Organisatorische Randbedingungen
-
-Team:
+**Team:**
 - Armin Prinz
 - Silas Waldschmidt
 - Irina Imranov
@@ -72,38 +60,41 @@ Team:
 - Rayan Ahmed Bhatti
 - Angela Rutkowski 
 
-Zeitplan:
-Ideenerstellung sowie Teamentscheidung für das Projekt Clan MS im Dezember 2021, Rücksprache mit Carsten Lucke, sowie Prototypen des Designs Ende Januar, erster Sprint Anfang Februar, erster Prototyp für die Installation Ende Februar, fertiger Kalender und GUI für den Adminbereich im März, Projektabgabe geplant für den 17.04.2022
+**Zeitplan:**
+- Ideenerstellung sowie Projektfindung für Clan MS im Dezember 2021
+- Rücksprache mit Carsten Lucke, sowie Prototypen des Designs Ende Januar 2022
+- Erster Sprint Anfang Februar
+- Erster Prototyp für die Installation Ende Februar
+- fertiger Kalender und GUI für den Adminbereich, sowie erste Ideen einer Gallerie im März
+- Projektabgabe geplant für den 17.04.2022
 
-Vorgehensmodell:
-(Auf Grund der agilen Vorgehensweise des Teams werden Anforderungen meist als User Stories formuliert und in dieses Dokument übernommen.)
-Agile Entwicklung nach dem Scrum Modell, beginnend mit einem Brainstorming der Teammitglieder, Erstellung der Anforderungen in Form von User Stories und herunter brechen von Teilaufgaben in 2-wöchentlichen Sprints. Am Ende jedes Sprints folgt ein Sprint Review und Sprint Backlog. Zur Dokumentation kommt die arc42 Vorlage inklusive Gliederung zum Einsatz
+**Vorgehensmodell:**
+- Agile Entwicklung nach dem Scrum Modell, beginnend mit einem Brainstorming der Teammitglieder
+- Formulierung der Anforderungen in Form von User Stories und herunter brechen von Teilaufgaben in 2-wöchentlichen Sprints
+- Am Ende jedes Sprints folgt ein Sprint Review und Sprint Backlog
+- Zur Dokumentation kommt die arc42 Vorlage inklusive Gliederung zum Einsatz
 
-Entwicklungswerkzeuge:
-Datenaustausch über Github bzw. Github Desktop, Implementierung in Visual Studio Code, Design unter Hinzunahme von Bootstrap.
+**Entwicklungswerkzeuge:**
+- Datenaustausch über Github bzw. Github Desktop
+- Implementierung in Visual Studio Code
+- Design inklusive Integrierung von Bootstrap.
 
-Testwerkzeuge und Prozesse:
-Zum Testen werden die Seiteninhalte mit unterschiedlichen Browsern und unterschiedlichen Endgeräten manuell aufgerufen, die Admin-Gui getestet..
+**Testwerkzeuge und Prozesse:**
+- Zum Testen werden die Seiteninhalte mit unterschiedlichen Browsern und unterschiedlichen Endgeräten manuell aufgerufen, sämtliche Funktionen im Admin-Gui und der Seite aus Sicht von verschiedenen Nutzern getestet.
 
-Veröffentlichung als Open Source:
-Die Software wird Interessenten online als open Source zum Download zur Verfügung gestellt, gehostet über GitHub. http://…. 
+**Veröffentlichung als Open Source:**
+- Die Software wird Interessenten online als open Source zum Download zur Verfügung gestellt, gehostet über GitHub https://github.com/dastrinken/clanms 
 
-2.3 Konventionen 
+### 2.3 Konventionen 
 
-Konvention - Erläuterung, Hintergrund
-Architekturdokumentation Gliederung nach dem deutschen arc-42 Template in der Version 6.0
-
-Kodierrichtlinien für Php, Javascript
-
-**--------------------------------- Formatierung fehlt!! (Ende) **
-
-...
+| Konvention | Erläuterung, Hintergrund |
+|:----------------------:|:------------------------------------------------------------------------------------------------------------:|
+| Architekturdokumentation | Gliederung nach dem deutschen arc-42 Template in der Version 6.0 |
+| Kodierrichtlinien für Php, Javascript | ... |
+| Sprache (Deutsch vs Englisch) | 
 
 
-Folgende in der Projektfindungsphase formulierte Randbedingungen waren entscheident:
-1. Das System soll so einfach wie möglich aufzusetzen und zu bedienen sein (Verwendung von robusten und bewährten Technologien)
-2. Das System soll auf jedem herkömmlichen Webserver möglichst effizient laufen
-3. Layout und Design sollen jederzeit anpassbar sein
+
 
 # Kontextabgrenzungen
 Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei sowohl der fachliche (Benutzer / Akteure) als auch der technische Kontext (Systeme / Schnittstellen).
