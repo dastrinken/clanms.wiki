@@ -90,14 +90,34 @@ Nachfolgendes Dokument soll einen Überblick über das gesamte System und auch j
 | Konvention | Erläuterung, Hintergrund |
 |:----------------------:|:------------------------------------------------------------------------------------------------------------:|
 | Architekturdokumentation | Gliederung nach dem deutschen arc-42 Template in der Version 6.0 |
-| Kodierrichtlinien für Php, Javascript | ... |
-| Sprache (Deutsch vs Englisch) | 
+| Sprache (Deutsch vs Englisch) | Der Code, einschließlich Variablennamen, ID-tags und Attribute wird auf Englisch angepasst, Kommentare können sowohl auf Deutsch als auch auf Englisch formuliert sein. |
 
 
+# 3. Kontextabgrenzungen
 
-
-# Kontextabgrenzungen
 Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei sowohl der fachliche (Benutzer / Akteure) als auch der technische Kontext (Systeme / Schnittstellen).
+
+### 3.1 Fachlicher Kontext
+
+**Spielerinteressenbezogene Inhalte:**
+- Das System wird nach der Installation als Webseite auf einem Webserver aufgesetzt und enthält sämtliche für Spielergemeinschaften relevante Inhalte, einschließlich einem Kalender für Gaming Events oder Conventions, Blogeinträge für die Seitenbetreiber, eine About us Seite, FAQ, Verlinkungen zur eigenen Social Media Präsenz nach Bedarf, die Möglichkeit, den Clan oder die Gilde durch eine Registrierfunktion vergrößern zu lassen und sich untereinander in einem Chat auszutauschen.
+- Unterschiedliche Webseitenbesucher haben unterschiedliche Rechte.
+
+**Admin**
+- Der Admin setzt die Webseite auf einem Webserver auf und hat alle verfügbaren Rechte, inklusive Zugriff auf das Admin-GUI. Er kann Mitgliedern die Rolle von Moderatoren zuweisen. Der Admin kann sich die eigenen Rechte nicht entziehen und auch niemand anderen als Admin ernennen.
+
+**Gast**
+- Ein Gast ist ein Besucher ohne Account und hat die wenigsten Rechte. Abgesehen von der Möglichkeit, sich zu registrieren, hat er ausschließlich Leserechte.
+
+**Registrierter Besucher**
+- Registrierte Besucher besitzen neben Leserechten noch ein Profil mit eigenem Profilbild und können Kommentare unter Newsbeiträgen und Bildern verfassen.
+
+**Mitglied**
+Mitglieder sind bereits registrierte und eingeloggte Besucher, die vom Admin als Mitglied des Clans oder der Gilde ernannt werden. Sie besitzen ein eigenes Profil mit Profilbild, welches sie löschen oder ändern können. Zusätzlich zu den Rechten von registrierten Benutzern können sie sich für Events anmelden.
+
+**Moderator**
+Moderatoren besitzen die gleichen Rechte wie Mitglieder. Zusätzlich können sie Kommentare von Mitgliedern ändern und löschen, sowie eigene Newsbeiträge und Galerien erstellen, eigene Bilder hochladen und verwalten. Moderatoren haben die Aufgabe, Kommentare und Bilder von allen Nutzern zu überprüfen und freizuschalten, ändern oder löschen.
+
 
 ## UML - Kontextdiagramm und Beschreibung
 
