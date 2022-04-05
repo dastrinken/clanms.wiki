@@ -12,10 +12,17 @@ Nachfolgendes Dokument soll einen Überblick über das gesamte System und auch j
 - Ziel des Systems ist es, der Spielergemeinschaft die Möglichkeit zu bieten, eine Internetpräsenz nach heutigen Standards aufzubauen und zu verwalten.
 - Das System kann auch als kontextunabhängiges CMS genutzt werden.
 
+**Anforderungen:**
+- Als Anforderung wurden folgende Userstories ermittelt:
+1. Als Besucher der Webseite möchte ich die Möglichkeit haben ein Benutzerkonto zu registrieren.
+2. Als Nutzer möchte ich mich im System mit Nutzername und Passwort anmelden.
+3. Als Nutzer möchte ich meine Anmeldeinformationen (Passwort, email) ändern können.
+4. Als Nutzer möchte ich mein Nutzerkonto und alle damit verbundenen Daten endgültig löschen können.
+
 **Wesentliche Features:**
 - Neue Nutzer haben die Möglichkeit, sich über die Spielergemeinschaft zu informieren, sich zu registrieren und Teil des Clans/der Gilde zu werden.
 - Wiederkehrende Nutzer bzw. Mitglieder können sich einloggen, ihr Profilbild ändern, Kommentare erstellen, sowie sich für anstehende Events anmelden.
-- Der Admin kann zusätzlich zu den Features der Mitglieder Seiteninhalte wie FAQ, Bildergalerien, Newsbeiträge, Events und About us erstellen oder ändern, sowie die Rechte der einzelnen Mitglieder verwalten oder einzelne Mitglieder bannen.
+- Der Admin kann zusätzlich zu den Funktionen der Mitglieder Seiteninhalte wie FAQ, Bildergalerien, Newsbeiträge, Events und About us erstellen oder ändern, sowie die Rechte der einzelnen Mitglieder verwalten oder einzelne Mitglieder bannen.
 
 
 ### 1.2 Qualitätsziele
@@ -29,14 +36,13 @@ Nachfolgendes Dokument soll einen Überblick über das gesamte System und auch j
 | Nutzerinteraktion | Um Besuchern einen Anreiz zur Registrierung zu geben, erhalten eingeloggte Mitglieder mehr Funktionen als Gäste, zB Kommentare zu schreiben, ein Profilbild zu erstellen, etc.                                                                                                                        |
 
 
-### 1.2 Stakeholder
+### 1.3 Stakeholder
 
 | Wer?          |        Interesse, Bezug                                                                            |
 |:----------------------:|:------------------------------------------------------------------------------------------------------------:|
 | Das Projektteam | Das Team benötigt ein Projekt für das Modul SWEP und hat ein hohes Interesse daran, ein voll umfängliches, Bug-freies CMS für potentielle Nutzer zu entwickeln, um das Modul zu bestehen. | 
 | THM | Möchte eine eigenständig entwickelte Software von den Studenten, die in Projektteams eingeteilt wurden, um ihren Lernerfolg als Team zu beurteilen und zu benoten. |
 | Potentielle Nutzer | Sind Interessenten, die selbst eine Spielergemeinschaft gründen möchten und dafür eine Webseite mit Admin Bereich ohne Programmier-Vorkenntnissen erstellen wollen. Nutzer, die einer bereits vorhandenen Spielergemeinschaft beitreten möchten und Besucher, die sich für Spielergemeinschaften interessieren, aber nicht (oder noch nicht) beitreten möchten. |
-
 
 ## 2. Randbedingungen
 
@@ -91,6 +97,7 @@ Nachfolgendes Dokument soll einen Überblick über das gesamte System und auch j
 | Konvention | Erläuterung, Hintergrund |
 |:----------------------:|:------------------------------------------------------------------------------------------------------------:|
 | Architekturdokumentation | Gliederung nach dem deutschen arc-42 Template in der Version 6.0 |
+| Anforderungen | Die Anforderungen werden entsprechend dem Scrum Modell als User Stories formuliert |
 | Sprache (Deutsch vs Englisch) | Der Code, einschließlich Variablennamen, ID-tags und Attribute wird auf Englisch angepasst, Kommentare können sowohl auf Deutsch als auch auf Englisch formuliert sein. |
 
 
@@ -101,7 +108,7 @@ Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei
 ### 3.1 Fachlicher Kontext
 
 **Spielerinteressenbezogene Inhalte:**
-- Das System wird nach der Installation als Webseite auf einem Webserver aufgesetzt und enthält sämtliche für Spielergemeinschaften relevante Inhalte, einschließlich einem Kalender für Gaming Events oder Conventions, Blogeinträge für die Seitenbetreiber, eine About us Seite, FAQ, Verlinkungen zur eigenen Social Media Präsenz nach Bedarf und die Möglichkeit, den Clan oder die Gilde durch eine Registrierfunktion vergrößern zu lassen.
+- Das CM System wird nach der Installation als Webseite auf einem Webserver aufgesetzt und enthält sämtliche für Spielergemeinschaften relevante Inhalte, einschließlich einem Kalender für Gaming Events oder Conventions, Blogeinträge für die Seitenbetreiber, eine About us Seite, FAQ, Verlinkungen zur eigenen Social Media Präsenz nach Bedarf und die Möglichkeit, den Clan oder die Gilde durch eine Registrierfunktion vergrößern zu lassen.
 - Unterschiedliche Clients haben unterschiedliche Rechte.
 
 **Admin**
@@ -134,6 +141,7 @@ Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei
 # 4. Lösungsstrategie
 
 ### 4.1 Einstieg in die Lösungsstrategie
+
 
 | Qualitätsziel          |        Ansätze in der Architektur                                                                            |
 |:----------------------:|:------------------------------------------------------------------------------------------------------------:|
@@ -168,6 +176,7 @@ Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei
 
 ## 5.1 Registrierung
 
+UML-Aktivitätsdiagramm des Registrier-Vorgangs
 ![UML - Aktivitätsdiagramm Login und Registrieren](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Registrierung.jpg)
 
 Nach erfolgreicher Registrierung und Bestätigungsmail an die angegebene Email-Adresse, wird ein neuer Eintrag in der Datenbank mit den Rechten eines registrierten Benutzers angelegt. Der Benutzer kann sich im folgenden Schritt mit seiner Email-Adresse und seinem Passwort einloggen.
@@ -177,7 +186,11 @@ Nach erfolgreicher Registrierung und Bestätigungsmail an die angegebene Email-A
 UML-Aktivitätsdiagramm des Login-Vorgangs
 ![UML - Aktivitätsdiagramm Login und Registrieren](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Login%20-%20Aktivit%C3%A4tsdiagramm.jpg)
 
-## 5.3 Rollen und Rechte der Clients
+### 5.3 Zustandsdiagramm
+Folgendes Modell beschreibt die jeweiligen Systemzustände im Laufe des Login-Vorgangs:
+![UML - Zustandsdiagramm Login-System](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-UML%20-%20Login_Zustand.jpg)
+
+## 5.4 Rollen und Rechte der Clients
 ![image](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Usecase%20Homepage%20v2.jpg)
 | **Bezeichnung Akteur** | **Beziehung** |                                               **Beschreibung**                                               |
 |:------------------:|:----------------:|:------------------------------------------------------------------------------------------------------------:|
@@ -198,18 +211,5 @@ UML-Aktivitätsdiagramm des Login-Vorgangs
 | Admin | Rechte verwalten | Der Admin kann registrierten Benutzern unterschiedliche Rollen und Rechte zuweisen |
 
 
-## Benutzerkonto: Registrieren und Login
-### Anforderungen
-Als Anforderung wurden folgende Userstories ermittelt:
-1. Als Besucher der Webseite möchte ich die Möglichkeit haben ein Benutzerkonto zu registrieren.
-2. Als Nutzer möchte ich mich im System mit Nutzername und Passwort anmelden.
-3. Als Nutzer möchte ich meine Anmeldeinformationen (passwort, email) ändern können.
-4. Als Nutzer möchte ich mein Nutzerkonto und alle damit verbundenen Daten endgültig Löschen können.
-
 ### Aktivitätsdiagramm
 Basierend auf o.g. Userstories wurde folgendes UML-Aktivitätsdiagramm erstellt:
-
-
-### Zustandsdiagramm
-Folgendes Modell beschreibt die jeweiligen Systemzustände im Laufe des Login-Vorgangs:
-![UML - Zustandsdiagramm Login-System](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-UML%20-%20Login_Zustand.jpg)
