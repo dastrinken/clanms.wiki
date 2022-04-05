@@ -209,7 +209,6 @@ Ist eine Session aktiv, werden die Sign-up und Login-Buttons mit Hilfe einer if-
 - Sitemenu passt den main-Bereich der Index-Seite an den entsprechenden Aufruf aus der Navigation an.
 - Die Default-Einstellung integriert den Kalender und einen Willkommenstext rechts neben dem Kalender, sie entspricht dem "Home" Bereich in der Navigation
 
-**Abbildung**
 
 ### 6.2 Registrierung
 
