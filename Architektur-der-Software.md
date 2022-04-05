@@ -186,12 +186,11 @@ Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei
 
 # 6. Laufzeitsicht
 
-### 6.1 Installation und Seitenaufruf
+### 6.1 Installation
 
-**Installation**
-- Der Admin installiert das System auf einem beliebigen Webserver.
+![Installation](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Ablauf%20Installation.jpg)
 
-**Seitenaufruf**
+### 6.2 Seitenaufruf
 
 - Der Client sendet einen Request über das Internet an den Webserver auf dem das CMS installiert wurde. Der Webserver interpretiert den php Code und gibt die Index Seite in Form von HTML zurück. 
 
@@ -212,14 +211,14 @@ Ist eine Session aktiv, werden die Sign-up und Login-Buttons mit Hilfe einer if-
 - Die Default-Einstellung integriert den Kalender und einen Willkommenstext rechts neben dem Kalender, sie entspricht dem "Home" Bereich in der Navigation
 
 
-### 6.2 Registrierung
+### 6.3 Registrierung
 
 UML-Aktivitätsdiagramm des Registrier-Vorgangs
 ![UML - Aktivitätsdiagramm Login und Registrieren](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Registrierung.jpg)
 
 Nach erfolgreicher Registrierung und Bestätigungsmail an die angegebene Email-Adresse, wird ein neuer Eintrag in der Datenbank mit den Rechten eines registrierten Benutzers angelegt. Der Benutzer kann sich im folgenden Schritt mit seiner Email-Adresse und seinem Passwort einloggen.
 
-### 6.3 Login
+### 6.4 Login
 
 UML-Aktivitätsdiagramm des Login-Vorgangs
 ![UML - Aktivitätsdiagramm Login und Registrieren](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Login%20-%20Aktivit%C3%A4tsdiagramm.jpg)
@@ -227,23 +226,23 @@ UML-Aktivitätsdiagramm des Login-Vorgangs
 Folgendes Modell beschreibt die jeweiligen Systemzustände im Laufe des Login-Vorgangs:
 ![UML - Zustandsdiagramm Login-System](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-UML%20-%20Login_Zustand.jpg)
 
+
 # 7. Verteilungssicht
 
-### 7.1 Admin-Bereich
+### 7.1 Infrastruktur der einzelnen Seitenbestandteile
 
-### 7.2 Bootstrap
+- Admin-Bereich
 
-### 7.3 Content
+- Bootstrap
 
-### 7.3.1 Kalender
+- Content
+
+- 1. Kalender
 ![UML - Kalender](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Kalender.jpg)
 
-### 7.3.2 Galerie
+- 2. Galerie
 
-### 7.3.3 Newsblog
-
-### 7.4 Install
-![Installation](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Ablauf%20Installation.jpg)
+- 3. Newsblog
 
 
 
