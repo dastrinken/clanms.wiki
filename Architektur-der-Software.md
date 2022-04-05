@@ -272,6 +272,12 @@ Folgendes Modell beschreibt die jeweiligen Systemzustände im Laufe des Login-Vo
 
 # 10. Qualitätsanforderungen
 
+### 10.1 Qualitätsbaum
+
+![image](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Qualitätsbaum.jpg)
+
+### 10.2 Qualitätsszenarien
+
 # 11. Risiken
 
 # 12. Glossar
