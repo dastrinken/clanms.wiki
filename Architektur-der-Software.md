@@ -175,11 +175,13 @@ Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei
 
 # 5. Bausteinsicht - Module / Teilsysteme
 
-### 5.1 Ebene 1 
+### 5.1 Ebene 1: Website
 
 ![ClanMS - UML Systemkontext](http://87.106.169.186/images/ClanMS-Systemkontext.jpg)
 
-### 5.3 Ebene 2
+### 5.2 Ebene 2: Datenbanksystem
+...
+### 5.3 Ebene 3: Admin-GUI
 ...
 
 # 6. Laufzeitsicht
@@ -281,3 +283,9 @@ Folgendes Modell beschreibt die jeweiligen Systemzustände im Laufe des Login-Vo
 # 11. Risiken
 
 # 12. Glossar
+- CMS
+- Session
+- Clan / Gilde
+- Client
+- CSS
+- Bootstrap
