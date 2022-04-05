@@ -188,7 +188,7 @@ Ist eine Session aktiv, werden die Sign-up und Login-Buttons mit Hilfe einer if-
 
 **Sitemenu:**
 - Sitemenu passt den main-Bereich der Index-Seite an den entsprechenden Aufruf aus der Navigation an.
-- Die Default-Einstellung integriert den Kalender und einen Willkommenstext rechts neben dem Kalender.
+- Die Default-Einstellung integriert den Kalender und einen Willkommenstext rechts neben dem Kalender, sie entspricht dem "Home" Bereich in der Navigation
 
 
 ### 5.2 Registrierung
@@ -205,6 +205,16 @@ UML-Aktivitätsdiagramm des Login-Vorgangs
 
 Folgendes Modell beschreibt die jeweiligen Systemzustände im Laufe des Login-Vorgangs:
 ![UML - Zustandsdiagramm Login-System](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-UML%20-%20Login_Zustand.jpg)
+
+### 5.3 Blog
+
+### 5.4 About us
+
+### 5.5 Events
+
+### 5.6 Gallery
+
+### 5.7 FAQ
 
 
 # 6 Clients
