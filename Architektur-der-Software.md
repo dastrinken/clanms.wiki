@@ -22,9 +22,9 @@ Nachfolgendes Dokument soll einen Überblick über das gesamte System und auch j
 
 | Qualitätsziel          |        Motivation und Erläuterung                                                                            |
 |:----------------------:|:------------------------------------------------------------------------------------------------------------:|
-| Resposive Web Design   | Die Webseite soll auf möglichst allen Endgeräten problemlos und überschaubar dargestellt werden, dafür muss das Layout und Design jederzeit flexibel sein.                                                                           |
+| Responsive Web Design   | Die Webseite soll auf möglichst allen Endgeräten problemlos und überschaubar dargestellt werden, dafür muss das Layout und Design jederzeit flexibel sein.                                                                           |
 | Einfache Bedienung/Funktionalität   | Da Clan MS von jeder beliebigen Person ohne jegliche Vorkenntnisse bedient werden können soll, ist eine selbst erklärendes GUI des Adminbereichs sowie eine einfache Aufsetzung des Systems unter Verwendung von robusten und bewährten Technologien notwendig |
-| Sicherheit  | Authentifizierung beim Login Vorgang, damit nur berechtigte Clients Zugang zu bestimmten Features und zum Admin-GUI haben                                                                                                                    |
+| Sicherheit  | nur berechtigte Clients sollen Zugang zu bestimmten Features erhalten, zb soll nur der Admin Zugriff auf den Admin-Bereich bekommen, nur eingeloggte Clients sollen Kommentare erstellen dürfen etc.                                                                                                                 |
 | Kompatibilität | Das System soll auf jedem Webserver möglichst effizient laufen |
 | Nutzerinteraktion | Um Besuchern einen Anreiz zur Registrierung zu geben, erhalten eingeloggte Mitglieder mehr Funktionen als Gäste, zB Kommentare zu schreiben, ein Profilbild zu erstellen, etc.                                                                                                                        |
 
@@ -129,17 +129,25 @@ Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei
 - Bootstrap wird als CSS Datei für das Design integriert
 
 **Admin-GUI**
-- Das Admin-GUI ist eine ausschließlich für den Admin angefertigte Benutzeroberfläche, mit der der Admin sämtliche Seiteninhalte auf vereinfachte Weise ohne jegliche Programmier- oder HTML und CSS Kenntnisse verwalten kann. Das Admin GUI ändert die Daten in der Datenbank.
+- Das Admin-GUI ist eine Schnittstelle zwischen dem Admin und der Datenbank, eine ausschließlich für den Admin angefertigte Benutzeroberfläche, mit der der Admin sämtliche Seiteninhalte auf vereinfachte Weise ohne jegliche Programmier- oder HTML und CSS Kenntnisse verwalten kann.
 
 # 4. Lösungsstrategie
 
 ### 4.1 Einstieg in die Lösungsstrategie
 
+| Qualitätsziel          |        Ansätze in der Architektur                                                                            |
+|:----------------------:|:------------------------------------------------------------------------------------------------------------:|
+| Responsive Web Design   | Flexbox für Container und Items in CSS, Breakpoints für unterschiedliche Auflösungen, integriert durch Bootstrap  | 
+| Einfache Bedienung/Funktionalität | Eine Admin-GUI mit welcher der Admin die Datenbank verwalten kann |
+| Sicherheit  | Authentifizierung beim Login Vorgang, Datenabgleich mit der Datenbank   |                                                                                                              
+| Kompatibilität | .. (System soll auf möglichst allen Webservern laufen) ... |
+| Nutzerinteraktion | Erstellung von Sessions in PHP für eingeloggte Nutzer, unterschiedliche Darstellungen für unterschiedliche Rollen                                                                                                                       |
 
-
-## UML - Kontextdiagramm und Beschreibung
 
 ![ClanMS - UML Systemkontext](http://87.106.169.186/images/ClanMS-Systemkontext.jpg)
+
+### 4.2 Der Aufbau der Homepage
+
 
 | Bezeichnung Akteur / System |                                                                             Beschreibung                                                                            |
 |:---------------------------:|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
@@ -150,18 +158,31 @@ Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei
 | Datenbank                   | Datenbanksystem zur Verwaltung von Nutzer- und Systemdaten.                                                                                                         |
 | Bootstrap                   | Liefert Designinformationen, Layout und JavaScript-Komponenten.                                                                                                     |
 
-# Lösungsstrategie
 
-TODO: Abschnitt ausfüllen!
 
-# Bausteinsicht - Module / Teilsysteme
-## Homepage
-![UML - Use Case Homepage](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/usecase_homepage.jpg)
+# 5. Bausteinsicht - Module / Teilsysteme
 
+## 5.1 Homepageaufruf
+
+- Der Client sendet einen Request über das Internet an den Webserver auf dem das CMS installiert wurde. Der Webserver interpretiert den php Code und gibt die Index Seite in Form von HTML zurück. 
+
+## 5.2 Login
+
+UML-Aktivitätsdiagramm des Login-Vorgangs
+![UML - Aktivitätsdiagramm Login und Registrieren](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Login%20-%20Aktivit%C3%A4tsdiagramm.jpg)
+
+## 5.3 Rollen und Rechte der Clients
+![image](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Usecase%20Homepage%20v2.jpg)
 | **Bezeichnung Akteur - Beziehung** |                                               **Beschreibung**                                               |
 |:----------------------------------:|:------------------------------------------------------------------------------------------------------------:|
-| Besucher - Registrieren            | Nutzer hat die Möglichkeit sich zu registrieren.                                                             |
-| Besucher - Einloggen               | Nutzer kann sich mit Name und Passwort anmelden.                                                             |
+| Registrieren
+[Gast]              | Nutzer hat die Möglichkeit, sich zu registrieren                                                           |
+| Inhalte aufrufen 
+[Gast, registrierter User, Mitglied, Moderator, Admin]          | Nutzer hat Leserechte für alle Seiteninhalte
+|
+| Gast - Design ändern
+
+Nutzer kann sich mit Name und Passwort anmelden.                                                             |
 | Besucher - Anmeldung Kalenderevent | Nutzer kann sich für ein Event im Kalender anmelden, vorheriges Einloggen notwendig (include).               |
 | Anmeldung - Kalender               | Anmeldung für ein Kalenderevent erweitert den Kalender um den Punkt "Anmeldung".                             |
 | Besucher - Inhalt                  | Nutzer kann Inhalte der Seite betrachten.                                                                    |
@@ -183,7 +204,7 @@ Als Anforderung wurden folgende Userstories ermittelt:
 
 ### Aktivitätsdiagramm
 Basierend auf o.g. Userstories wurde folgendes UML-Aktivitätsdiagramm erstellt:
-![UML - Aktivitätsdiagramm Login und Registrieren](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Login%20-%20Aktivit%C3%A4tsdiagramm.jpg)
+
 
 ### Zustandsdiagramm
 Folgendes Modell beschreibt die jeweiligen Systemzustände im Laufe des Login-Vorgangs:
