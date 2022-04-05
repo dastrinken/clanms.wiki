@@ -238,7 +238,6 @@ Folgendes Modell beschreibt die jeweiligen Systemzustände im Laufe des Login-Vo
 - Content
 
 - 1. Kalender
-![UML - Kalender](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Kalender.jpg)
 
 - 2. Galerie
 
@@ -267,6 +266,9 @@ Folgendes Modell beschreibt die jeweiligen Systemzustände im Laufe des Login-Vo
 |  Admin | Events erstellen               | Der Admin kann neue Events zum Kalender erstellen                                  |
 |  Admin | Seiteninhalte ändern  | Der Admin kann Inhalte verfassen und bereitstellen. Dazu gehören neben Events und Newsbeiträgen auch der Begrüßungstext auf der Startseite, die About us Seite, die eine kurze Beschreibung der Spielergemeinschaft beinhalten soll, die FAQ, die der Admin selbst hinzufügen und beantworten kann, sowie Verlinkungen zu weiteren Social Media Kanälen der Spielergemeinschaft, die sich im Footer befinden                 |
 | Admin | Rechte verwalten | Der Admin kann registrierten Benutzern unterschiedliche Rollen und Rechte zuweisen |
+
+### 8.2 Nutzersicht vs. Administratorsicht
+![UML - Kalender](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Kalender.jpg)
 
 
 # 9. Architekturentscheidungen
