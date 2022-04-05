@@ -175,22 +175,20 @@ Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei
 - Der Client sendet einen Request über das Internet an den Webserver auf dem das CMS installiert wurde. Der Webserver interpretiert den php Code und gibt die Index Seite in Form von HTML zurück. 
 
 **Index:**
-
-Die Index-Seite integriert CSS und Bootstrap, eine Sidebar, einen Header, einen Footer und ein Sitemenu als Main content. Außerdem prüft die Index Seite, ob eine Session aktiv ist (true oder false). 
-Ist die login Session auf false gesetzt, hat der Benutzer die Möglichkeit, sich zu registrieren oder einzuloggen.
+- Die Index-Seite integriert CSS und Bootstrap, eine Sidebar, einen Header, einen Footer und ein Sitemenu als Main content. Außerdem prüft die Index Seite, ob eine Session aktiv ist (true oder false). 
+- Ist die Login-Session auf false gesetzt, hat der Benutzer die Möglichkeit, sich zu registrieren oder einzuloggen.
 
 **Header:**
-
-Der Kopfbereich enthält das Logo und eine Navigation mit Verlinkungen zu verschiedenen Seiteninhalten.
-Ist eine Session aktiv, werden die Sign-up und Login Buttons in einer if-Bedingung durch einen Logout Button ersetzt.
+- Der Kopfbereich enthält das Logo und eine Navigation mit Verlinkungen zu verschiedenen Seiteninhalten.
+Ist eine Session aktiv, werden die Sign-up und Login-Buttons mit Hilfe einer if-Bedingung durch einen Logout-Button ersetzt.
 
 **Footer:**
-
-Der Fußbereich enthält Verlinkungen zu unterschiedlichen Social Media Kanälen, die im Admin-Bereich angepasst werden können.
+- Der Fußbereich enthält Verlinkungen zu unterschiedlichen Social Media Kanälen, die im Admin-Bereich angepasst werden können.
+- Eine Session hat keinen Einfluss auf diesen Bereich.
 
 **Sitemenu:**
-
-Sitemenu passt den main Bereich der Index-Seite an den entsprechenden Aufruf aus der Navigation an. Der Default-Bereich integriert den Kalender und einen Willkommenstest rechts neben dem Kalender.
+- Sitemenu passt den main-Bereich der Index-Seite an den entsprechenden Aufruf aus der Navigation an.
+- Die Default-Einstellung integriert den Kalender und einen Willkommenstext rechts neben dem Kalender.
 
 
 ### 5.2 Registrierung
