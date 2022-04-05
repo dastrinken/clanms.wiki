@@ -172,8 +172,22 @@ Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei
 
 ### 5.1 Homepageaufruf
 
-- Der Client sendet einen Request über das Internet an den Webserver auf dem das CMS installiert wurde. Der Webserver interpretiert den php Code und gibt die Index Seite in Form von HTML zurück. Die Index-Seite integriert CSS und Bootstrap, eine Sidebar, einen Header, einen Footer und ein Sitemenu als Main content. Außerdem prüft die Index Seite, ob eine Session aktiv ist (true oder false). 
+- Der Client sendet einen Request über das Internet an den Webserver auf dem das CMS installiert wurde. Der Webserver interpretiert den php Code und gibt die Index Seite in Form von HTML zurück. 
+
+**Index:**
+Die Index-Seite integriert CSS und Bootstrap, eine Sidebar, einen Header, einen Footer und ein Sitemenu als Main content. Außerdem prüft die Index Seite, ob eine Session aktiv ist (true oder false). 
 Ist die login Session auf false gesetzt, hat der Benutzer die Möglichkeit, sich zu registrieren oder einzuloggen.
+
+**Header:**
+Der Kopfbereich enthält das Logo und eine Navigation mit Verlinkungen zu verschiedenen Seiteninhalten.
+Ist eine Session aktiv, werden die Sign-up und Login Buttons in einer if-Bedingung durch einen Logout Button ersetzt.
+
+**Footer:**
+Der Fußbereich enthält Verlinkungen zu unterschiedlichen Social Media Kanälen, die im Admin-Bereich angepasst werden können.
+
+**Sitemenu:**
+Sitemenu passt den main Bereich der Index-Seite an den entsprechenden Aufruf aus der Navigation an. Der Default-Bereich integriert den Kalender und einen Willkommenstest rechts neben dem Kalender.
+
 
 ### 5.2 Registrierung
 
@@ -190,13 +204,6 @@ UML-Aktivitätsdiagramm des Login-Vorgangs
 Folgendes Modell beschreibt die jeweiligen Systemzustände im Laufe des Login-Vorgangs:
 ![UML - Zustandsdiagramm Login-System](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-UML%20-%20Login_Zustand.jpg)
 
-### 5.3 Header
-
-### 5.4 Footer
-
-### 5.5 Sidebar
-
-### 5.6 Navigation
 
 # 6 Clients
 
