@@ -75,6 +75,10 @@ Nachfolgendes Dokument soll einen Überblick über das gesamte System und auch j
 - letzte Besprechung und Feedback von Prof. Carsten Lucke am 6. April 2022
 - Projektabgabe geplant für den 17.04.2022
 
+**Herausforderungen:**
+- unterschiedlicher Kenntnisstand in PHP und Javascript
+- zeitliche Überschneidung mit Klausuren, Arbeit
+
 **Vorgehensmodell:**
 - Agile Entwicklung nach dem Scrum Modell, beginnend mit einem Brainstorming der Teammitglieder
 - Formulierung der Anforderungen in Form von User Stories und herunter brechen von Teilaufgaben in 2-wöchentlichen Sprints
@@ -138,6 +142,9 @@ Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei
 **Admin-GUI**
 - Das Admin-GUI ist eine Schnittstelle zwischen dem Admin und der Datenbank, eine ausschließlich für den Admin angefertigte Benutzeroberfläche, mit der der Admin sämtliche Seiteninhalte auf vereinfachte Weise ohne jegliche Programmier- oder HTML und CSS Kenntnisse verwalten kann.
 
+**Webserver**
+- Das System muss auf einem Webserver installiert werden
+
 # 4. Lösungsstrategie
 
 ### 4.1 Einstieg in die Lösungsstrategie
@@ -148,11 +155,9 @@ Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei
 | Responsive Web Design   | Flexbox für Container und Items in CSS, Breakpoints für unterschiedliche Auflösungen, integriert durch Bootstrap  | 
 | Einfache Bedienung/Funktionalität | Eine Admin-GUI mit welcher der Admin die Datenbank verwalten kann |
 | Sicherheit  | Authentifizierung beim Login Vorgang, Datenabgleich mit der Datenbank   |                                                                                                              
-| Kompatibilität | .. (System soll auf möglichst allen Webservern laufen) ... |
+| Kompatibilität | .. ... (System soll auf möglichst allen Webservern laufen)  |
 | Nutzerinteraktion | Erstellung von Sessions in PHP für eingeloggte Nutzer, unterschiedliche Darstellungen für unterschiedliche Rollen                                                                                                                       |
 
-
-![ClanMS - UML Systemkontext](http://87.106.169.186/images/ClanMS-Systemkontext.jpg)
 
 ### 4.2 Der Aufbau der Homepage
 
@@ -170,12 +175,26 @@ Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei
 
 # 5. Bausteinsicht - Module / Teilsysteme
 
-### 5.1 Homepageaufruf
+### 5.1 Ebene 1 
+
+![ClanMS - UML Systemkontext](http://87.106.169.186/images/ClanMS-Systemkontext.jpg)
+
+### 5.3 Ebene 2 Admin-GUI
+...
+
+# 6. Laufzeitsicht
+
+### 6.1 Installation und Seitenaufruf
+
+**Installation**
+- Der Admin installiert das System auf einem beliebigen Webserver.
+
+**Seitenaufruf**
 
 - Der Client sendet einen Request über das Internet an den Webserver auf dem das CMS installiert wurde. Der Webserver interpretiert den php Code und gibt die Index Seite in Form von HTML zurück. 
 
 **Index:**
-- Die Index-Seite integriert CSS und Bootstrap, eine Sidebar, einen Header, einen Footer und ein Sitemenu als Main content. Außerdem prüft die Index Seite, ob eine Session aktiv ist (true oder false). 
+- Die Index-Seite bindet CSS und Bootstrap, eine Sidebar, einen Header, einen Footer und ein Sitemenu als Main content ein. Außerdem prüft die Index Seite, ob eine Session aktiv ist (true oder false). 
 - Ist die Login-Session auf false gesetzt, hat der Benutzer die Möglichkeit, sich zu registrieren oder einzuloggen.
 
 **Header:**
@@ -190,15 +209,16 @@ Ist eine Session aktiv, werden die Sign-up und Login-Buttons mit Hilfe einer if-
 - Sitemenu passt den main-Bereich der Index-Seite an den entsprechenden Aufruf aus der Navigation an.
 - Die Default-Einstellung integriert den Kalender und einen Willkommenstext rechts neben dem Kalender, sie entspricht dem "Home" Bereich in der Navigation
 
+**Abbildung**
 
-### 5.2 Registrierung
+### 6.2 Registrierung
 
 UML-Aktivitätsdiagramm des Registrier-Vorgangs
 ![UML - Aktivitätsdiagramm Login und Registrieren](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Registrierung.jpg)
 
 Nach erfolgreicher Registrierung und Bestätigungsmail an die angegebene Email-Adresse, wird ein neuer Eintrag in der Datenbank mit den Rechten eines registrierten Benutzers angelegt. Der Benutzer kann sich im folgenden Schritt mit seiner Email-Adresse und seinem Passwort einloggen.
 
-### 5.2 Login
+### 6.3 Login
 
 UML-Aktivitätsdiagramm des Login-Vorgangs
 ![UML - Aktivitätsdiagramm Login und Registrieren](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Login%20-%20Aktivit%C3%A4tsdiagramm.jpg)
@@ -206,18 +226,7 @@ UML-Aktivitätsdiagramm des Login-Vorgangs
 Folgendes Modell beschreibt die jeweiligen Systemzustände im Laufe des Login-Vorgangs:
 ![UML - Zustandsdiagramm Login-System](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-UML%20-%20Login_Zustand.jpg)
 
-### 5.3 Blog
-
-### 5.4 About us
-
-### 5.5 Events
-
-### 5.6 Gallery
-
-### 5.7 FAQ
-
-
-# 6 Clients
+# 7. Verteilungssicht
 
 ### 6.1  Rollen und Rechte der Clients
 ![image](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Usecase%20Homepage%20v2.jpg)
@@ -239,10 +248,42 @@ Folgendes Modell beschreibt die jeweiligen Systemzustände im Laufe des Login-Vo
 |  Admin | Seiteninhalte ändern  | Der Admin kann Inhalte verfassen und bereitstellen. Dazu gehören neben Events und Newsbeiträgen auch der Begrüßungstext auf der Startseite, die About us Seite, die eine kurze Beschreibung der Spielergemeinschaft beinhalten soll, die FAQ, die der Admin selbst hinzufügen und beantworten kann, sowie Verlinkungen zu weiteren Social Media Kanälen der Spielergemeinschaft, die sich im Footer befinden                 |
 | Admin | Rechte verwalten | Der Admin kann registrierten Benutzern unterschiedliche Rollen und Rechte zuweisen |
 
-### 6.2 Admin-GUI 
 
-# Qualitätsanforderungen
+### 7.1 Admin
 
-# Risiken
+### 7.2 Bootstrap
 
-# Glossar
+### 7.3 Content
+
+### 7.3.1 
+
+# 8. Querschnittliche Konzepte
+
+### 8.1   Rollen und Rechte der Clients
+![image](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Usecase%20Homepage%20v2.jpg)
+| **Bezeichnung Akteur** | **Beziehung** |                                               **Beschreibung**                                               |
+|:------------------:|:----------------:|:------------------------------------------------------------------------------------------------------------:|
+| Gast | Registrieren              | Nutzer hat die Möglichkeit, sich zu registrieren                                                           |
+| Gast, registrierter User, Mitglied, Moderator, Admin | Inhalt     | Nutzer kann die Inhalte der Seite betrachten |
+| Gast, registrierter User, Mitglied, Moderator, Admin | Design ändern | Nutzer haben die Möglichkeit, den Darkmode über einen Schieberegler ein- oder auszuschalten
+| registrierter User, Mitglied, Moderator | Account löschen | Nutzer haben die Möglichkeit, ihren eigenen Account zu löschen. Der Admin Account kann nicht gelöscht werden. |
+| registrierter User, Mitglied, Moderator, Admin | Profilbild hochladen | Jeder eingeloggte Benutzer (include) kann sein Profilbild ändern. |
+| registrierter User, Mitglied, Moderator, Admin | Login / Logout | Jeder Benutzer mit einem gültigen Benutzeraccount in der Datenbank kann sich mit Name und Passwort an- und abmelden. Die Inputs werden mit der Datenbank verglichen und nach erfolgreicher Überprüfung werden Sessions für unterschiedliche Darstellungen gestartet (extends Inhalt). Nach erfolgreichem Logout werden die Sessions beendet (Session start, Session end) |
+| registrierter User, Mitglied, Moderator, Admin | Kommentare schreiben | Jeder eingeloggte Benutzer (include) kann Kommentare unter Newsbeiträgen und Bildern schreiben  |                                                            |
+| Mitglied, Moderator, Admin | Eventanmeldung | Nutzer kann sich für ein Event im Kalender anmelden, vorheriges Einloggen notwendig (include)              |                                                                   |
+| Moderator, Admin | Bildergalerien erstellen / Bilder hochladen      | Der Nutzer kann eigene Galerien erstellen und Bilder hinzufügen |
+| Moderator, Admin | Kommentare verwalten              | Nutzer kann Kommentare löschen, ändern und freischalten                                                          |
+| Admin | Mitglieder löschen / bannen                  | Der Admin kann einzelne Benutzeraccounts in der Datenbank sperren oder komplett löschen.                                      |
+| Admin | Newsbeiträge               | Der Admin kann neue Einträge im Blog schreiben                                                 |
+|  Admin | Events erstellen               | Der Admin kann neue Events zum Kalender erstellen                                  |
+|  Admin | Seiteninhalte ändern  | Der Admin kann Inhalte verfassen und bereitstellen. Dazu gehören neben Events und Newsbeiträgen auch der Begrüßungstext auf der Startseite, die About us Seite, die eine kurze Beschreibung der Spielergemeinschaft beinhalten soll, die FAQ, die der Admin selbst hinzufügen und beantworten kann, sowie Verlinkungen zu weiteren Social Media Kanälen der Spielergemeinschaft, die sich im Footer befinden                 |
+| Admin | Rechte verwalten | Der Admin kann registrierten Benutzern unterschiedliche Rollen und Rechte zuweisen |
+
+
+# 9. Architekturentscheidungen
+
+# 10. Qualitätsanforderungen
+
+# 11. Risiken
+
+# 12. Glossar
