@@ -170,27 +170,37 @@ Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei
 
 # 5. Bausteinsicht - Module / Teilsysteme
 
-## 5.1 Homepageaufruf
+### 5.1 Homepageaufruf
 
-- Der Client sendet einen Request über das Internet an den Webserver auf dem das CMS installiert wurde. Der Webserver interpretiert den php Code und gibt die Index Seite in Form von HTML zurück. 
+- Der Client sendet einen Request über das Internet an den Webserver auf dem das CMS installiert wurde. Der Webserver interpretiert den php Code und gibt die Index Seite in Form von HTML zurück. Die Index-Seite integriert CSS und Bootstrap, eine Sidebar, einen Header, einen Footer und ein Sitemenu als Main content. Außerdem prüft die Index Seite, ob eine Session aktiv ist (true oder false). 
+Ist die login Session auf false gesetzt, hat der Benutzer die Möglichkeit, sich zu registrieren oder einzuloggen.
 
-## 5.1 Registrierung
+### 5.2 Registrierung
 
 UML-Aktivitätsdiagramm des Registrier-Vorgangs
 ![UML - Aktivitätsdiagramm Login und Registrieren](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Registrierung.jpg)
 
 Nach erfolgreicher Registrierung und Bestätigungsmail an die angegebene Email-Adresse, wird ein neuer Eintrag in der Datenbank mit den Rechten eines registrierten Benutzers angelegt. Der Benutzer kann sich im folgenden Schritt mit seiner Email-Adresse und seinem Passwort einloggen.
 
-## 5.2 Login
+### 5.2 Login
 
 UML-Aktivitätsdiagramm des Login-Vorgangs
 ![UML - Aktivitätsdiagramm Login und Registrieren](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Login%20-%20Aktivit%C3%A4tsdiagramm.jpg)
 
-### 5.3 Zustandsdiagramm
 Folgendes Modell beschreibt die jeweiligen Systemzustände im Laufe des Login-Vorgangs:
 ![UML - Zustandsdiagramm Login-System](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-UML%20-%20Login_Zustand.jpg)
 
-## 5.4 Rollen und Rechte der Clients
+### 5.3 Header
+
+### 5.4 Footer
+
+### 5.5 Sidebar
+
+### 5.6 Navigation
+
+# 6 Clients
+
+### 6.1  Rollen und Rechte der Clients
 ![image](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Usecase%20Homepage%20v2.jpg)
 | **Bezeichnung Akteur** | **Beziehung** |                                               **Beschreibung**                                               |
 |:------------------:|:----------------:|:------------------------------------------------------------------------------------------------------------:|
@@ -210,6 +220,10 @@ Folgendes Modell beschreibt die jeweiligen Systemzustände im Laufe des Login-Vo
 |  Admin | Seiteninhalte ändern  | Der Admin kann Inhalte verfassen und bereitstellen. Dazu gehören neben Events und Newsbeiträgen auch der Begrüßungstext auf der Startseite, die About us Seite, die eine kurze Beschreibung der Spielergemeinschaft beinhalten soll, die FAQ, die der Admin selbst hinzufügen und beantworten kann, sowie Verlinkungen zu weiteren Social Media Kanälen der Spielergemeinschaft, die sich im Footer befinden                 |
 | Admin | Rechte verwalten | Der Admin kann registrierten Benutzern unterschiedliche Rollen und Rechte zuweisen |
 
+### 6.2 Admin-GUI 
 
-### Aktivitätsdiagramm
-Basierend auf o.g. Userstories wurde folgendes UML-Aktivitätsdiagramm erstellt:
+# Qualitätsanforderungen
+
+# Risiken
+
+# Glossar
