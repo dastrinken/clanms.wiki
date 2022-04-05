@@ -175,7 +175,7 @@ UML-Aktivitätsdiagramm des Login-Vorgangs
 ![image](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Usecase%20Homepage%20v2.jpg)
 | **Bezeichnung Akteur** | **Beziehung** |                                               **Beschreibung**                                               |
 |:------------------:|:----------------:|:------------------------------------------------------------------------------------------------------------:|
-| Registrieren - [Gast]              | Nutzer hat die Möglichkeit, sich zu registrieren                                                           |
+| Gast | Registrieren              | Nutzer hat die Möglichkeit, sich zu registrieren                                                           |
 | Gast, registrierter User, Mitglied, Moderator, Admin | Inhalt     | Nutzer kann die Inhalte der Seite betrachten |
 | Gast, registrierter User, Mitglied, Moderator, Admin | Design ändern | Nutzer haben die Möglichkeit, den Darkmode über einen Schieberegler ein- oder auszuschalten
 | registrierter User, Mitglied, Moderator | Account löschen | Nutzer haben die Möglichkeit, ihren eigenen Account zu löschen. Der Admin Account kann nicht gelöscht werden. |
