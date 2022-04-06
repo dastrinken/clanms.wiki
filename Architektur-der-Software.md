@@ -111,6 +111,8 @@ Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei
 
 ### 3.1 Fachlicher Kontext
 
+-> Abbildung System (Webserver) und Clients (Admin am Desktop, Moderator am Tablet, Gast am Smartphone etc.)
+
 **Spielerinteressenbezogene Inhalte:**
 - Das CM System wird nach der Installation als Webseite auf einem Webserver aufgesetzt und enthält sämtliche für Spielergemeinschaften relevante Inhalte, einschließlich einem Kalender für Gaming Events oder Conventions, Blogeinträge für die Seitenbetreiber, eine About us Seite, FAQ, Verlinkungen zur eigenen Social Media Präsenz nach Bedarf und die Möglichkeit, den Clan oder die Gilde durch eine Registrierfunktion vergrößern zu lassen.
 - Unterschiedliche Clients haben unterschiedliche Rechte.
@@ -175,16 +177,16 @@ Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei
 
 # 5. Bausteinsicht - Module / Teilsysteme
 
-### 5.1 Ebene 1: Website
+### 5.1 Ebene 1: Website (System)
 
 ![ClanMS - UML Systemkontext](http://87.106.169.186/images/ClanMS-Systemkontext.jpg)
 
-### 5.2 Ebene 2: Datenbanksystem
+### 5.2 Ebene 2: einzelne Bestandteile des Systems (content)
 ...
-### 5.3 Ebene 3: Admin-GUI
+### 5.3 Ebene 3: contentaufteilung (Galerie, Kalender,..)
 ...
 
-# 6. Laufzeitsicht
+# 6. Laufzeitsicht (Requestvorgang beschreiben)
 
 ### 6.1 Installation
 
@@ -247,7 +249,7 @@ Folgendes Modell beschreibt die jeweiligen Systemzustände im Laufe des Login-Vo
 
 # 8. Querschnittliche Konzepte
 
-### 8.1   Rollen und Rechte der Clients
+### 8.1   Rollen und Rechte der Clients (muss in die Spezifikation verschoben werden)
 ![image](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Usecase%20Homepage%20v2.jpg)
 | **Bezeichnung Akteur** | **Beziehung** |                                               **Beschreibung**                                               |
 |:------------------:|:----------------:|:------------------------------------------------------------------------------------------------------------:|
@@ -273,7 +275,7 @@ Folgendes Modell beschreibt die jeweiligen Systemzustände im Laufe des Login-Vo
 
 # 9. Architekturentscheidungen
 
-# 10. Qualitätsanforderungen
+# 10. Qualitätsanforderungen (nicht erforderlich)
 
 ### 10.1 Qualitätsbaum
 
@@ -281,7 +283,7 @@ Folgendes Modell beschreibt die jeweiligen Systemzustände im Laufe des Login-Vo
 
 ### 10.2 Qualitätsszenarien
 
-# 11. Risiken
+# 11. Risiken (nicht erforderlich)
 
 # 12. Glossar
 - CMS
