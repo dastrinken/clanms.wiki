@@ -51,6 +51,20 @@ Hier wird das tatsächliche Product Backlog aufgeführt...
 
 ## 2.1 1. Sprint
 
+| User Story | Komplexität | Priorität
+|:-------------------------------------------------------------------------------:|:---------:|:---------:|
+|Erste Layout und GUI-Entwürfe erstellen| 1 | 3 |
+|Dateisystem (vorläufig) anlegen| 1 | 3 |
+|Datenbank vorbereiten und einrichten (Grundeinstellung, Benutzer anlegen)| 2 | 3 |
+|Wikipages auf github ausfüllen| 0 | 0 |
+|Sichtbare Homepage (Als Besucher möchte ich die Homepage der Gilde / des Clans besuchen können.)| 2 | 3 |
+|Log-In System: Registrieren (Als Besucher der Webseite möchte ich die Möglichkeit haben ein Benutzerkonto zu registrieren.) | 5 | 3 |
+|Alpha Version eines Adminbereichs? (Als Admin möchte ich einen eigenen Bereich zur Verfügung haben um die Seite zu verwalten.) | 2 | 1 |
+|
+
+
+
+ 
 ## 2.2 2. Sprint
 
 ## 2.3 3. Sprint
