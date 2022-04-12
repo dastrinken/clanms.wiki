@@ -107,7 +107,25 @@ Nachfolgendes Dokument soll einen Überblick über das gesamte System und auch j
 
 # 3. Kontextabgrenzungen
 
-Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei sowohl der fachliche (Benutzer / Akteure) als auch der technische Kontext (Systeme / Schnittstellen).
+_Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei sowohl der fachliche (Benutzer / Akteure) als auch der technische Kontext (Systeme / Schnittstellen)._
+
+_-> Bausteinsicht der obersten Ebene:_
+_Abbildung_
+
+_Fachlicher Kontext. Akteur: Administrator und andere Rollen, Nachbarsysteme fallen weg, da nicht vorhanden_
+_-> Welche Grundsätzlichen Akteure oder Stakeholder hat man?_
+_-> Wer nutzt das System?_
+_bsp: Admin arbeitet an Desktop/Computeransicht, andere _
+
+_Datenbank fällt mit ins System _
+
+Technische Betrachtung: Wie wird das System betrieben, wie werden die Nachbarsysteme betrieben
+ zb Linux Server auf dem das System läuft, Schnittstelle mit anderen 
+Wie werden die Nachbarsysteme auf dem Mainframe etc. betrieben? Cloudservice?
+Auf welche Art und Weise (technisch) werden Kundendaten ausgetauscht? (Restschnittstelle, Protokoll, FTP).
+-> Administrator am PC, Moderator Smartphone, Gast tablet etc.
+
+
 
 ### 3.1 Fachlicher Kontext
 
@@ -146,6 +164,14 @@ Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei
 
 # 4. Lösungsstrategie
 
+_-> nicht die Qualitätsziele,_
+_stattdessen: oberflächliche Beschreibung der Anwendung(technisch), welche Technologien werden verwendet?_
+_Linux Anwendung mit normalen Webserver mit Datenbank in PHP, mit Bootstrap_
+_-> beschreibung der Technologie_
+_DB: SQL (Maria DB)_
+_Apache Webserver,_
+
+
 ### 4.1 Einstieg in die Lösungsstrategie
 
 
@@ -174,6 +200,24 @@ Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei
 
 # 5. Bausteinsicht - Module / Teilsysteme
 
+Unterschiedliche Ebenen: Von der oberen in die untere Ebene wird es immer verfeinert
+- Gliederung
+
+_in jeder Ebene hat man eine Whitebox (oder mehrere) und da drin sieht man, welche Bestandteile der Baustein hat_
+_-> Wie ist das System intern aufgebaut._
+_A hat Verbindung oder Abhängigkeit zu B_
+_-> Whitebox Template_
+_Wenn man eine Whitebox beschreibt (das System):_
+_Tabelle, Name, Übersichtsdiagramm, welche lokalen Bausteine (Blackboxen zb A und B) gibt es, welche lokalen Beziehungen und Abhängigkeiten gibt es, welche Entwurfsentscheidungen gibt es, was hat man verworfen_
+_-> Whitebox Template und Blackboxtemplate_
+_-> Wie wurde System aufgeteilt?_
+
+_System: Clan MS_
+_Fachliche Aufteilung zB Content: Galerie, Kalender, ..
+Events braucht Informationen über Mitglieder = Abhängigkeit: Schnittstelle, um Nutzerdaten zu verwalten
+
+
+
 ### 5.1 Ebene 1: Website (System)
 ...
 ### 5.2 Ebene 2: einzelne Bestandteile des Systems (content)
@@ -183,11 +227,17 @@ Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei
 
 # 6. Laufzeitsicht (Requestvorgang beschreiben)
 
-### 6.1 Installation
+_-> Verallgemeinern: wie sieht eine Requestverarbeitung aus?_
+_Browser löst Request aus, wenn man zb auf login klickt, wie wird der Request in der Anwendung verarbeitet,_
+_Nutzer triggert Request, php interpretiert Request, bezieht die Datenbank mit ein (Datenbankzugriff), Ergebnisseite wird gerendert/aufgebaut und der Browser, der den Request ausgelöst hat, erhält Request_
+
+Front controller: index php nimmt immer Anfrage an und macht damit etwas
+
+### 6.1 Installation (verschieben in querschnittliche Konzepte)
 
 ![Installation](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Ablauf%20Installation.jpg)
 
-### 6.2 Seitenaufruf
+### 6.2 Seitenaufruf -> Sequenzdiagramm erstellen: Wann wird was getriggert, footer, header, menü etc.
 
 - Der Client sendet einen Request über das Internet an den Webserver auf dem das CMS installiert wurde. Der Webserver interpretiert den php Code und gibt die Index Seite in Form von HTML zurück. 
 
@@ -208,14 +258,14 @@ Ist eine Session aktiv, werden die Sign-up und Login-Buttons mit Hilfe einer if-
 - Die Default-Einstellung integriert den Kalender und einen Willkommenstext rechts neben dem Kalender, sie entspricht dem "Home" Bereich in der Navigation
 
 
-### 6.3 Registrierung
+### Registrierung - 
 
 UML-Aktivitätsdiagramm des Registrier-Vorgangs
 ![UML - Aktivitätsdiagramm Login und Registrieren](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Registrierung.jpg)
 
 Nach erfolgreicher Registrierung und Bestätigungsmail an die angegebene Email-Adresse, wird ein neuer Eintrag in der Datenbank mit den Rechten eines registrierten Benutzers angelegt. Der Benutzer kann sich im folgenden Schritt mit seiner Email-Adresse und seinem Passwort einloggen.
 
-### 6.4 Login
+### Login
 
 UML-Aktivitätsdiagramm des Login-Vorgangs
 ![UML - Aktivitätsdiagramm Login und Registrieren](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Login%20-%20Aktivit%C3%A4tsdiagramm.jpg)
@@ -225,6 +275,9 @@ Folgendes Modell beschreibt die jeweiligen Systemzustände im Laufe des Login-Vo
 
 
 # 7. Verteilungssicht
+
+Klassiker: Deployment Diagramme; Browser, Endnutzer Devices,..
+Auf Smartphone/Tablet/PC ist Browser installiert, Dateien/CSS, php files liegen liegen auf Apache webserver, wo sind die Bauteile verteilt? auf Webserver/Rechner, Apache Dienst und Maria DB Dienst
 
 ### 7.1 Infrastruktur der einzelnen Seitenbestandteile
 
@@ -243,6 +296,9 @@ Folgendes Modell beschreibt die jeweiligen Systemzustände im Laufe des Login-Vo
 
 
 # 8. Querschnittliche Konzepte
+
+_3 Schicht Architektur: Browser, Webserver und Datenbank
+-> Beschreibung, wie wird der Zugriff auf die Datenbank gemacht: Tutorial für Datenbank Zugriff, lesen, schreiben, löschen, inklusive Quellcode
 
 ### 8.1   Rollen und Rechte der Clients (muss in die Spezifikation verschoben werden)
 ![image](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Usecase%20Homepage%20v2.jpg)
@@ -270,17 +326,7 @@ Folgendes Modell beschreibt die jeweiligen Systemzustände im Laufe des Login-Vo
 
 # 9. Architekturentscheidungen
 
-# 10. Qualitätsanforderungen (nicht erforderlich)
-
-### 10.1 Qualitätsbaum
-
-![image](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Qualitätsbaum.jpg)
-
-### 10.2 Qualitätsszenarien
-
-# 11. Risiken (nicht erforderlich)
-
-# 12. Glossar
+# 10. Glossar
 - CMS
 - Session
 - Clan / Gilde
