@@ -111,7 +111,7 @@ Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei
 
 ### 3.1 Fachlicher Kontext
 
-![Kontextabgrenzung - Fachlicher Kontext](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Systemkontext.drawio.png)
+![Kontextabgrenzung - Fachlicher Kontext](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Systemkontext.jpg)
 
 **Spielerinteressenbezogene Inhalte:**
 - Das CM System wird nach der Installation als Webseite auf einem Webserver aufgesetzt und enthält sämtliche für Spielergemeinschaften relevante Inhalte, einschließlich einem Kalender für Gaming Events oder Conventions, Blogeinträge für die Seitenbetreiber, eine About us Seite, FAQ, Verlinkungen zur eigenen Social Media Präsenz nach Bedarf und die Möglichkeit, den Clan oder die Gilde durch eine Registrierfunktion vergrößern zu lassen.
@@ -121,31 +121,28 @@ Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei
 - Der Admin setzt die Webseite auf einem Webserver auf und hat alle verfügbaren Rechte, inklusive Zugriff auf das Admin-GUI. Er kann Mitgliedern die Rolle von Moderatoren zuweisen. Der Admin kann sich die eigenen Rechte nicht entziehen und auch niemand anderen als Admin ernennen.
 
 **Gast**
-- Ein Gast ist ein Besucher ohne Account und hat die wenigsten Rechte. Abgesehen von der Möglichkeit, sich zu registrieren, hat er ausschließlich Leserechte.
+- Ein Gast ist ein Besucher ohne Account und hat die wenigsten Rechte. Abgesehen von der Möglichkeit, sich zu registrieren, hat er ausschließlich Leserechte. Das System liefert ihm also auf Anfrage die Homepage.
 
 **Registrierter User**
 - Registrierte Benutzer besitzen neben Leserechten noch ein Profil mit eigenem Profilbild und können Kommentare verfassen.
 
 **Mitglied**
-- Mitglieder sind bereits registrierte und eingeloggte Besucher, die von dem Admin als Mitglied des Clans oder der Gilde ernannt werden. Sie besitzen ein eigenes Profil mit Profilbild, welches sie löschen oder ändern können. Zusätzlich zu den Rechten von registrierten Benutzern können sie sich für Events anmelden.
+- Mitglieder sind bereits registrierte und eingeloggte Besucher, die von dem Admin als Mitglied des Clans oder der Gilde ernannt werden. Sie besitzen ein eigenes Profil mit Profilbild, welches sie löschen oder ändern können. Zusätzlich zu den Rechten von registrierten Benutzern haben sie Zugriff auf das Eventsystem, sie können sich also zu eingetragenen Events anmelden und ihre eigenen Anmeldungen verwalten.
 
 **Moderator**
-- Moderatoren besitzen die gleichen Rechte wie Mitglieder. Zusätzlich können sie Kommentare von Mitgliedern ändern und löschen, sowie eigene Newsbeiträge und Galerien erstellen, eigene Bilder hochladen und verwalten. Moderatoren haben die Aufgabe, Kommentare und Bilder von allen Nutzern zu überprüfen und freizuschalten, ändern oder zu löschen.
+- Moderatoren besitzen die gleichen Rechte wie Mitglieder. Zusätzlich können sie Kommentare von Mitgliedern ändern und löschen, sowie eigene Newsbeiträge und Gallerien erstellen, eigene Bilder hochladen und verwalten. Moderatoren haben die Aufgabe, Kommentare und Bilder von allen Nutzern zu überprüfen und freizuschalten, ändern oder zu löschen.
 
 
 ### 3.2 Technischer Kontext
 
-**Datenbank**
-- Für sämtliche Seiteninhalte und Daten, sowie Profile und Profilbilder für registrierte User wird eine Datenbank an die Webseite angebunden, in der über das Admin-Gui sämtliche Inhalte verwaltet werden können.
+![Kontextabgrenzung - Technischer Kontext](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Technischer%20Kontext.jpg)
 
-**Bootstrap**
-- Bootstrap wird als CSS Datei für das Design integriert
+**Apache Webserver**
 
-**Admin-GUI**
-- Das Admin-GUI ist eine Schnittstelle zwischen dem Admin und der Datenbank, eine ausschließlich für den Admin angefertigte Benutzeroberfläche, mit der der Admin sämtliche Seiteninhalte auf vereinfachte Weise ohne jegliche Programmier- oder HTML und CSS Kenntnisse verwalten kann.
+**Webbrowser**
 
-**Webserver**
-- Das System muss auf einem Webserver installiert werden
+**Endgerät**
+
 
 # 4. Lösungsstrategie
 
