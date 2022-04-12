@@ -179,7 +179,7 @@ Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei
 
 ### 5.1 Ebene 1: Website (System)
 
-![ClanMS - UML Systemkontext](http://87.106.169.186/images/ClanMS-Systemkontext.jpg)
+![ClanMS - UML Systemkontext](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Systemkontext.drawio.png)
 
 ### 5.2 Ebene 2: einzelne Bestandteile des Systems (content)
 ...
