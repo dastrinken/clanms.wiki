@@ -111,7 +111,7 @@ Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei
 
 ### 3.1 Fachlicher Kontext
 
--> Abbildung System (Webserver) und Clients (Admin am Desktop, Moderator am Tablet, Gast am Smartphone etc.)
+![Kontextabgrenzung - Fachlicher Kontext](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Systemkontext.drawio.png)
 
 **Spielerinteressenbezogene Inhalte:**
 - Das CM System wird nach der Installation als Webseite auf einem Webserver aufgesetzt und enthält sämtliche für Spielergemeinschaften relevante Inhalte, einschließlich einem Kalender für Gaming Events oder Conventions, Blogeinträge für die Seitenbetreiber, eine About us Seite, FAQ, Verlinkungen zur eigenen Social Media Präsenz nach Bedarf und die Möglichkeit, den Clan oder die Gilde durch eine Registrierfunktion vergrößern zu lassen.
