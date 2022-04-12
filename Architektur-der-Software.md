@@ -276,8 +276,8 @@ Folgendes Modell beschreibt die jeweiligen Systemzustände im Laufe des Login-Vo
 
 # 7. Verteilungssicht
 
-Klassiker: Deployment Diagramme; Browser, Endnutzer Devices,..
-Auf Smartphone/Tablet/PC ist Browser installiert, Dateien/CSS, php files liegen liegen auf Apache webserver, wo sind die Bauteile verteilt? auf Webserver/Rechner, Apache Dienst und Maria DB Dienst
+_Klassiker: Deployment Diagramme; Browser, Endnutzer Devices,.._
+_Auf Smartphone/Tablet/PC ist Browser installiert, Dateien/CSS, php files liegen liegen auf Apache webserver, wo sind die Bauteile verteilt? auf Webserver/Rechner, Apache Dienst und Maria DB Dienst_
 
 ### 7.1 Infrastruktur der einzelnen Seitenbestandteile
 
@@ -297,10 +297,10 @@ Auf Smartphone/Tablet/PC ist Browser installiert, Dateien/CSS, php files liegen 
 
 # 8. Querschnittliche Konzepte
 
-_3 Schicht Architektur: Browser, Webserver und Datenbank
--> Beschreibung, wie wird der Zugriff auf die Datenbank gemacht: Tutorial für Datenbank Zugriff, lesen, schreiben, löschen, inklusive Quellcode
+__3 Schicht Architektur: Browser, Webserver und Datenbank_
+_-> Beschreibung, wie wird der Zugriff auf die Datenbank gemacht: Tutorial für Datenbank Zugriff, lesen, schreiben, löschen, inklusive Quellcode_
 
-### 8.1   Rollen und Rechte der Clients (muss in die Spezifikation verschoben werden)
+### 8.1   Rechte und Rollenkonzept (muss in die Spezifikation verschoben werden)
 ![image](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Usecase%20Homepage%20v2.jpg)
 | **Bezeichnung Akteur** | **Beziehung** |                                               **Beschreibung**                                               |
 |:------------------:|:----------------:|:------------------------------------------------------------------------------------------------------------:|
