@@ -5,7 +5,7 @@ Zu beginn des Projektes wurden im Laufe eines Workshops Ideen gesammelt, welche 
 
 Ideen Projektname: ClanMS, 
 
-|Nr.| Akteur            |        Funktion                                                                                              |
+|Nr.| Akteur            |        User Story                                                                                              |
 |:--:|:-----------------:|:------------------------------------------------------------------------------------------------------------:|
 |1| Besucher | Als Besucher möchte ich eine Homepage der Gilde oder des Clans sehen können                                           |
 |2| Besucher | Als Besucher möchte ich Informationen über die Gilde/Clan abrufen können                                              |
@@ -60,11 +60,66 @@ Hier wird das tatsächliche Product Backlog aufgeführt...
 |Sichtbare Homepage (Als Besucher möchte ich die Homepage der Gilde / des Clans besuchen können.)| 2 | 3 |
 |Log-In System: Registrieren (Als Besucher der Webseite möchte ich die Möglichkeit haben ein Benutzerkonto zu registrieren.) | 5 | 3 |
 |Alpha Version eines Adminbereichs? (Als Admin möchte ich einen eigenen Bereich zur Verfügung haben um die Seite zu verwalten.) | 2 | 1 |
-|
 
 
+![Kanboard 1. Sprint](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/1.Sprint.png)
 
- 
 ## 2.2 2. Sprint
 
+| User Story | Komplexität | Priorität
+|:-------------------------------------------------------------------------------:|:---------:|:---------:|
+|Design: Platzierung Kalender (Wo platzieren wir den Kalender? Gibt es eine Miniaturansicht auf der Landingpage? Können wir das responsive lösen?) | 1 | 1 |
+| Kalender: Prototyp erstellen (Als Besucher der Seite möchte ich einen Kalender sehen können. (Später mit Events, Terminen etc.)) | 2 | 1 |
+| Log-In System: Anmelden (Als Nutzer möchte ich mich im System mit Nutzername und Passwort anmelden.) | 2 | 2 |
+| Ändern von Anmeldeinformationen (Als Nutzer möchte ich meine Anmeldeinformationen (passwort, email) ändern können.) | 2 | 1 |
+| Gespeicherte Nutzerdaten und eigenes Konto komplett löschen. (Als Nutzer möchte ich mein Nutzerkonto und alle damit verbundenen Daten endgültig Löschen können.) | 2 | 2 |
+| Login-System: Benutzerprofilseite (Wenn Login funktioniert, sollte der Benutzer eine eigene Seite für Profileinstellungen etc. haben.) | 2 | 1 |
+| Profilbild für den eigenen Account festlegen. (Als Nutzer möchte ich ein Profilbild auswählen können.) | 3 | 1 |
+| Prototyp: Automatisierte Installation des gesamten CMS (Als Administrator möchte ich das System weitestgehend automatisiert installieren können.) | 4 | 2 |
+| Dokumentation schreiben | 2 | 3 |
+
+![Kanboard 2. Sprint](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/2.Sprint.PNG)
+
 ## 2.3 3. Sprint
+
+| User Story | Komplexität | Priorität
+|:-------------------------------------------------------------------------------:|:---------:|:---------:|
+| Bildergalerie (Als Mitglied möchte ich Screenshots / Bilder in eine Galerie hochladen können.) | 3 | 2 |
+| Newsbeiträge erstellen (Als Moderator oder Organisator möchte ich Newsbeiträge verfassen und veröffentlichen können.) | 4 | 3 |
+| Erweiterung der Kalenderfunktion: Events eintragen und bearbeiten. (Als Moderator möchte ich Events im Kalender eintragen können.) | 4 | 3 |
+| Rollen- und Rechteverwaltung der registrierten Nutzer. | 2 | 2 |
+| Sicherheit: Möglichkeit Nutzerprofile zu löschen und zu bannen. | 2 | 1 |
+| Dokumentation schreiben | 2 | 3 |
+
+
+
+![Kanboard 3. Sprint](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/3.Sprint.PNG)
+
+## 2.4 4. Sprint
+
+| User Story | Komplexität | Priorität
+|:-------------------------------------------------------------------------------:|:---------:|:---------:|
+| Kalendersicht, Events (Als Besucher möchte ich alle relevanten Termine (Anstehende Events, Streams o.ä.) sehen können (Kalender/Infobox/News).) | 3 | 3 |
+| Kalender erweitern um Anmeldefunktion für registrierte Mitglieder. (Als Mitglied möchte ich mich zu Events im Kalender eintragen können.) | 4 | 0 |
+| Erweiterung des Profils: Mitgliedsstatus (Als Mitglied möchte ich, dass mein Mitgliedsstatus im Profil erkennbar ist.) |  1 | 0 |
+| Gruppen-/ Rechtesystem (Als Administrator möchte ich individuelle Benutzergruppen erstellen und deren Rechte verwalten können.) | 6 | 3 |
+| Dokumentation schreiben | 2 | 3 |
+
+
+![Kanboard 4. Sprint](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/4.Sprint.PNG)
+
+## 2.5 5. Sprint
+
+| User Story | Komplexität | Priorität
+|:-------------------------------------------------------------------------------:|:---------:|:---------:|
+| Informationen über den Anbieter/Spielergemeinschaft (Als Besucher möchte ich Informationen über die Gilde/Clan abrufen können. Dazu soll ein erster Entwurf (wie es aussehen könnte) angelegt werden.) | 1 | 1 |
+| Kommentarfunktion für registrierte Nutzer (Als Nutzer möchte ich Kommentare unter Beiträgen posten können. Diese müssen noch von einem Moderator/Administrator öffentlich geschaltet werden.) | 4 | 2 |
+| Erweiterung der Kommentarfunktion (Kommentare von Mitgliedern bedürfen keiner weiteren Prüfung durch Moderator / Administrator vor der veröffentlichung.) | 2 | 2 |
+| Möglichkeit zur Verwaltung von Nutzerbeiträgen (Als Moderator möchte ich Uploads und Kommentare von nicht-mitgliedern vor Veröffentlichung überprüfen können.) | 2 | 1 |
+| Verwaltung der Landingpage (Als Administrator möchte ich einen eigenen Willkommenstext für die Landingpage festlegen können.) | 1 | 2 |
+| Verwaltung der Bildergalerie für Mitglieder. (Als Administrator möchte ich Kategorien und Gruppierungen / Unterseiten in der Galerie erstellen und verwalten können.) | 3 | 1 |
+| Eventanmeldungen verwalten | 4 | 1 |
+| Automatisierte Installation des Systems | 4 | 0 |
+| Dokumentation schreiben | 2 | 3 |
+
+![Kanboard 5. Sprint](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/5.Sprint.PNG)
