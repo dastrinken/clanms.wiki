@@ -116,7 +116,6 @@ _Fachlicher Kontext. Akteur: Administrator und andere Rollen, Nachbarsysteme fal
 _-> Welche Grundsätzlichen Akteure oder Stakeholder hat man?_
 _-> Wer nutzt das System?_
 _bsp: Admin arbeitet an Desktop/Computeransicht, andere _
-
 _Datenbank fällt mit ins System _
 
 Technische Betrachtung: Wie wird das System betrieben, wie werden die Nachbarsysteme betrieben
