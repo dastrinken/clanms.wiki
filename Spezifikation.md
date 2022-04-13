@@ -6,7 +6,7 @@ Zu beginn des Projektes wurden im Laufe eines Workshops Ideen gesammelt, welche 
 Ideen Projektname: ClanMS, 
 
 |Nr.| Akteur            |        User Story                                                                                              |
-|:--:|:-----------------:|:------------------------------------------------------------------------------------------------------------:|
+|:--:|-----------------|------------------------------------------------------------------------------------------------------------|
 |1| Besucher | Als Besucher möchte ich eine Homepage der Gilde oder des Clans sehen können                                           |
 |2| Besucher | Als Besucher möchte ich Informationen über die Gilde/Clan abrufen können                                              |
 |3| Besucher | Als Besucher möchte ich, dass die Seitenbetreiber sich an die DSGVO halten (Cookies, Datenschutzbestimmungen usw.)    |
@@ -67,7 +67,7 @@ Hier wird das tatsächliche Product Backlog aufgeführt...
 ## 2.2 2. Sprint
 
 | Nr | User Story | Komplexität | Priorität
-|:--:|:-------------------------------------------------------------------------------:|:---------:|:---------:|
+|:--:|-------------------------------------------------------------------------------|:---------:|:---------:|
 |2.1 |Design: Platzierung Kalender (Wo platzieren wir den Kalender? Gibt es eine Miniaturansicht auf der Landingpage? Können wir das responsive lösen?) | 1 | 1 |
 | 2.2 | Kalender: Prototyp erstellen (Als Besucher der Seite möchte ich einen Kalender sehen können. (Später mit Events, Terminen etc.)) | 2 | 1 |
 | 2.3 | Log-In System: Anmelden (Als Nutzer möchte ich mich im System mit Nutzername und Passwort anmelden.) | 2 | 2 |
@@ -83,7 +83,7 @@ Hier wird das tatsächliche Product Backlog aufgeführt...
 ## 2.3 3. Sprint
 
 | Nr | User Story | Komplexität | Priorität
-|:--:|:-------------------------------------------------------------------------------:|:---------:|:---------:|
+|:--:|-------------------------------------------------------------------------------|:---------:|:---------:|
 | 3.1 | Bildergalerie (Als Mitglied möchte ich Screenshots / Bilder in eine Galerie hochladen können.) | 3 | 2 |
 | 3.2 | Newsbeiträge erstellen (Als Moderator oder Organisator möchte ich Newsbeiträge verfassen und veröffentlichen können.) | 4 | 3 |
 | 3.3 | Erweiterung der Kalenderfunktion: Events eintragen und bearbeiten. (Als Moderator möchte ich Events im Kalender eintragen können.) | 4 | 3 |
@@ -98,7 +98,7 @@ Hier wird das tatsächliche Product Backlog aufgeführt...
 ## 2.4 4. Sprint
 
 | Nr | User Story | Komplexität | Priorität
-|:--:|:-------------------------------------------------------------------------------:|:---------:|:---------:|
+|:--:|-------------------------------------------------------------------------------|:---------:|:---------:|
 | 4.1 | Kalendersicht, Events (Als Besucher möchte ich alle relevanten Termine (Anstehende Events, Streams o.ä.) sehen können (Kalender/Infobox/News).) | 3 | 3 |
 | 4.2 | Kalender erweitern um Anmeldefunktion für registrierte Mitglieder. (Als Mitglied möchte ich mich zu Events im Kalender eintragen können.) | 4 | 0 |
 | 4.3 | Erweiterung des Profils: Mitgliedsstatus (Als Mitglied möchte ich, dass mein Mitgliedsstatus im Profil erkennbar ist.) |  1 | 0 |
@@ -111,7 +111,7 @@ Hier wird das tatsächliche Product Backlog aufgeführt...
 ## 2.5 5. Sprint
 
 | Nr | User Story | Komplexität | Priorität
-|:--:|:-------------------------------------------------------------------------------:|:---------:|:---------:|
+|:--:|-------------------------------------------------------------------------------|:---------:|:---------:|
 | 5.1 | Informationen über den Anbieter/Spielergemeinschaft (Als Besucher möchte ich Informationen über die Gilde/Clan abrufen können. Dazu soll ein erster Entwurf (wie es aussehen könnte) angelegt werden.) | 1 | 1 |
 | 5.2 |Kommentarfunktion für registrierte Nutzer (Als Nutzer möchte ich Kommentare unter Beiträgen posten können. Diese müssen noch von einem Moderator/Administrator öffentlich geschaltet werden.) | 4 | 2 |
 | 5.3 | Erweiterung der Kommentarfunktion (Kommentare von Mitgliedern bedürfen keiner weiteren Prüfung durch Moderator / Administrator vor der veröffentlichung.) | 2 | 2 |
