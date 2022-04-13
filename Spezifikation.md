@@ -49,11 +49,11 @@ Ideen Projektname: ClanMS,
 
 Hier wird das tatsächliche Product Backlog aufgeführt...
 
-## 2.1 1. Sprint
+## 2.1 Backlog 1. Sprint
 
 | Nr | User Story | Komplexität | Priorität
 |:--:|:-------------------------------------------------------------------------------:|:---------:|:---------:|
-| 1.1 ||Erste Layout und GUI-Entwürfe erstellen| 1 | 3 |
+| 1.1 |Erste Layout und GUI-Entwürfe erstellen| 1 | 3 |
 | 1.2 |Dateisystem (vorläufig) anlegen| 1 | 3 |
 | 1.3 |Datenbank vorbereiten und einrichten (Grundeinstellung, Benutzer anlegen)| 2 | 3 |
 | 1.4 |Wikipages auf github ausfüllen| 0 | 0 |
@@ -61,10 +61,48 @@ Hier wird das tatsächliche Product Backlog aufgeführt...
 | 1.6 |Log-In System: Registrieren (Als Besucher der Webseite möchte ich die Möglichkeit haben ein Benutzerkonto zu registrieren.) | 5 | 3 |
 | 1.7 |Alpha Version eines Adminbereichs? (Als Admin möchte ich einen eigenen Bereich zur Verfügung haben um die Seite zu verwalten.) | 2 | 1 |
 
+### 2.1.1 Einzelne User Stories
 
+
+#### Erste Layout und GUI-Entwürfe erstellen 
+
+Zu Beginn sollen verschiedene Layout und GUI-Entwürfe erstellt und diskutiert werden, um die Ästhetik des Projekts besser zu greifen. 
+
+
+
+#### Dateisystem (vorläufig) anlegen 
+
+Ein vorläufiges Dateisystem soll angelegt werden, um die dem Projekt unterliegende Struktur zu definieren
+
+#### Sichtbare Homepage
+
+User Story: Als Besucher möchte ich die Homepage der Gilde / des Clans besuchen können.  
+Auf Basis der Layout- und GUI-Entwürfe soll ein erster sichtbarer Prototyp der Homepage erstellt werden
+
+#### Datenbank 
+
+Die dem System unterliegende Datenbank soll modelliert, vorbereitet und eingerichtet werden.  
+Teilaufgaben:
+* Datenbankmodell anlegen
+* Datenbanknutzer mit Passwort in MariaDB anlegen
+* dbsettings.php anlegen
+
+#### Log-In System: Registrieren
+User Story: Als Besucher der Webseite möchte ich die Möglichkeit haben ein Benutzerkonto zu registrieren.  
+Als erste funktionale Anforderung soll dem Besucher ermöglicht werden, sich auf der Seite zu registrieren  
+Teilaufgaben:  
+* Formular erstellen (funktional)
+* Formular erstellen (design)
+* Formular in CMS einbinden
+
+#### Alpha Version eines Adminbereichs
+
+Es soll die Grundlage eines Adminbereichs gelegt werden, also Design Entwürfe erstellen und als HTML umsetzen.
+
+#### Überblick Kanboard des 1. Sprints
 ![Kanboard 1. Sprint](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/1.Sprint.png)
 
-## 2.2 2. Sprint
+## 2.2 Backlog 2. Sprint
 
 | Nr | User Story | Komplexität | Priorität
 |:--:|-------------------------------------------------------------------------------|:---------:|:---------:|
@@ -80,7 +118,7 @@ Hier wird das tatsächliche Product Backlog aufgeführt...
 
 ![Kanboard 2. Sprint](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/2.Sprint.PNG)
 
-## 2.3 3. Sprint
+## 2.3 Backlog 3. Sprint
 
 | Nr | User Story | Komplexität | Priorität
 |:--:|-------------------------------------------------------------------------------|:---------:|:---------:|
@@ -95,7 +133,7 @@ Hier wird das tatsächliche Product Backlog aufgeführt...
 
 ![Kanboard 3. Sprint](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/3.Sprint.PNG)
 
-## 2.4 4. Sprint
+## 2.4 Backlog 4. Sprint
 
 | Nr | User Story | Komplexität | Priorität
 |:--:|-------------------------------------------------------------------------------|:---------:|:---------:|
@@ -108,7 +146,7 @@ Hier wird das tatsächliche Product Backlog aufgeführt...
 
 ![Kanboard 4. Sprint](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/4.Sprint.PNG)
 
-## 2.5 5. Sprint
+## 2.5 Backlog 5. Sprint
 
 | Nr | User Story | Komplexität | Priorität
 |:--:|-------------------------------------------------------------------------------|:---------:|:---------:|
