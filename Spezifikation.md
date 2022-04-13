@@ -64,7 +64,7 @@ Hier wird das tatsächliche Product Backlog aufgeführt...
 ### 2.1.1 Einzelne User Stories
 
 
-#### Erste Layout und GUI-Entwürfe erstellen 
+#### Erste Layout und GUI-Entwürfe erstellen  
 
 Zu Beginn sollen verschiedene Layout und GUI-Entwürfe erstellt und diskutiert werden, um die Ästhetik des Projekts besser zu greifen. 
 
