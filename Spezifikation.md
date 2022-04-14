@@ -162,7 +162,7 @@ Es soll die Grundlage eines Adminbereichs gelegt werden, also Design Entwürfe e
 
 ![Kanboard 5. Sprint](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/5.Sprint.PNG)
 
-## 3.   Rechte und Rollenkonzept (muss in die Spezifikation verschoben werden)
+## 3.   Rechte und Rollenkonzept
 ![image](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Usecase%20Homepage%20v2.jpg)
 | **Bezeichnung Akteur** | **Beziehung** |                                               **Beschreibung**                                               |
 |:------------------:|:----------------:|:------------------------------------------------------------------------------------------------------------:|
