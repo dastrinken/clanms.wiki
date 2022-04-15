@@ -48,7 +48,8 @@ Idee Projektname: **ClanMS**
 # 2. Backlog
 
 Alle User Stories sind nach den Kriterien Priorität und Komplexität bewertet.  
-Die Priorität wird als ein Wert zwischen 0 und 3 bestimmt, je höher der Wert desto höher die Priorität. Komplexität beschreibt die Story Points die für jeder User Story vergeben wurde, je höher der Wert desto höher die Komplexität. 
+Die Priorität wird als ein Wert zwischen 0 und 3 bestimmt, je höher der Wert desto höher die Priorität.  
+Komplexität beschreibt die Story Points, die für jeder User Story vergeben wurde, je höher der Wert desto höher die Komplexität. 
 
 ## 2.1 Backlog 1. Sprint
 
