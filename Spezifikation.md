@@ -3,7 +3,7 @@ Nachfolgend alle Spezifikationsinfos....
 # 1. Erstes Product Backlog
 Zu beginn des Projektes wurden im Laufe eines Workshops Ideen gesammelt, welche Userstories relevant wären und diese in ein erstes Product Backlog eingepflegt.
 
-Ideen Projektname: ClanMS, 
+Idee Projektname: **ClanMS** 
 
 |Nr.| Akteur            |        User Story                                                                                              |
 |:--:|-----------------|------------------------------------------------------------------------------------------------------------|
@@ -51,6 +51,12 @@ Hier wird das tatsächliche Product Backlog aufgeführt...
 
 ## 2.1 Backlog 1. Sprint
 
+Der Fokus des 1. Sprints war es, die Grundlage des Projektes zu legen und erste Ideen und Konzepte für Bestandteile des CMS zu erstellen.
+   
+Zitat Sprint Planning Meeting:  
+> Im ersten Sprint wollen wir eine besuchbare Homepage auf unserer Testinstanz veröffentlichen mit einem funktionierenden Registrier- und Login-System, welche wir am Ende des Sprints demonstrieren wollen.
+ 
+
 | Nr | User Story | Komplexität | Priorität
 |:--:|:-------------------------------------------------------------------------------:|:---------:|:---------:|
 | 1.1 |Erste Layout und GUI-Entwürfe erstellen| 1 | 3 |
@@ -61,7 +67,7 @@ Hier wird das tatsächliche Product Backlog aufgeführt...
 | 1.6 |Log-In System: Registrieren (Als Besucher der Webseite möchte ich die Möglichkeit haben ein Benutzerkonto zu registrieren.) | 5 | 3 |
 | 1.7 |Alpha Version eines Adminbereichs? (Als Admin möchte ich einen eigenen Bereich zur Verfügung haben um die Seite zu verwalten.) | 2 | 1 |
 
-### 2.1.1 Einzelne User Stories
+### 2.1.1 Einzelne User Stories 1. Sprint
 
 
 #### Erste Layout und GUI-Entwürfe erstellen  
@@ -104,6 +110,11 @@ Es soll die Grundlage eines Adminbereichs gelegt werden, also Design Entwürfe e
 
 ## 2.2 Backlog 2. Sprint
 
+Der Fokus des 2. Sprints war es auf die Grundlagen aus dem 1. Sprint auf zu bauen und die ersten CMS-spezifischen Funktionalitäten in das System einzupflegen. Spezifischer Fokus war die Profilseite und das Verwalten von Nutzerdaten  
+ 
+Zitat Sprint Planning Meeting:  
+>Ziel dieses Sprints ist es, ein funktionierendes Login-System mit rudimentärer Account- und Profilverwaltung zu entwickeln.
+
 | Nr | User Story | Komplexität | Priorität
 |:--:|-------------------------------------------------------------------------------|:---------:|:---------:|
 |2.1 |Design: Platzierung Kalender (Wo platzieren wir den Kalender? Gibt es eine Miniaturansicht auf der Landingpage? Können wir das responsive lösen?) | 1 | 1 |
@@ -116,6 +127,62 @@ Es soll die Grundlage eines Adminbereichs gelegt werden, also Design Entwürfe e
 | 2.8 | Prototyp: Automatisierte Installation des gesamten CMS (Als Administrator möchte ich das System weitestgehend automatisiert installieren können.) | 4 | 2 |
 | 2.9 | Dokumentation schreiben | 2 | 3 |
 
+### 2.2.1 Einzelne User Stories 2. Sprint
+
+#### Design Platzierung Kalender
+
+Es sollen Design-Entwürfe und Ideen für den Kalender erstellt und diskutiert werden.
+
+#### Kalender: Prototyp erstellen
+
+User Story: Als Besucher der Seite möchte ich einen Kalender sehen können. (Später mit Events, Terminen etc.)  
+Basierend aus den Entwürfen und Ideen, für den Kalender, soll ein erster Prototyp des Kalenders erstellt werden.
+
+#### Log-In System: Anmelden
+
+User Story: Als Nutzer möchte ich mich im System mit Nutzername und Passwort anmelden.  
+Das Log-In System soll durch eine Anmeldefunktion erweitert werden  
+Teilaufgaben:
+* Formular erstellen (funktional)
+* Formular erstellen (Design)
+* Formular in CMS einbinden 
+
+#### Ändern von Anmeldeinformationen
+
+User Story: Als Nutzer möchte ich meine Anmeldeinformationen (passwort, email) ändern können.
+Die Anmeldedaten des Nutzers sollen, über ein Formular, in seinem User-HUB (Profilseite) änderbar sein  
+Teilaufgaben:  
+* Formular erstellen (funktional)
+* Formular erstellen (Design)
+
+#### Gespeicherte Nutzerdaten und eigenes Konto komplett löschen.
+
+User Story: Als Nutzer möchte ich mein Nutzerkonto und alle damit verbundenen Daten endgültig Löschen können.  
+Der Nutzer soll die Möglichkeit haben, ebenfalls in seinem User-HUB(Profilseite), sein Nutzerkonto und alle damit verbundenen Daten, aus der Datenbank zu löschen  
+Teilaufgaben: 
+* Funktion im User Dashboard anlegen
+* Sicherheitsüberprüfung (Dialog): Passwort erneut eingeben + Popup oder ähnliches "Sind sie sich sicher...?"
+
+#### Profilbild für den eigenen Account festlegen.
+
+User Story: Als Nutzer möchte ich ein Profilbild auswählen können  
+Es soll dem Nutzer ermöglicht werden ein eigenes Profilbild zu wählen und hochzuladen. Dieses soll in der Datenbank gespeichert werden und entsprechend auf der Seite angezeigt werden können  
+Teilaufgaben:
+* Formular um Datenupload erweitern
+* Funktionen für Upload und Bildkodierung
+* Profilseite um Profilbild erweitern
+
+#### Prototyp: Automatisierte Installation des gesamten CMS
+
+User Story: Als Administrator möchte ich das System weitestgehend automatisiert installieren können.  
+Es sollen erste Ideen gesammelt werden und Konzepte erstellt werden, wie sich eine automatisierte Installation des CMS umsetzen lassen würde und ein Prototyp des Ablaufs erstellt werden.  
+Teilaufgaben: 
+* Ablaufmodell erstellen
+* Dateien und Ordner erstellen
+* Prototyp Formulare anlegen 
+
+
+#### Überblick Kanboard 2. Sprint
 ![Kanboard 2. Sprint](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/2.Sprint.PNG)
 
 ## 2.3 Backlog 3. Sprint
