@@ -67,7 +67,7 @@ Zitat Sprint Planning Meeting:
 | 1.6 |Log-In System: Registrieren (Als Besucher der Webseite möchte ich die Möglichkeit haben ein Benutzerkonto zu registrieren.) | 5 | 3 |
 | 1.7 |Alpha Version eines Adminbereichs? (Als Admin möchte ich einen eigenen Bereich zur Verfügung haben um die Seite zu verwalten.) | 2 | 1 |
 
-### 2.1.1 Einzelne User Stories 1. Sprint
+### 2.1.1 User Stories ausformuliert 1. Sprint
 
 
 #### Erste Layout und GUI-Entwürfe erstellen  
@@ -131,7 +131,7 @@ Zitat Sprint Planning Meeting:
 | 2.8 | Prototyp: Automatisierte Installation des gesamten CMS (Als Administrator möchte ich das System weitestgehend automatisiert installieren können.) | 4 | 2 |
 | 2.9 | Dokumentation schreiben | 2 | 3 |
 
-### 2.2.1 Einzelne User Stories 2. Sprint
+### 2.2.1 User Stories ausformuliert 2. Sprint
 
 #### Design Platzierung Kalender
 
@@ -218,7 +218,7 @@ Zitat Sprint Planning Meeting:
 | 3.5 | Sicherheit: Möglichkeit Nutzerprofile zu löschen und zu bannen. | 2 | 1 |
 | 3.6 | Dokumentation schreiben | 2 | 3 |
 
-### 2.3.1 Einzelne User Stories
+### 2.3.1 User Stories ausformuliert 3. Sprint
  
 #### Bildergalerie 
 User Story: Als Mitglied möchte ich Screenshots / Bilder in eine Galerie hochladen können.  
@@ -274,8 +274,9 @@ Der Administrator soll die Möglichkeit haben einzelne Nutzer manuell zu lösche
  
 Teilaufgaben: 
 * Funktion für das Löschen schreiben
-* Funktion In Formular einarbeiten (Button, Dialog)
-
+* Funktion In Formular einarbeiten (Button, Dialog)  
+ 
+#### Überblick Kanboard 3. Sprint
 ![Kanboard 3. Sprint](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/3.Sprint.PNG)
 
 ## 2.4 Backlog 4. Sprint
@@ -291,6 +292,41 @@ Zitat Sprint Planning Meeting:
 | 4.3 | Erweiterung des Profils: Mitgliedsstatus (Als Mitglied möchte ich, dass mein Mitgliedsstatus im Profil erkennbar ist.) |  1 | 0 |
 | 4.4 | Gruppen-/ Rechtesystem (Als Administrator möchte ich individuelle Benutzergruppen erstellen und deren Rechte verwalten können.) | 6 | 3 |
 | 4.5 | Dokumentation schreiben | 2 | 3 |
+
+### 2.4.1 User Stories ausformuliert 4. Sprint
+
+#### Kalendersicht, Events
+User Story: Als Besucher möchte ich alle relevanten Termine (Anstehende Events, Streams o.ä.) sehen können (Kalender/Infobox/News).  
+ 
+Die Funktionalität des Kalenders soll erweitert werden. Das nächstliegende Event soll neben dem Kalender angezeigt werden und eingetragene Events sollen im Kalender angezeigt werden und mit Funktionalität gefüllt werden.  
+ 
+Teilaufgaben: 
+* Erste Ansicht/Frontend: Kalender und das nächste anstehende Event, darunter Liste aller eingetragenen Events
+* Liste der Events soll nicht endlos lang sein (Pagination?)
+* Als angemeldeter Benutzer möchte ich auf einen Block sehen, wie ich mich für Events anmelden kann -> Prototyp für Event Anmeldungen
+* Design vervollständigen: ggf. gestalterisch und strukturell überarbeiten
+* Events im Kalender sichtbar machen (Farbliche Hinterlegung)
+* Bei Click auf entsprechenden Kalendertag Standardansicht mit Eventinfo des geklickten Events ersetzen 
+
+#### Erweiterung des Profils: Mitgliedstatus
+
+User Story: Als Mitglied möchte ich, dass mein Mitgliedsstatus im Profil erkennbar ist.
+
+Aufgabe: User-Profil erweitern
+
+#### Gruppen-/Rechtesystem
+User Story: Als Administrator möchte ich individuelle Benutzergruppen erstellen und deren Rechte verwalten können.  
+  
+Es soll die Möglichkeit geschaffen werden, neue Benutzergruppen zu erstellen und die jeweiligen Berechtigungen pro Nutzergruppe zusetzen.
+Dafür muss Rechtesystem erstellt und systemweit implementiert werden  
+ 
+Teilaufgaben: 
+* Admin: Neue Benutzergruppen erstellen
+* Überlegen wie ein Rechtesystem umsetzbar ist
+* Rechtesystem umsetzen (Datenbank)
+* Rechtüberprüfung als Schranke bei allen bisherigen und zukünftigen Funktionalitäten einbauen
+* Admin-Bereich: Übersicht des Rechtesystems und aller Berechtigungen pro Nutzergruppe
+* Admin: Setzen der Berechtigungen pro Nutzergruppe
 
 
 ![Kanboard 4. Sprint](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/4.Sprint.PNG)
