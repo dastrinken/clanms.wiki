@@ -2,7 +2,7 @@ Das nachfolgende Dokument enthält die gesammelten Informationen zur Systemspezi
 
 Die Userstories selbst wurden jeweils mit dem gesamten Team erarbeitet und anschließend eingepflegt, priorisiert und im Laufe der einzelnen Sprints (größtenteils) Umgesetzt. Zwischen jedem Sprint wurden die einzelnen Punkte neu bewertet und neu Priorisiert.
 
-# 1. Erstes Product Backlog
+# 1. Erstes Product Backlog (vor Entwicklungsstart)
 Zu beginn des Projektes wurden im Laufe eines Workshops Ideen gesammelt, welche Userstories relevant wären und diese in ein erstes Product Backlog eingepflegt.
  
 Idee Projektname: **ClanMS** 
@@ -47,7 +47,7 @@ Idee Projektname: **ClanMS**
 |36| Administrator | (?)Als Administrator möchte ich Belohnungen(Auszeichnungen) für Benutzer anlegen und verteilen.
 |37| Administrator | Als Administrator möchte ich das System weitestgehend automatisiert installieren können.
 
-# 2. Backlog
+# 2. Backlogs (während der Entwicklung)
 
 Alle User Stories sind nach den Kriterien Priorität und Komplexität bewertet.  
 Die Priorität wird als ein Wert zwischen 0 und 3 bestimmt, je höher der Wert desto höher die Priorität.  
