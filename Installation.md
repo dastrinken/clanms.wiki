@@ -44,7 +44,7 @@ Hier kannst du erste Grundeinstellungen der Homepage angeben. Das beinhaltet dei
 
 ### 4. Systemcheck
 
-**Achtung:** An dieser Stelle noch einmal der Hinweis, nach jetzigem Stand gibt es Probleme mit dem Setzen von Dateiberechtigungen. Stelle sicher, dass die Datei ./system/db_settings.php mit den Anfangs beschriebenen Rechten versehen ist, bevor du hier fortfährst!
+**Achtung** An dieser Stelle noch einmal der Hinweis: Nach jetzigem Stand (15.04.2022) gibt es Probleme mit dem Setzen von Dateiberechtigungen. Stelle sicher, dass die Datei ./system/db_settings.php mit den Anfangs beschriebenen Rechten versehen ist, bevor du hier fortfährst!
 
 Hier siehst du, ob die Installationsvoraussetzungen getroffen wurden. Das beinhaltet den Datenbankzugang (solltest du hier eine Warnung sehen, dann solltest du deine Datenbank und/oder die Zugangsdaten noch einmal prüfen bzw. abändern. Wenn es genau so aussieht wie auf folgendem Screenshot, dann kannst du bedenkenlos fortfahren.
 
