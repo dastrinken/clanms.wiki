@@ -16,7 +16,7 @@ Nachfolgende "Checkliste" ist Grundvoraussetzung zur Inbetriebnahme von ClanMS, 
 # Installationsanleitung
 ## Vorarbeit / Erste Schritte
 1. Falls noch nicht geschehen, solltest du als erstes eine neue SQL-Datenbank anlegen (MySQL, MariaDB oder ein anderes kompatibles System). Die Datenbank wird vom Installer automatisch befüllt, du musst hier also nichts selbst einrichten.
-2. Du brauchst einen entsprechenden Datenbankbenutzer, der Zugriff auf die eben eingerichtete Datenbank hat.
+2. Du brauchst einen entsprechenden Datenbankbenutzer, der Zugriff (Tabellen erstellen/ändern) auf die eben eingerichtete Datenbank hat.
 3. Notiere dir sowohl den Namen der Datenbank, den Benutzer und das Passwort, diese brauchst du im Laufe der Installation.
 4. Lade das Projekt (entpackt) in einen entsprechenden Ordner deines Webservers, dafür kannst du zum Beispiel einen FTP-Client nutzen.
 
