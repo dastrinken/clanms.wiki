@@ -2,7 +2,7 @@ Nachfolgend alle Spezifikationsinfos....
 
 # 1. Erstes Product Backlog
 Zu beginn des Projektes wurden im Laufe eines Workshops Ideen gesammelt, welche Userstories relevant wären und diese in ein erstes Product Backlog eingepflegt.
-
+ 
 Idee Projektname: **ClanMS** 
 
 |Nr.| Akteur            |        User Story                                                                                              |
@@ -83,11 +83,13 @@ Ein vorläufiges Dateisystem soll angelegt werden, um die dem Projekt unterliege
 #### Sichtbare Homepage
 
 User Story: Als Besucher möchte ich die Homepage der Gilde / des Clans besuchen können.  
+  
 Auf Basis der Layout- und GUI-Entwürfe soll ein erster sichtbarer Prototyp der Homepage erstellt werden
 
 #### Datenbank 
 
 Die dem System unterliegende Datenbank soll modelliert, vorbereitet und eingerichtet werden.  
+  
 Teilaufgaben:
 * Datenbankmodell anlegen
 * Datenbanknutzer mit Passwort in MariaDB anlegen
@@ -95,7 +97,9 @@ Teilaufgaben:
 
 #### Log-In System: Registrieren
 User Story: Als Besucher der Webseite möchte ich die Möglichkeit haben ein Benutzerkonto zu registrieren.  
+ 
 Als erste funktionale Anforderung soll dem Besucher ermöglicht werden, sich auf der Seite zu registrieren  
+    
 Teilaufgaben:  
 * Formular erstellen (funktional)
 * Formular erstellen (design)
@@ -135,13 +139,16 @@ Es sollen Design-Entwürfe und Ideen für den Kalender erstellt und diskutiert w
 
 #### Kalender: Prototyp erstellen
 
-User Story: Als Besucher der Seite möchte ich einen Kalender sehen können. (Später mit Events, Terminen etc.)  
+User Story: Als Besucher der Seite möchte ich einen Kalender sehen können. (Später mit Events, Terminen etc.) 
+  
 Basierend aus den Entwürfen und Ideen, für den Kalender, soll ein erster Prototyp des Kalenders erstellt werden.
 
 #### Log-In System: Anmelden
 
 User Story: Als Nutzer möchte ich mich im System mit Nutzername und Passwort anmelden.  
+   
 Das Log-In System soll durch eine Anmeldefunktion erweitert werden  
+ 
 Teilaufgaben:
 * Formular erstellen (funktional)
 * Formular erstellen (Design)
@@ -149,8 +156,10 @@ Teilaufgaben:
 
 #### Ändern von Anmeldeinformationen
 
-User Story: Als Nutzer möchte ich meine Anmeldeinformationen (passwort, email) ändern können.
+User Story: Als Nutzer möchte ich meine Anmeldeinformationen (passwort, email) ändern können.  
+ 
 Die Anmeldedaten des Nutzers sollen, über ein Formular, in seinem User-HUB (Profilseite) änderbar sein  
+  
 Teilaufgaben:  
 * Formular erstellen (funktional)
 * Formular erstellen (Design)
@@ -158,7 +167,9 @@ Teilaufgaben:
 #### Gespeicherte Nutzerdaten und eigenes Konto komplett löschen.
 
 User Story: Als Nutzer möchte ich mein Nutzerkonto und alle damit verbundenen Daten endgültig Löschen können.  
+ 
 Der Nutzer soll die Möglichkeit haben, ebenfalls in seinem User-HUB(Profilseite), sein Nutzerkonto und alle damit verbundenen Daten, aus der Datenbank zu löschen  
+ 
 Teilaufgaben: 
 * Funktion im User Dashboard anlegen
 * Sicherheitsüberprüfung (Dialog): Passwort erneut eingeben + Popup oder ähnliches "Sind sie sich sicher...?"
@@ -166,7 +177,9 @@ Teilaufgaben:
 #### Profilbild für den eigenen Account festlegen.
 
 User Story: Als Nutzer möchte ich ein Profilbild auswählen können  
+ 
 Es soll dem Nutzer ermöglicht werden ein eigenes Profilbild zu wählen und hochzuladen. Dieses soll in der Datenbank gespeichert werden und entsprechend auf der Seite angezeigt werden können  
+ 
 Teilaufgaben:
 * Formular um Datenupload erweitern
 * Funktionen für Upload und Bildkodierung
@@ -175,7 +188,9 @@ Teilaufgaben:
 #### Prototyp: Automatisierte Installation des gesamten CMS
 
 User Story: Als Administrator möchte ich das System weitestgehend automatisiert installieren können.  
+ 
 Es sollen erste Ideen gesammelt werden und Konzepte erstellt werden, wie sich eine automatisierte Installation des CMS umsetzen lassen würde und ein Prototyp des Ablaufs erstellt werden.  
+ 
 Teilaufgaben: 
 * Ablaufmodell erstellen
 * Dateien und Ordner erstellen
@@ -187,6 +202,13 @@ Teilaufgaben:
 
 ## 2.3 Backlog 3. Sprint
 
+Ziel des 3. Sprints ist es das System um grundliegende CMS Funktionen, wie das Erstellen und Verwalten von Beiträgen, zu erweitern.  
+ 
+Zitat Sprint Planning Meeting:  
+ 
+> Ziel des 3. Sprints ist es, dem Titel "CMS" gerecht zu werden, in dem wir am Ende des Sprints tatsächlich so viel eigenen Content wie möglich verwalten können.  
+
+ 
 | Nr | User Story | Komplexität | Priorität
 |:--:|-------------------------------------------------------------------------------|:---------:|:---------:|
 | 3.1 | Bildergalerie (Als Mitglied möchte ich Screenshots / Bilder in eine Galerie hochladen können.) | 3 | 2 |
@@ -196,11 +218,71 @@ Teilaufgaben:
 | 3.5 | Sicherheit: Möglichkeit Nutzerprofile zu löschen und zu bannen. | 2 | 1 |
 | 3.6 | Dokumentation schreiben | 2 | 3 |
 
+### 2.3.1 Einzelne User Stories
+ 
+#### Bildergalerie 
+User Story: Als Mitglied möchte ich Screenshots / Bilder in eine Galerie hochladen können.  
 
+Es soll, nicht-funktional, die Grundlage für eine Bildergalerie erstellt werden.  
+ 
+Teilaufgaben:  
+* Design erstellen
+* Layout erstellen
+* Design umsetzen
+* Bootstrap Cards und Carousel einbinden (und ineinander verschachteln) 
+
+#### Newsbeiträge erstellen
+User Story: Als Moderator oder Organisator möchte ich Newsbeiträge verfassen und veröffentlichen können.  
+ 
+Der Admin-Bereich soll erweitert werden. Es soll ermöglicht werden, im Admin-Bereich, Newsbeiträge zu verfassen und zu veröffentlichen.
+Für das Schreiben der Newsbeiträge soll ein Markdown Editor eingebunden werden.  
+ 
+Teilaufgaben: 
+* Admin-Bereich: Struktur erweitern
+* Admin-Bereich: Formular zum Eingeben und Absenden von den wichtigsten Bestandteilen eines Artikels (header, content, author usw.)
+* Frontend: Anzeige aller gespeicherten Artikel
+* Frontend: Anzeige aller zu Artikel gehörenden Kommentare und Vorbereitung auf das Anlegen von Kommentaren (Button und Formular)
+* Untersuchen welchen Markdown-Editor einbinden
+* Markdown-Editor, Copyright Notice und Link zu Repository einbinden
+* Testen: "richtige" Artikel schreiben, Formatierung testen und über CSS optimieren
+
+#### Erweiterung der Kalenderfunktion: Events eintragen und bearbeiten.
+User Story: Als Moderator möchte ich Events im Kalender eintragen können.  
+ 
+Es soll die Möglichkeit geschaffen werden, Events in den Kalender einzutragen und im Admin-Bereich zu verwalten.  
+ 
+Teilaufgaben 
+* Admin-Bereich: Anzeige (Tabelle) aller aktuell eingetragenen Events. Überlegen welche Funktionalitäten benötigt werden (Bearbeiten, Löschen, eingeschränkte Anzeige der Events
+* Admin-Bereich: Möglichkeit zur Erstellung eines neuen Events. (Fromular mit allen notwendigen Feldern) 
+* Datenbank: Anlegen benötigter Tabellen, dem Datenmodell entsprechend
+* Admin-Bereich: Möglichkeit bestehende Events zu bearbeiten/löschen
+
+#### Rollen und Rechteverwaltung der registrierten Nutzer
+User-Story: Als Administrator möchte ich Nutzern Rollen zuweisen und deren Rechte verwalten können. (hier nur Rollen zuweisen)  
+ 
+Es soll ermöglicht werden, eine Liste aller Nutzer anzuzeigen und den Nutzern Nutzergruppen/Rollen zu zuweisen.  
+ 
+Teilaufgaben: 
+* Admin-Bereich: Anzeige aller registrierter Nutzer mit allen zugehörigen Infos (Nutzername, Mail, Aktivstatus, Gruppen, ...)
+* Admin: Manuelles "Aktiv"-setzen einzelner Nutzer ermöglichen, falls bei Aktivierung etwas schief läuft
+* Admin: Möglichkeit Nutzer eine Gruppe zu zuweisen
+
+#### Sicherheit: Möglichkeit Nutzerprofile zu löschen und zu bannen.
+User Story: Als Administrator möchte ich Die Möglichkeit haben Nutzer Nutzer manuell zu löschen.  
+ 
+Der Administrator soll die Möglichkeit haben einzelne Nutzer manuell zu löschen.  
+ 
+Teilaufgaben: 
+* Funktion für das Löschen schreiben
+* Funktion In Formular einarbeiten (Button, Dialog)
 
 ![Kanboard 3. Sprint](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/3.Sprint.PNG)
 
 ## 2.4 Backlog 4. Sprint
+Das Ziel des 4. Sprints ist es die Content-Verwaltungs-Möglichkeiten zu erweitern und mehr Zeit für das Dokumentieren zu planen  
+ 
+Zitat Sprint Planning Meeting: 
+> Im 4. Sprint wollen wir unbedingt eine Dokumentation erstellen und noch mehr Content verwalten können!
 
 | Nr | User Story | Komplexität | Priorität
 |:--:|-------------------------------------------------------------------------------|:---------:|:---------:|
@@ -232,7 +314,7 @@ Teilaufgaben:
 ## 3.   Rechte und Rollenkonzept
 ![image](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Usecase%20Homepage%20v2.jpg)
 | **Bezeichnung Akteur** | **Beziehung** |                                               **Beschreibung**                                               |
-|:------------------:|:----------------:|:------------------------------------------------------------------------------------------------------------:|
+|:------------------:|:----------------:|------------------------------------------------------------------------------------------------------------|
 | Gast | Registrieren              | Nutzer hat die Möglichkeit, sich zu registrieren                                                           |
 | Gast, registrierter User, Mitglied, Moderator, Admin | Inhalt     | Nutzer kann die Inhalte der Seite betrachten |
 | Gast, registrierter User, Mitglied, Moderator, Admin | Design ändern | Nutzer haben die Möglichkeit, den Darkmode über einen Schieberegler ein- oder auszuschalten
