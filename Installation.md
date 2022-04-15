@@ -38,7 +38,7 @@ Hier benötigst du die Informationen, die du dir Notieren solltest. Trage hier d
 
 ### 3. Einstellungen Homepage
 
-Hier kannst du erste Grundeinstellungen der Homepage angeben. Das beinhaltet deinen persönlichen Administrator-Login, auf den du auf jeden Fall aufpassen solltest. Diesen Account solltest du niemals löschen oder derart Verändern, dass dir ein Zugang zur Seite nicht mehr möglich ist. Außerdem kannst du hier bereits den Titel der Seite anpassen.
+Hier kannst du erste Grundeinstellungen der Homepage angeben. Das beinhaltet deinen persönlichen Administrator-Login, auf den du auf jeden Fall aufpassen solltest, notiere dir die eingegebenen Zugangsdaten. Diesen Account solltest du niemals löschen oder derart Verändern, dass dir ein Zugang zur Seite nicht mehr möglich ist. Außerdem kannst du hier bereits den Titel der Seite anpassen.
 
 ![Schritt 3 - Einstellungen](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/Install3.png)
 
@@ -56,4 +56,4 @@ In diesem Schritt siehst du, ob alles geklappt hat oder nicht. Die roten Fehlerm
 
 ![Schritt 5 - Abschluss](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/Install5.png)
 
-Wenn alles geklappt hat, klicke einfach auf den Link, der zu deiner Homepage führt. Das System sollte nun voll Funktionsfähig eingerichtet sein. Viel Spaß!
+Wenn alles geklappt hat, klicke einfach auf den Link, der zu deiner Homepage führt. Das System sollte nun voll Funktionsfähig eingerichtet sein, dort kannst du dich mit deinem eben erstellten Adminaccount einloggen und loslegen. Viel Spaß!
