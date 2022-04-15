@@ -308,6 +308,17 @@ Teilaufgaben:
 * Events im Kalender sichtbar machen (Farbliche Hinterlegung)
 * Bei Click auf entsprechenden Kalendertag Standardansicht mit Eventinfo des geklickten Events ersetzen 
 
+#### Kalender erweitern um Anmeldefunktion für registrierte Mitglieder 
+User Story: Als Mitglied möchte ich mich zu Events im Kalender eintragen können.  
+ 
+Es soll möglich gemacht werden, sich für Events anzumelden, diese Anmeldung in die Datenbank zu schreiben und eine Übersicht der Anmeldungen anzuzeigen.  
+ 
+Teilaufgaben: 
+* Anmeldungsdesign erstellen und umsetzen
+* Funktionalität schreiben
+* Darstellung einer Übersicht aller Anmeldungen als Liste 
+
+
 #### Erweiterung des Profils: Mitgliedstatus
 
 User Story: Als Mitglied möchte ich, dass mein Mitgliedsstatus im Profil erkennbar ist.
@@ -328,7 +339,7 @@ Teilaufgaben:
 * Admin-Bereich: Übersicht des Rechtesystems und aller Berechtigungen pro Nutzergruppe
 * Admin: Setzen der Berechtigungen pro Nutzergruppe
 
-
+#### Übersicht Kanboard 4. Sprint
 ![Kanboard 4. Sprint](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/4.Sprint.PNG)
 
 ## 2.5 Backlog 5. Sprint
