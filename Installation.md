@@ -8,7 +8,7 @@ Bitte lese dir die Erläuterungen und Hinweise sowohl hier, als auch im Laufe de
 
 ## Voraussetzungen und Empfehlungen
 Nachfolgende "Checkliste" ist Grundvoraussetzung zur Inbetriebnahme von ClanMS, einige Dinge sind zwar nicht zwingend erforderlich, jedoch eindrücklich Empfohlen:
-- Zugang zu einem Webserver (unsere Empfehlung: Linux-Webserver mit FTP-Zugang und Datenbank, zB. XAMPP)
+- Zugang zu einem Webserver (unsere Empfehlung: Linux-Webserver mit FTP-Zugang, eingerichtetem PHP 7.x oder neuer und Datenbank, zB. XAMPP)
 - Eine eigens für ClanMS erstellte (leere) Datenbank und entsprechender Datenbanknutzer (wenn das System nicht Lokal aufgesetzt wird, bitte aus Sicherheitsgründen unbedingt einen eigenen Benutzer erstellen)
 - FTP-Client o.ä. um Dateien zwischen Webserver und PC zu übertragen.
 - Heruntergeladenes ClanMS
