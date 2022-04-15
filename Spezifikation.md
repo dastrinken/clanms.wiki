@@ -343,6 +343,10 @@ Teilaufgaben:
 ![Kanboard 4. Sprint](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/4.Sprint.PNG)
 
 ## 2.5 Backlog 5. Sprint
+Ziel des 5. und letzten Sprints ist es die Dokumentation fertig zuschreiben, die automatisierte Installation umzusetzen, das Projekt final zu testen und Fehler zu beheben  
+ 
+Zitat Sprint Planning Meeting:
+>Im letzten Sprint liegt der Fokus auf dem Schreiben der Dokumentation sowie dem Testen der bisherigen Funktionen und entsprechender Fehlerbehebung.
 
 | Nr | User Story | Komplexität | Priorität
 |:--:|-------------------------------------------------------------------------------|:---------:|:---------:|
@@ -356,6 +360,84 @@ Teilaufgaben:
 | 5.8 | Automatisierte Installation des Systems | 4 | 0 |
 | 5.9 | Dokumentation schreiben | 2 | 3 |
 
+### 2.5.1 User Stories ausformuliert 5. Sprint
+
+#### Informationen über den Anbieter/Spielergemeinschaft  
+
+User Story: Als Besucher möchte ich Informationen über die Gilde/Clan abrufen können.  
+ 
+Es soll eine About You Page erstellt werden, die Informationen über die Gilde/ den Clan enthält
+
+Aufgabe: Eine einfache HTML-Page gestalten und mit Inhalten füllen (gedacht als Veranschaulichung)
+
+#### Kommentarfunktion für registrierte Nutzer
+User Story: Als Nutzer möchte ich Kommentare unter Beiträgen posten können. Diese müssen noch von einem Moderator/Administrator öffentlich geschaltet werden.  
+ 
+Es soll eine Kommentarfunktion für den Newsblog implementiert werden und das Rechtesystem dahingehend erweitert werden.  
+ 
+Teilaufgaben: 
+* Formular erstellen (Design)
+* Formular erstellen (funktional)
+* Übersicht der Kommentare erstellen
+* Datenbank: Neue Einträge in Rechten pro Nutzergruppe
+* Markdown-Editor integrieren
+
+#### Erweiterung Kommentarfunktion
+User Story: Kommentare von Mitgliedern bedürfen keiner weiteren Prüfung durch Moderator / Administrator vor der veröffentlichung.  
+ 
+Im Rechtesystem sollen Ausnahmen für von Mitgliedern geschriebene Kommentare hinzugefügt werden
+
+#### Verwaltung der Landingpage
+User Story: Als Administrator möchte ich einen eigenen Willkommenstext für die Landingpage festlegen können.  
+  
+Es soll die Möglichkeit geschaffen werden, den Willkommenstext der Landingpage im Admin-Bereich zu bearbeiten  
+ 
+Teilaufgaben: 
+* Formular erstellen (Design)
+* Formular erstellen (Funktional)
+* Datenbank ergänzen 
+* Formular in Admin-Bereich einbinden
+* Auf Landingpage Willkommenstext aus Datenbank auslesen
+
+#### Verwaltung der Bildergalerie für Mitglieder
+User Story: Als Administrator möchte ich Kategorien und Gruppierungen / Unterseiten in der Galerie erstellen und verwalten können.  
+ 
+Die Bildergalerie soll mit Funktionalität gefüllt werden, im Admin-Bereich verwaltet werden können und sinnvoll auf der Seite integriert werden
+ 
+Teilaufgaben: 
+* Datenbank: Modellierung des Moduls mit allen Bestandteilen
+* Datenbank: Anlegen der Tabellen nach angefertigtem Modell
+* Frontend: Galerie sinnvoll integrieren
+* Backend: Verwaltung der Galerien
+* Backend: Möglichkeit pro Galerie Bilder hochzuladen und zu löschen  
+ 
+#### Eventanmeldungen verwalten 
+User Story: Als Administrator/Moderator möchte ich Eventanmeldungen verwalten können.  
+ 
+Es soll möglich sein, pro Event eine Übersicht aller Anmeldungen anzuzeigen und einzelne Anmeldungen manuell zu löschen 
+ 
+Teilaufgaben: 
+* Anmeldungen in Eventübersicht integrieren
+* Übersicht aller Anmeldungen pro Event als Tabelle
+* Löschen Funktionalität
+
+#### Kommentare verwalten
+User Story: Als Administrator/Moderator möchte ich Kommentare im Admin-Bereich verwalten können 
+ 
+Es soll möglich sein, pro Blogeintrag eine Übersicht aller Kommentare anzuzeigen und einzelne Kommentare manuell zu löschen
+ 
+Teilaufgaben:
+* Kommentare in Blogübersicht integrieren
+* Übersicht aller Kommentare pro Blogeintrag als Tabelle
+* Löschen Funktionalität
+
+#### Automatisierte Installation des Systems: 
+User Story: Als Administrator möchte ich das System weitestgehend automatisiert installieren
+ 
+Ziel ist es, dem Benutzer beim Einrichten von ClanMS so viel Arbeit wie nur möglich abzunehmen.
+
+#### Übersicht Kanboard 5. Sprint
+ 
 ![Kanboard 5. Sprint](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/5.Sprint.PNG)
 
 ## 3.   Rechte und Rollenkonzept
