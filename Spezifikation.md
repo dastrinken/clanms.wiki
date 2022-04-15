@@ -66,7 +66,7 @@ Zitat Sprint Planning Meeting:
 | 1.1 |Erste Layout und GUI-Entwürfe erstellen| 1 | 3 |
 | 1.2 |Dateisystem (vorläufig) anlegen| 1 | 3 |
 | 1.3 |Datenbank vorbereiten und einrichten (Grundeinstellung, Benutzer anlegen)| 2 | 3 |
-| 1.4 |Wikipages auf github ausfüllen| 0 | 0 |
+| 1.4 |Wikipages auf github ausfüllen| 1 | 1 |
 | 1.5 |Sichtbare Homepage (Als Besucher möchte ich die Homepage der Gilde / des Clans besuchen können.)| 2 | 3 |
 | 1.6 |Log-In System: Registrieren (Als Besucher der Webseite möchte ich die Möglichkeit haben ein Benutzerkonto zu registrieren.) | 5 | 3 |
 | 1.7 |Alpha Version eines Adminbereichs? (Als Admin möchte ich einen eigenen Bereich zur Verfügung haben um die Seite zu verwalten.) | 2 | 1 |
@@ -292,7 +292,7 @@ Zitat Sprint Planning Meeting:
 | Nr | User Story | Komplexität | Priorität
 |:--:|-------------------------------------------------------------------------------|:---------:|:---------:|
 | 4.1 | Kalendersicht, Events (Als Besucher möchte ich alle relevanten Termine (Anstehende Events, Streams o.ä.) sehen können (Kalender/Infobox/News).) | 3 | 3 |
-| 4.2 | Kalender erweitern um Anmeldefunktion für registrierte Mitglieder. (Als Mitglied möchte ich mich zu Events im Kalender eintragen können.) | 4 | 0 |
+| 4.2 | Kalender erweitern um Anmeldefunktion für registrierte Mitglieder. (Als Mitglied möchte ich mich zu Events im Kalender eintragen können.) | 4 | 2 |
 | 4.3 | Erweiterung des Profils: Mitgliedsstatus (Als Mitglied möchte ich, dass mein Mitgliedsstatus im Profil erkennbar ist.) |  1 | 0 |
 | 4.4 | Gruppen-/ Rechtesystem (Als Administrator möchte ich individuelle Benutzergruppen erstellen und deren Rechte verwalten können.) | 6 | 3 |
 | 4.5 | Dokumentation schreiben | 2 | 3 |
@@ -361,7 +361,7 @@ Zitat Sprint Planning Meeting:
 | 5.5 | Verwaltung der Landingpage (Als Administrator möchte ich einen eigenen Willkommenstext für die Landingpage festlegen können.) | 1 | 2 |
 | 5.6 | Verwaltung der Bildergalerie für Mitglieder. (Als Administrator möchte ich Kategorien und Gruppierungen / Unterseiten in der Galerie erstellen und verwalten können.) | 3 | 1 |
 | 5.7 | Eventanmeldungen verwalten | 4 | 1 |
-| 5.8 | Automatisierte Installation des Systems | 4 | 0 |
+| 5.8 | Automatisierte Installation des Systems | 4 | 2 |
 | 5.9 | Dokumentation schreiben | 2 | 3 |
 
 ### 2.5.1 User Stories ausformuliert 5. Sprint
