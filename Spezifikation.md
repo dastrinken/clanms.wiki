@@ -1,6 +1,6 @@
 Das nachfolgende Dokument enthält die gesammelten Informationen zur Systemspezifikation. Da das Projekt in agiler Vorgehensweise durchgeführt wurde, ist hier kein "klassisches" Lasten- oder Pflichtenheft zu finden. Das folgende Dokument gibt einen ersten Einblick in die Vorgehensweise der Projektleitung und des Teams, es sind die Product-Backlogs mit den entsprechenden Userstories aufgeführt und ausformuliert.
 
-Die Userstories selbst wurden jeweils mit dem gesamten Team erarbeitet und anschließend eingepflegt, priorisiert und im Laufe der einzelnen Sprints (größtenteils) Umgesetzt. Zwischen jedem Sprint wurden die einzelnen Punkte neu bewertet und neu Priorisiert.
+Die Userstories selbst wurden jeweils mit dem gesamten Team erarbeitet und anschließend eingepflegt, priorisiert und im Laufe der einzelnen Sprints (größtenteils) Umgesetzt. Zwischen jedem Sprint wurden die einzelnen Punkte neu bewertet und neu Priorisiert. Als unterstützendes Werkzeug zur Organisation und Planung wurde [https://kanboard.org/](KanBoard) eingesetzt.
 
 # 1. Erstes Product Backlog (vor Entwicklungsstart)
 Zu beginn des Projektes wurden im Laufe eines Workshops Ideen gesammelt, welche Userstories relevant wären und diese in ein erstes Product Backlog eingepflegt.
