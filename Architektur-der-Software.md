@@ -290,7 +290,7 @@ Dateien die zu dem Core gehören sind:
 
 ![Bausteinsicht Content](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/clanms_baustein%20content)
 #### 5.2.2.1 Blackbox-Beschreibung
-Da die, in Content liegenden, Blackboxen nach dem gleichen Schema gebaut wurden und sich in der grundliegenden Funktionalität sehr ähneln, wird hier exemplarisch nur eine Blackbox beschrieben, hier der Newsblog.
+Um modulare Erweiterung zu erleichtern, sind die Blackboxen in Content nach dem gleichen Schema gebaut und ähneln sich in ihrer Funktionalität. Daher wird hier nur eine der Komponenten exemplarisch beschrieben, hier der Newsblog
  
 | Bezeichnung | Bedeutung |
 |:-----------:|-----------|
@@ -314,7 +314,7 @@ Da die, in Content liegenden, Blackboxen nach dem gleichen Schema gebaut wurden 
 ![Bausteinsicht Admin](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Bausteinsicht%20admin.jpg)
 
 #### 5.2.3.1 Blackbox-Beschreibung
-Analog zu Content wurden auch die, in Admin liegenden, Blackboxen nach dem gleichen Schema gebaut und ähneln sich in ihrer Funktionalität. Daher wird auch hier nur eine Blackbox exemplarisch beschrieben, hier die Verwaltung des Newsblogs.
+Analog zu Content wurden auch die, in Admin liegenden, Blackboxen nach dem gleichen Schema gebaut und ähneln sich in ihrer Funktionalität. Daher wird auch hier nur eine Komponente exemplarisch beschrieben, hier die Verwaltung des Newsblogs.
 
 | Bezeichnung | Bedeutung |
 |:-----------:|-----------|
