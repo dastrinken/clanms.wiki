@@ -244,7 +244,7 @@ Bausteinsicht Ebene 1
 | Name | System | 
 | Zweck & Verantwortlichkeit | Bereitet alle Zugriffe auf die Datenbank vor. Verantwortet die Abwicklung der Anmeldung, Registrierung und Profilbearbeitung. |
 | Schnittstellen | Ausgehend: Liefert anderen Komponenten Datenbankverbindung mittels Funktion connect_DB(). |
-| Code-Artefakte | Code liegt in /System und Unterordnern |
+| Code-Artefakte | Code liegt in `/System` und Unterordnern |
 | Erfüllte Anforderungen | Umfasst unter anderem User Stories 1.6, 2.3 und 2.6 |
 | Variabilität |  |
 
@@ -256,7 +256,7 @@ Bausteinsicht Ebene 1
 | Name | Content | 
 | Zweck & Verantwortlichkeit | Verantwortet das Auslesen und die Darstellung der dem Nutzer sichtbaren Module und derer Inhalte |
 | Schnittstellen | Eingehend: Von System, zwecks Datenbankverbindung. Datenbank, zwecks anzuzeigender Inhalte. Ausgehend: Zu Admin, zwecks Nutzerinformationen |
-| Code-Artefakte | Code liegt in /Content und Unterordnern |
+| Code-Artefakte | Code liegt in `/Content` und Unterordnern |
 | Erfüllte Anforderungen| Anzeige diverser Seiteninhalte |
 | Variabilität | |
 
@@ -267,7 +267,7 @@ Bausteinsicht Ebene 1
 | Name | Admin | 
 | Zweck & Verantwortlichkeit | Verantwortet das Verwalten der Seiteninhalten  |
 | Schnittstellen | Eingehend: Von System, zwecks Datenbankverbindung. Datenbank, zwecks Lesen von Datenbankeinträgen. Ausgehend: Datenbank, zwecks schreiben von Datenbankeinträgen |
-| Code-Artefakte | Code liegt in /Admin und Unterordnern |
+| Code-Artefakte | Code liegt in `/Admin` und Unterordnern |
 | Erfüllte Anforderungen | Verwaltung aller Seiteninhalte |
 | Variabilität | |
 
@@ -298,7 +298,7 @@ Da die, in Content liegenden, Blackboxen nach dem gleichen Schema gebaut wurden 
 | Name | Newsblog | 
 | Zweck & Verantwortlichkeit | Verantwortet das Darstellen der Newsbeiträge |
 | Schnittstellen | Eingehend: Von System, zwecks Datenbankverbindung. Datenbank, zwecks Lesen von Datenbankeinträgen.  |
-| Code-Artefakte | Code liegt in /Content/Newsblog und Unterordnern |
+| Code-Artefakte | Code liegt in `/Content/Newsblog` und Unterordnern |
 | Erfüllte Anforderungen | Anzeige von Blogeinträgen und Kommentarfunktion |
 | Variabilität | |
 
@@ -323,7 +323,7 @@ Analog zu Content wurden auch die, in Admin liegenden, Blackboxen nach dem gleic
 | Name | Newsblog | 
 | Zweck & Verantwortlichkeit | Verantwortet die Darstellung aller Blogeinträge als Übersicht und das Verwalten (Erstellen, Bearbeiten, Löschen) von Blogeinträgen |
 | Schnittstellen | Eingehend: Von System, zwecks Datenbankverbindung. Datenbank, zwecks Lesen von Datenbankeinträgen. Ausgehend: Datenbank, zwecks Schreiben von Datenbankeinträgen |
-| Code-Artefakte | Code liegt in /Admin/Newsblog und Unterordnern |
+| Code-Artefakte | Code liegt in `/Admin/Newsblog` und Unterordnern |
 | Erfüllte Anforderungen | Anzeige von Übersich von Blogeinträgen, Verwalten von Blogeinträgen und Anzeige/Verwaltung von Kommentaren |
 | Variabilität | |
 
