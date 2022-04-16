@@ -21,7 +21,7 @@ Nachfolgende "Checkliste" ist Grundvoraussetzung zur Inbetriebnahme von ClanMS, 
 4. Lade das Projekt (entpackt) in einen entsprechenden Ordner deines Webservers, dafür kannst du zum Beispiel einen FTP-Client nutzen.
 
 ## Installation
-Sobald sich ClanMS auf deinem Webserver befindet, kann es losgehen. Um die Installation zu starten öffne einfach in einem Webbrowser deiner Wahl die entsprechende URL auf, unter der du ClanMS hochgeladen hast, du solltest nun automatisch auf die erste Seite des Installers weitergeleitet werden. Hier findest du noch einmal Hinweise auf die Grundvoraussetzungen sowie die Lizenz und weitere Infos.
+Sobald sich ClanMS auf deinem Webserver befindet, kann es losgehen. Um die Installation zu starten, rufe einfach in einem Webbrowser deiner Wahl die entsprechende URL auf, unter der du ClanMS hochgeladen hast, du solltest nun automatisch auf die erste Seite des Installers weitergeleitet werden. Hier findest du noch einmal Hinweise auf die Grundvoraussetzungen sowie die Lizenz und weitere Infos.
 
 Der Rest der Installation sollte selbsterklärend ablaufen. Dennoch findest du nachfolgend eine Schritt-für-Schritt Anleitung (Stand 15.04.2022):
 
