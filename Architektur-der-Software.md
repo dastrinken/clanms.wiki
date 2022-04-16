@@ -282,6 +282,8 @@ Folgendes Modell beschreibt die jeweiligen Systemzustände im Laufe des Login-Vo
 _Klassiker: Deployment Diagramme; Browser, Endnutzer Devices,.._
 _Auf Smartphone/Tablet/PC ist Browser installiert, Dateien/CSS, php files liegen liegen auf Apache webserver, wo sind die Bauteile verteilt? auf Webserver/Rechner, Apache Dienst und Maria DB Dienst_
 
+![Verteilungsdiagramm ClanMS](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Verteilungsdiagramm.jpg)
+
 ### 7.1 Infrastruktur der einzelnen Seitenbestandteile
 
 - Admin-Bereich
