@@ -527,7 +527,7 @@ function saveSocialMedia($id, $checked, $content) {
 
 ## 8.2 GUI
 
-ClanMS bietet dem Anwender zwei grundlegend verschiedene Weboberflächen, mit unterschiedlichen Anforderungen und entsprechender Umsetzung. Die im folgenden Nutzersicht genannte Oberfläche ist das Frontend dient der optisch ansprechenden Aufbereitung der gespeicherten Daten. Bei der Entwicklung standen hier also vor allem anderen gestalterische Aspekte und die User Experience im Vordergrund. Die dem gegenübergestellte Administratorsicht dient dazu, als Backend Inhalte der Seite (also die Datengrundlage) ohne Programmierkenntnisse verwalten zu können. Hier war bei der Entwicklung vor allem die Funktionalität und Bedienbarkeit entscheident, ohne jedoch zu große Abstriche hinsichtlich Gestaltung hinnehmen zu müssen.
+ClanMS bietet dem Anwender zwei grundlegend verschiedene Weboberflächen, mit unterschiedlichen Anforderungen und entsprechender Umsetzung. Die im folgenden Nutzersicht genannte Oberfläche ist das Frontend und dient der optisch ansprechenden Aufbereitung der gespeicherten Daten. Bei der Entwicklung standen hier also vor allem anderen gestalterische Aspekte und die User Experience im Vordergrund. Die dem gegenübergestellte Administratorsicht dient dazu, als Backend Inhalte der Seite (also die Datengrundlage) ohne Programmierkenntnisse verwalten zu können. Hier war bei der Entwicklung vor allem die Funktionalität und Bedienbarkeit entscheident, ohne jedoch zu große Abstriche hinsichtlich Gestaltung hinnehmen zu müssen.
 
 ### 8.2.1 GUI-Konzept
 #### Nutzersicht
