@@ -217,8 +217,9 @@ Events braucht Informationen über Mitglieder = Abhängigkeit: Schnittstelle, um
 
 ![Baussteinsicht](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Bausteinsicht.jpg)
 
-### 5.1 Ebene 1: Website (System)
-...
+### 5.1 Ebene 1: Content Galerie
+
+![Whitebox Galerie](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-content%20-%20gallery.jpg)
 ### 5.2 Ebene 2: einzelne Bestandteile des Systems (content)
 ...
 ### 5.3 Ebene 3: contentaufteilung (Galerie, Kalender,..)
