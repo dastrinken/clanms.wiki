@@ -45,3 +45,59 @@ Bausteinsicht Ebene 1
 | Variabilität | |
 
 ## 5.2 Bausteinsicht, Verfeinerungsebene 2
+### 5.2.1 Beschreibung Core
+Core beschreibt den Kern des Systems, also die Dateien die die Basis des Systems bilden und alle anderen, dem Nutzer zugerichteten, Inhalte einbindet.  
+ 
+Dateien die zu dem Core gehören sind:
+* Der Systemordner
+* Index.php
+* site.php
+* footer.php
+
+### 5.2.2 Whitebox-Sicht Content
+| Bezeichnung | Bedeutung |
+|:-----------:|-----------|
+| Whitebox zu  | Content |
+| Übersichtsdiagramm| Siehe unten |
+| Lokale Beziehungen und Abhängigkeiten | Abhängig von Core, zwecks Datenbankzugriff und Einbindung von Inhalten |
+| Entwurfsentscheidungen | Alle beinhalteten Module wurden bewusst einheitlich nach dem gleichen Schema gebaut siehe 5.2.2.1 |
+
+![Bausteinsicht Content](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/clanms_baustein%20content)
+#### 5.2.2.1 Blackbox-Beschreibung
+Da die, in Content liegenden, Blackboxen nach dem gleichen Schema gebaut wurden und sich in der grundliegenden Funktionalität sehr ähneln, wird hier exemplarisch nur eine Blackbox beschrieben, hier der Newsblog.
+ 
+| Bezeichnung | Bedeutung |
+|:-----------:|-----------|
+| Name | Newsblog | 
+| Zweck & Verantwortlichkeit | Verantwortet das Darstellen der Newsbeiträge |
+| Schnittstellen | Eingehend: Von System, zwecks Datenbankverbindung. Datenbank, zwecks Lesen von Datenbankeinträgen.  |
+| Code-Artefakte | Code liegt in /Content/Newsblog und Unterordnern |
+| Erfüllte Anforderungen | Anzeige von Blogeinträgen und Kommentarfunktion |
+| Variabilität | |
+
+![Whitebox component content](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Bausteinsicht%20content-component.jpg)
+
+
+### 5.2.3 Whitebox-Sicht Admin
+| Bezeichnung | Bedeutung |
+|:-----------:|-----------|
+| Whitebox zu | Admin |
+| Übersichtsdiagramm| Siehe unten |
+| Lokale Beziehungen und Abhängigkeiten | Abhängigkeit von Core, zwecks Datenbankzugriff|
+| Entwurfsentscheidungen | Anders als bei Modulen von Content können Module unabhängig von Core dargestellt werden. Die Module wurden ebenfalls bewusst einheitlich nach dem gleichen Schema gebaut siehe 5.2.3.1 |
+
+![Bausteinsicht Admin](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Bausteinsicht%20admin.jpg)
+
+#### 5.2.3.1 Blackbox-Beschreibung
+Analog zu Content wurden auch die, in Admin liegenden, Blackboxen nach dem gleichen Schema gebaut und ähneln sich in ihrer Funktionalität. Daher wird auch hier nur eine Blackbox exemplarisch beschrieben, hier die Verwaltung des Newsblogs.
+
+| Bezeichnung | Bedeutung |
+|:-----------:|-----------|
+| Name | Newsblog | 
+| Zweck & Verantwortlichkeit | Verantwortet die Darstellung aller Blogeinträge als Übersicht und das Verwalten (Erstellen, Bearbeiten, Löschen) von Blogeinträgen |
+| Schnittstellen | Eingehend: Von System, zwecks Datenbankverbindung. Datenbank, zwecks Lesen von Datenbankeinträgen. Ausgehend: Datenbank, zwecks Schreiben von Datenbankeinträgen |
+| Code-Artefakte | Code liegt in /Admin/Newsblog und Unterordnern |
+| Erfüllte Anforderungen | Anzeige von Übersich von Blogeinträgen, Verwalten von Blogeinträgen und Anzeige/Verwaltung von Kommentaren |
+| Variabilität | |
+
+![Bausteinsicht Whitebox- component admin](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Bausteinsicht%20admin-component.jpg)
