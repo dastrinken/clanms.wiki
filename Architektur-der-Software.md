@@ -155,10 +155,10 @@ Auf welche Art und Weise (technisch) werden Kundendaten ausgetauscht? (Restschni
 ![Kontextabgrenzung - Technischer Kontext](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Technischer%20Kontext.jpg)
 
 **Apache Webserver**
-* Das System wird auf einem Apache Webserver deployed und betrieben
+* Das System wird auf einem Apache Webserver deployed und betrieben.
 
 **Webbrowser**
-* Ein Webbrowser bildet die Schnittstelle zwischen dem Nutzer und dem System
+* Ein Webbrowser bildet die Schnittstelle zwischen dem Nutzer und dem System.
 
 
 # 4. Lösungsstrategie
