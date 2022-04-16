@@ -400,8 +400,6 @@ Webserver-Vorraussetzungen (Empfehlung):
 
 - 3. Newsblog
 
-
-
 # 8\. Querschnittliche Konzepte
 
 _*3 Schicht Architektur: Browser, Webserver und Datenbank*
@@ -426,7 +424,7 @@ Auf Grund multipler Fremdschlüsselvererbungen innerhalb einzelner Relationen ka
 
 1.  "delete_enrolls"
 
-```
+```SQL
 --
 -- Trigger `clanms_event`
 --
@@ -438,11 +436,12 @@ END
 $$
 DELIMITER ;
 ```
+
 Sorgt dafür, dass beim Löschen eines Events jegliche davon abhängigen Eventanmeldungen mit gelöscht werden.
 
 2.  "delete_images"
 
-```
+```SQL
 --
 -- Trigger `clanms_gallery_images`
 --
@@ -454,15 +453,18 @@ END
 $$
 DELIMITER ;
 ```
+
 Sorgt dafür, dass beim Löschen einer Gallerie auch die entsprechend zugeordneten Bilder mit gelöscht werden.
+
 ### 8.1.2 Aufsetzen und Befüllen der Datenbank
+
 Die Datenbank wird bei Installation des Systems automatisch befüllt. Zu diesem Zweck und falls es notwendig sein sollte, die Datenbank manuell zu befüllen, wird die Abbilddatei `clanms.sql` im Verzeichnis `/system/` mitgeliefert.
 
 ### 8.1.3 Integration und Zugriff auf die Datenbank
 
 Die Datenbankintegration erfolgt im "Kern" des Systems (unter 5.2.1 - Bausteinsicht und hier folgend als core beschrieben). Teil des core ist die Datei `db_functions.php`, welche bei Aufruf der Funktion `connect_DB();` die Datenbankverbindung herstellt und ein mysqli-Objekt zurück liefert:
 
-```
+```PHP
 /** Establish a database-connection and return the mysqli-object
      * @return Object The mysqli-object
      */
@@ -485,7 +487,7 @@ Die Zugangsdaten zur Datenbank sind in der Datei `db_settings.php` zu finden und
 
 Die jeweilige weitere Verwendung des Objekts obliegt dem jeweiligen Script. Zu beachten sind also jeweilige Sicherheitsmaßnahmen, vor allen Dingen beim Umgang mit direkten Benutzereingaben. Außerdem sollte darauf geachtet werden, die Verbindung, sobald nicht mehr benötigt, zu schließen. Eine dahingehend Beispielhafte Verwendung zeigt die Funktion selectOneRow_DB(), ebenfalls in der Datei `db_functions.php` zu finden:
 
-```
+```PHP
 function selectOneRow_DB($column, $tablename, $condition, $value) {
         $mysqli = connect_DB();
 
@@ -507,7 +509,7 @@ function selectOneRow_DB($column, $tablename, $condition, $value) {
 
 Für INSERT- oder UPDATE-Statements, die von direkten Benutzereingaben aufgerufen werden sollen, empfehlen wir mit prepared-Statements zu arbeiten um möglichst gut einer böswilligen Nutzung des Systems entgegenzuwirken. Beispielhaft an der Funktion saveSocialMedia() zu sehen:
 
-```
+```PHP
 function saveSocialMedia($id, $checked, $content) {
     if($content != "") {
         $checked = $checked == "true" ? 1 : 0;
@@ -523,17 +525,16 @@ function saveSocialMedia($id, $checked, $content) {
 
 (zu finden in `/admin/dashboard/settings_functions.php` ).
 
-
 ## 8.2 GUI
 
-ClanMS bietet dem Anwender zwei grundlegend verschiedene Weboberflächen, mit unterschiedlichen Anforderungen und entsprechender Umsetzung. Die im folgenden Nutzersicht genannte Oberfläche dient der optisch ansprechenden Aufbereitung der gespeicherten Daten. Bei der Entwicklung standen hier also vor allem anderen gestalterische Aspekte und die "User experience" im Vordergrund. Die dem gegenübergestellte Administratorsicht dient dazu, Inhalte der Seite (also die Datengrundlage) ohne Programmierkenntnisse verwalten zu können. Hier war bei der Entwicklung vor allem die Funktionalität entscheident, ohne jedoch zu große Abstriche hinsichtlich Gestaltung oder User experience hinnehmen zu müssen.
+ClanMS bietet dem Anwender zwei grundlegend verschiedene Weboberflächen, mit unterschiedlichen Anforderungen und entsprechender Umsetzung. Die im folgenden Nutzersicht genannte Oberfläche ist das Frontend dient der optisch ansprechenden Aufbereitung der gespeicherten Daten. Bei der Entwicklung standen hier also vor allem anderen gestalterische Aspekte und die User Experience im Vordergrund. Die dem gegenübergestellte Administratorsicht dient dazu, als Backend Inhalte der Seite (also die Datengrundlage) ohne Programmierkenntnisse verwalten zu können. Hier war bei der Entwicklung vor allem die Funktionalität und Bedienbarkeit entscheident, ohne jedoch zu große Abstriche hinsichtlich Gestaltung hinnehmen zu müssen.
 
-### 8.2.3 GUI-Konzept
+### 8.2.1 GUI-Konzept
 #### Nutzersicht
 Das Layout der Nutzersicht kann grob in drei Bereiche aufgeteilt werden: Header, Content und Footer. Der Header enthält ein Logo sowie die komplette Seitennavigation und gibt der Seite ihr typisches Aussehen. Der Contentbereich wird von den jeweiligen Modulen befüllt und der Footer enthält einen Hinweis auf ClanMS, das Impressum, sowie Social-Media links, die vom Benutzer nach Bedarf angepasst werden können. Im folgenden wird nur auf einige Besonderheiten hingewiesen und ein grober Überblick ermöglicht, nicht jedes einzelne Layout-Element beschrieben.
 
-Das Layout der Nutzersicht wurde nach dem Prinzip "Mobile First" entworfen und mit Bootstrap umgesetzt.
-Wie beschrieben ist die gesamte Navigation in den am oberen Rand platzierten Header integriert. Da dieser auf kleineren Bildschirmen viel Platz einnimmt, und so die Sicht auf den eigentlichen Inhalt vermindert, wird dessen Verhalten mit JavaScript angepasst. Je nach Bildschirmgröße wird ihm die Bootstrap-Klasse "sticky-top" hinzugefügt. Das geschieht über folgende Funktion (`system/js/script.js`):
+Das Layout der Nutzersicht wurde auf Grund der ermittelten Anforderung nach einem Responsive Design nach dem Prinzip "Mobile First" entworfen und mit Bootstrap umgesetzt.
+Wie beschrieben ist die gesamte Navigation in den am oberen Rand platzierten Header integriert und bewegt sich vertikal mit dem Bildlauf. Da dies auf kleineren Bildschirmen zu viel Platz einnimmt, und so die Sicht auf den eigentlichen Inhalt einschränkt, wird dessen Verhalten mit JavaScript angepasst. Je nach Bildschirmgröße wird ihm die Bootstrap-Klasse "sticky-top" hinzugefügt. Das geschieht über folgende Funktion (`system/js/script.js`):
 ```JS
 // Device width, making header sticky
 function makeItSticky(dwidth) {
@@ -570,21 +571,21 @@ Inhalte werden dynamisch je nach angewähltem Menüpunkt ausgegeben. Dafür sorg
 ```
 
 #### Administratorsicht
-Im Gegensatz zur Nutzersicht wurde davon ausgegangen, dass Inhalte an einem Gerät mit entsprechender Bildschirmgröße verwaltet werden. Die Administratorsicht teilt sich also in header - sidebar - content auf. Die Navigation erfolgt über ein- und ausklappbare Teilmenüs (Accordions) innerhalb der Sidebar (`siehe /admin/sidebar.php`). Die entsprechende Darstellung der zu verwaltenden Inhalte wird über JavaScript geladen.
+Im Gegensatz zur Nutzersicht wurde davon ausgegangen, dass Inhalte an einem Gerät mit entsprechender Bildschirmgröße verwaltet werden. Die Administratorsicht teilt sich also in header - sidebar - content auf. Die Navigation erfolgt über ein- und ausklappbare Teilmenüs (Accordions) innerhalb der Sidebar (siehe `/admin/sidebar.php`). Die entsprechende Darstellung der zu verwaltenden Inhalte wird über asynchron über JavaScript geladen.
 
 ### 8.2.2 GUI-Integration
 
 Jedes einzelne Teilstück des Systems soll sowohl eine Nutzersicht (Frontend), als auch eine Administratorsicht zur Verwaltung der Inhalte (Backend) bieten. Folgendes Aktivitätsdiagramm zeigt die zu Grunde liegenden Überlegungen Beispielhaft am Modul "Kalender":
 ![UML - Kalender](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Kalender.jpg)
 
-Den Vorgang ein neues Modul in ClanMS zu integrieren kann man analog dazu in zwei grobe Schritte unterteilen:
+Bei dem Vorhaben eine neue Unterseite in ClanMS zu integrieren, soll der folgende Abschnitt eine Hilfestellung bieten, indem die grobe Struktur zusammengefasst und die allgemeine Vorgehensweise erklärt wird. Die grundlegenden Schritte sind:
 
 1.  Nutzersicht im Frontend einbinden
 2.  Administratorsicht im Backend hinzufügen
 
 #### 1 - Nutzersicht einbinden
-
-Hierzu dient die Datei `site.php` als Schnittstelle, hier befinden sich sowohl die Navigation der Homepage, als auch der Teil, der das entsprechende PHP-Script einbindet und/oder direkt Funktionen aufrufen kann.
+Der darzustellende Inhalt sollte sich in einem eigenen Ordner mit ähnlicher Namenskonvention innerhalb des Verzeichnisses /content/ befinden. Die Scriptdatei, die den Inhalt der einzufügenden Seite darstellt muss anschließend noch integriert werden.
+Dazu dient die Datei `site.php` als Schnittstelle. Hier befinden sich sowohl die Navigation der Homepage, als auch der Teil, der das entsprechende PHP-Script einbindet und/oder direkt Funktionen aufrufen kann.
 
 Für einen neuen Menüpunkt muss also die Hauptnavigation in oben genannter Datei angepasst, und einfach um einen Listeneintrag erweitert werden (oder als Hyperlink auf index.php an beliebiger Stelle der Homepage):
 
@@ -633,7 +634,17 @@ if($_GET['code']) {
 ```
 
 #### 2 - Administratorsicht hinzufügen
-Um eine neue Funktionalität in der Administratorsicht hinzuzufügen, muss ein entsprechender Eintrag in der Datei sidebar.php vorgenommen werden.
+Analog zum ersten Schritt der Nutzersicht muss auch hier ein eigenes Verzeichnis in `/admin/` angelegt werden, darin enthalten eine Datei, die den Ajax-Request der admin.js entgegennimmt und den gewünschten Inhalt und Funktionalität zurückgibt. Anschließend muss diese Datei in die entsprechende Kontrollstruktur eingefügt werden. Dafür eignet sich Beispielsweise ein neues Listenelement oder eigenes Menü/Accordion in der sidebar.php, prinzipiell gibt es hier jedoch keine Einschränkungen.
+
+```HTML
+<a id="newsLink" class="nav-link" href="#" onclick="getTableView('newsblog', 'content', 'all'); setActive(this.id); return false;">
+                                    Newsblog
+                                </a>
+```
+In diesem Beispiel wird die Funktion `getTableView(Ordner, Dateiname, Anzeigeoption);` über die Sidebar aufgerufen, die einen Ajax-Request auf die entsprechende Datei ausführt. Die Funktion befindet sich in der Datei admin.js, die um die jeweils benötigte Funktionen ergänzt (oder bestehende erweitert) werden kann. Beispielsweise könnte mit:
+ ```JS
+var mainContent = document.getElementById("mainContentWrapper");```
+der Anzeigebereich selektiert und dessen Inhalt nach Ausführung des Requests durch den gewünschten ersetzt werden.
 
 # 9. Architekturentscheidungen
 -> Warum haben wir uns für versch. Technologien entschieden?
