@@ -643,7 +643,9 @@ Analog zum ersten Schritt der Nutzersicht muss auch hier ein eigenes Verzeichnis
 ```
 In diesem Beispiel wird die Funktion `getTableView(Ordner, Dateiname, Anzeigeoption);` über die Sidebar aufgerufen, die einen Ajax-Request auf die entsprechende Datei ausführt. Die Funktion befindet sich in der Datei admin.js, die um die jeweils benötigte Funktionen ergänzt (oder bestehende erweitert) werden kann. Beispielsweise könnte mit:
  ```JS
-var mainContent = document.getElementById("mainContentWrapper");```
+var mainContent = document.getElementById("mainContentWrapper");
+```
+
 der Anzeigebereich selektiert und dessen Inhalt nach Ausführung des Requests durch den gewünschten ersetzt werden.
 
 # 9. Architekturentscheidungen
