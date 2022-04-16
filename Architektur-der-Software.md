@@ -322,7 +322,7 @@ Die oben beschriebenen Anforderungen wurden in folgendem ER-Modell umgesetzt:
 ![Datenbank - ERM](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Datenbank%20%C3%84nderung.jpg)
 
 *Ergänzung zum Modell:*
-Auf Grund multipler Fremdschlüsselvererbungen innerhalb einzelner Relationen kann das Datenmanagement durchaus komplex werden und bei falscher Benutzung zum entstehen von Datenmüll führen. Um die Datenbasis dahingehend durch automatisches Löschen dieser Daten konsistent zu halten wurden bei der Erstellung noch zwei Trigger hinzugefügt. Diese werden hier noch einmal gesondert, da nicht dem Modell zu entnehmen, aufgeführt:
+Auf Grund multipler Fremdschlüsselvererbungen innerhalb einzelner Relationen kann das Datenmanagement durchaus komplex werden und bei falscher Benutzung zum entstehen von Datenmüll führen. Um die Datenbasis dahingehend durch automatisches Löschen dieser Daten konsistent zu halten wurden bei der Erstellung zwei Trigger hinzugefügt. Diese werden hier noch einmal gesondert, da nicht dem Modell zu entnehmen, aufgeführt:
 
 1.  "delete_enrolls"
 
