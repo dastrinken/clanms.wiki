@@ -379,6 +379,13 @@ _Auf Smartphone/Tablet/PC ist Browser installiert, Dateien/CSS, php files liegen
 
 ![Verteilungsdiagramm ClanMS](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Verteilungsdiagramm.jpg)
 
+Software-Vorraussetzungen auf dem PC:
+* Webbrowser
+
+Webserver-Vorraussetzungen (Empfehlung):
+* PHP 7,x oder neuer
+* Datenbank: MariaDB, MySQL oder kompatibles System
+
 ### 7.1 Infrastruktur der einzelnen Seitenbestandteile
 
 - Admin-Bereich
