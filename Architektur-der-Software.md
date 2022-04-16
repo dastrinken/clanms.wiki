@@ -130,37 +130,37 @@ Auf welche Art und Weise (technisch) werden Kundendaten ausgetauscht? (Restschni
 
 ![Kontextabgrenzung - Fachlicher Kontext](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Systemkontext.jpg)
 
-**Spielerinteressenbezogene Inhalte:**
-- Das CM System wird nach der Installation als Webseite auf einem Webserver aufgesetzt und enthält sämtliche für Spielergemeinschaften relevante Inhalte, einschließlich einem Kalender für Gaming Events oder Conventions, Blogeinträge für die Seitenbetreiber, eine About us Seite, FAQ, Verlinkungen zur eigenen Social Media Präsenz nach Bedarf und die Möglichkeit, den Clan oder die Gilde durch eine Registrierfunktion vergrößern zu lassen.
-- Unterschiedliche Clients haben unterschiedliche Rechte.
 
 **Admin**
-- Der Admin setzt die Webseite auf einem Webserver auf und hat alle verfügbaren Rechte, inklusive Zugriff auf das Admin-GUI. Er kann Mitgliedern die Rolle von Moderatoren zuweisen. Der Admin kann sich die eigenen Rechte nicht entziehen und auch niemand anderen als Admin ernennen.
+- Das System wird von einem Admin aufgesetzt, welcher anschließend über alle Rechte verfügt und zugriff auf das Admin-GUI hat, mit dem er die Rechte aller Registrierten Nutzer, sowie den Inhalt der Seite verwalten kann. Diese Rolle kann nur einmalig vergeben sein und sie kann sich ihre eigenen Rechte nicht entziehen.
 
 **Gast**
-- Ein Gast ist ein Besucher ohne Account und hat die wenigsten Rechte. Abgesehen von der Möglichkeit, sich zu registrieren, hat er ausschließlich Leserechte. Das System liefert ihm also auf Anfrage die Homepage.
+- Jeder erstmalige Besucher der Seite ist ein Gast. Dieser kann sich lediglich den Inhalt der Seite ansehen oder sich Registrieren um einen Account anzulegen.
 
-**Registrierter User**
-- Registrierte Benutzer besitzen neben Leserechten noch ein Profil mit eigenem Profilbild und können Kommentare verfassen.
+**Benutzer mit Account**
 
-**Mitglied**
-- Mitglieder sind bereits registrierte und eingeloggte Besucher, die von dem Admin als Mitglied des Clans oder der Gilde ernannt werden. Sie besitzen ein eigenes Profil mit Profilbild, welches sie löschen oder ändern können. Zusätzlich zu den Rechten von registrierten Benutzern haben sie Zugriff auf das Eventsystem, sie können sich also zu eingetragenen Events anmelden und ihre eigenen Anmeldungen verwalten.
+ Es gibt verschiedene Arten von Nutzern auf der Seite, jeder werden spezifische Rechte vom Admin zugewiesen.
+  
+ - Der Registrierte: Ein Gast der sich einen Account angelegt hat, er wurde jedoch keiner Nutzergruppe zugeteilt. Diese Nutzer verfügen über eine eigene 
+                    Profilseite so wie die Möglichkeit Kommentare zu verfassen.
 
-**Moderator**
-- Moderatoren besitzen die gleichen Rechte wie Mitglieder. Zusätzlich können sie Kommentare von Mitgliedern ändern und löschen, sowie eigene Newsbeiträge und Gallerien erstellen, eigene Bilder hochladen und verwalten. Moderatoren haben die Aufgabe, Kommentare und Bilder von allen Nutzern zu überprüfen und freizuschalten, ändern oder zu löschen.
+ - Das Mitglied:     Ein Account dem die Nutzergruppe des Mitgliedes in der Gemeinschaft zugewiesen wurde. Es ist dieser Gruppe möglich, mit allen 
+                    Systemen der Seite, beispielsweise dem Eventsystem zu Interagieren. 
+
+ - Der Moderator:    Eine vom Admin zugewiesene Rolle für Mitglieder, ihr ist es möglich in Verwaltender Rolle mit allen Inhaltssystemen der Seite zu 
+                    Interagieren.
 
 
 ### 3.2 Technischer Kontext
 
 ![Kontextabgrenzung - Technischer Kontext](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Technischer%20Kontext.jpg)
 
-**Apache Webserver**
-* Das System wird auf einem Apache Webserver deployed und betrieben.
+**Apache Webserver (Fremdsystem)**
+* Das System wird auf einem Apache Webserver, welches nicht Teil von CLANMS ist betrieben. Dieser Webserver dient dazu die Interaktion zwischen Browser 
+  und System zu ermöglichen.
 
-**Webbrowser**
-* Ein Webbrowser bildet die Schnittstelle zwischen dem Nutzer und dem System.
-
-
+**Webbrowser (Fremdsystem)**
+* Hierbei handelt es sich um die Benutzeroberfläche des Menschlichen Users. Es kann jeder herkömmliche Webbrowser verwendet werden.
 # 4. Lösungsstrategie
 
 _-> nicht die Qualitätsziele,_
