@@ -174,6 +174,14 @@ _Apache Webserver,_
 ### 4.1 Einstieg in die Lösungsstrategie
 
 
+Clan MS ist ein CMS, eine Software für Clans und Gilden, um Content auf Webseiten zu verwalten.
+
+Für die Erstellung der Webseite wird ein Linux Webserver mit einer Datenbank in PHP benötigt.
+Die Datenbank ist die Voraussetzung für den Webseitenbetreiber, um Inhalte darin zu speichern und zu verwalten.
+Der Webseitenbetreiber setzt Clan MS inklusive Datenbank auf einem Apache Webserver auf und kann Inhalte durch die Admin-GUI ohne jegliche Programmierkenntnisse verwalten.
+Mit Hilfe von Bootstrap wird die Struktur und Darstellung der Inhalte definiert.
+
+
 | Qualitätsziel          |        Ansätze in der Architektur                                                                            |
 |:----------------------:|:------------------------------------------------------------------------------------------------------------:|
 | Responsive Web Design   | Flexbox für Container und Items in CSS, Breakpoints für unterschiedliche Auflösungen, integriert durch Bootstrap  | 
