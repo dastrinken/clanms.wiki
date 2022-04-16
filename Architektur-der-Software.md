@@ -234,6 +234,8 @@ _Nutzer triggert Request, php interpretiert Request, bezieht die Datenbank mit e
 
 Front controller: index php nimmt immer Anfrage an und macht damit etwas
 
+![Laufzeitdiagramm - Newsblog](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Laufzeitsicht%20-%20Newsblog.jpg)
+
 ### 6.1 Installation (verschieben in querschnittliche Konzepte)
 
 ![Installation](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Ablauf%20Installation.jpg)
