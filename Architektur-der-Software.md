@@ -236,12 +236,6 @@ Front controller: index php nimmt immer Anfrage an und macht damit etwas
 
 ![Laufzeitdiagramm - Newsblog](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Laufzeitsicht%20-%20Newsblog.jpg)
 
-### 6.1 Installation (verschieben in querschnittliche Konzepte)
-
-![Installation](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Ablauf%20Installation.jpg)
-
-### 6.2 Seitenaufruf -> Sequenzdiagramm erstellen: Wann wird was getriggert, footer, header, menü etc.
-
 - Der Client sendet einen Request über das Internet an den Webserver auf dem das CMS installiert wurde. Der Webserver interpretiert den php Code und gibt die Index Seite in Form von HTML zurück. 
 
 **Index:**
