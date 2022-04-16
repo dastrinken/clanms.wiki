@@ -104,3 +104,10 @@ Analog zu Content wurden auch die, in Admin liegenden, Blackboxen nach dem gleic
 
 ## Bootstrap
 Um das Ziel des Responsive Designs leichter zu erreichen, haben wir uns dafür entschieden das Bootstrap Framework zu verwenden. Bootstrap ermöglicht es mittels Inline CSS schnell responsive Webseiten zu bauen.
+
+Software-Vorraussetzungen auf dem PC:
+* Webbrowser
+
+Webserver-Vorraussetzungen (Empfehlung):
+* PHP 7,x oder neuer
+* Datenbank: MariaDB, MySQL oder kompatibles System
