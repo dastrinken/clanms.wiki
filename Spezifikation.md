@@ -2,7 +2,7 @@ Das nachfolgende Dokument enthält die gesammelten Informationen zur Systemspezi
 
 Die Userstories selbst wurden jeweils mit dem gesamten Team erarbeitet und anschließend eingepflegt, priorisiert und im Laufe der einzelnen Sprints (größtenteils) Umgesetzt. Zwischen jedem Sprint wurden die einzelnen Punkte neu bewertet und neu Priorisiert. Als unterstützendes Werkzeug zur Organisation und Planung wurde [KanBoard](https://kanboard.org/) eingesetzt.
 
-# 1. Erstes Product Backlog (vor Entwicklungsstart)
+# 1. Erstes Product Backlog (vor Entwicklungsstart 31. Januar bis 6. Februar)
 Zu beginn des Projektes wurden im Laufe eines Workshops Ideen gesammelt, welche Userstories relevant wären und diese in ein erstes Product Backlog eingepflegt.
  
 Idee Projektname: **ClanMS** 
@@ -53,7 +53,7 @@ Alle User Stories sind nach den Kriterien Priorität und Komplexität bewertet.
 Die Priorität wird als ein Wert zwischen 0 und 3 bestimmt, je höher der Wert desto höher die Priorität.  
 Komplexität beschreibt die Story Points, die für jeder User Story vergeben wurde, je höher der Wert desto höher die Komplexität. 
 
-## 2.1 Backlog 1. Sprint
+## 2.1 Backlog 1. Sprint (7. Februar bis 20. Februar)
 
 Der Fokus des 1. Sprints war es, die Grundlage des Projektes zu legen und erste Ideen und Konzepte für Bestandteile des CMS zu erstellen.  
    
@@ -116,7 +116,7 @@ Es soll die Grundlage eines Adminbereichs gelegt werden, also Design Entwürfe e
 #### Überblick Kanboard des 1. Sprints
 ![Kanboard 1. Sprint](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/1.Sprint.png)
 
-## 2.2 Backlog 2. Sprint
+## 2.2 Backlog 2. Sprint (21. Februar bis 6. März)
 
 Der Fokus des 2. Sprints war es auf die Grundlagen aus dem 1. Sprint auf zu bauen und die ersten CMS-spezifischen Funktionalitäten in das System einzupflegen. Spezifischer Fokus war die Profilseite und das Verwalten von Nutzerdaten  
  
@@ -204,7 +204,7 @@ Teilaufgaben:
 #### Überblick Kanboard 2. Sprint
 ![Kanboard 2. Sprint](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/2.Sprint.PNG)
 
-## 2.3 Backlog 3. Sprint
+## 2.3 Backlog 3. Sprint (7. März bis 20. März)
 
 Ziel des 3. Sprints ist es das System um grundliegende CMS Funktionen, wie das Erstellen und Verwalten von Beiträgen, zu erweitern.  
  
@@ -283,7 +283,7 @@ Teilaufgaben:
 #### Überblick Kanboard 3. Sprint
 ![Kanboard 3. Sprint](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/3.Sprint.PNG)
 
-## 2.4 Backlog 4. Sprint
+## 2.4 Backlog 4. Sprint (21. März bis 3. April)
 Das Ziel des 4. Sprints ist es die Content-Verwaltungs-Möglichkeiten zu erweitern und mehr Zeit für das Dokumentieren zu planen  
  
 Zitat Sprint Planning Meeting: 
@@ -346,7 +346,7 @@ Teilaufgaben:
 #### Übersicht Kanboard 4. Sprint
 ![Kanboard 4. Sprint](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/4.Sprint.PNG)
 
-## 2.5 Backlog 5. Sprint
+## 2.5 Backlog 5. Sprint (4. April bis 17. April)
 Ziel des 5. und letzten Sprints ist es die Dokumentation fertig zuschreiben, die automatisierte Installation umzusetzen, das Projekt final zu testen und Fehler zu beheben  
  
 Zitat Sprint Planning Meeting:
