@@ -440,6 +440,12 @@ User Story: Als Administrator möchte ich das System weitestgehend automatisiert
  
 Ziel ist es, dem Benutzer beim Einrichten von ClanMS so viel Arbeit wie nur möglich abzunehmen.
 
+Teilaufgaben: 
+* Layout umsetzen
+* Formulare erstellen und einbinden
+* Klasse Installer mit entsprechenden Methoden implementieren 
+* Datenbank final aufräumen (Testdaten löschen und Demo-Daten einfügen) 
+
 #### Übersicht Kanboard 5. Sprint
  
 ![Kanboard 5. Sprint](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/5.Sprint.PNG)
