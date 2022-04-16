@@ -308,10 +308,120 @@ __3 Schicht Architektur: Browser, Webserver und Datenbank_
 _-> Beschreibung, wie wird der Zugriff auf die Datenbank gemacht: Tutorial für Datenbank Zugriff, lesen, schreiben, löschen, inklusive Quellcode_
 
 ## 8.1 Datenbank
-### 8.1.1 Architektur der Datenbank
+
+### 8.1.1 Anforderungen an die Datenbank
+
+> Um dem Nutzer zu ermöglichen, Inhalte zu verwalten und zu betrachten sollen diese dynamisch zur Laufzeit eingefügt und aktualisiert werden können.
+
+Grundlage hierfür bietet ein Datenbanksystem. Der wichtigste Aspekt der Datenbasis soll sein, selbst bei großen und komplexen Datenmengen eine entsprechende Konsistenz zu gewährleisten. Dies erfordert ein entsprechendes Datenmodell unter Beachtung der Umgangsvorschriften des Datenmanagements.
+
+### 8.1.2 Architektur der Datenbank
+
+Die oben beschriebenen Anforderungen wurden in folgendem ER-Modell umgesetzt:
 
 ![Datenbank - ERM](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Datenbank%20%C3%84nderung.jpg)
-### 8.1.2 Datenbankverwaltung
+
+*Ergänzung zum Modell:*
+Auf Grund multipler Fremdschlüsselvererbungen innerhalb einzelner Relation kann das Datenmanagement durchaus komplex werden und bei falscher Benutzung zum entstehen von Datenmüll führen. Um die Datenbasis dahingehend durch automatisches Löschen dieser Daten konsistent zu halten wurden bei der Erstellung noch folgende "TRIGGER" hinzugefügt. Diese werden hier noch einmal gesondert, da nicht dem Modell zu entnehmen, aufgeführt:
+
+1.  "delete_enrolls"
+
+```
+--
+-- Trigger `clanms_event`
+--
+DROP TRIGGER IF EXISTS `delete_enrolls`;
+DELIMITER $$
+CREATE TRIGGER `delete_enrolls` BEFORE DELETE ON `clanms_event` FOR EACH ROW BEGIN
+    DELETE FROM clanms_event_enrolls WHERE clanms_event_enrolls.id_event = OLD.id;
+END
+$$
+DELIMITER ;
+```
+Sorgt dafür, dass beim Löschen eines Events jegliche davon abhängigen Eventanmeldungen mit gelöscht werden.
+
+2.  "delete_images"
+
+```
+--
+-- Trigger `clanms_gallery_images`
+--
+DROP TRIGGER IF EXISTS `delete_images`;
+DELIMITER $$
+CREATE TRIGGER `delete_images` AFTER DELETE ON `clanms_gallery_images` FOR EACH ROW BEGIN
+    DELETE FROM clanms_images WHERE id = OLD.id_image;
+END
+$$
+DELIMITER ;
+```
+Sorgt dafür, dass beim Löschen einer Gallerie auch die entsprechend zugeordneten Bilder mit gelöscht werden.
+### 8.1.2 Aufsetzen und Befüllen der Datenbank
+Die Datenbank wird bei Installation des Systems automatisch befüllt. Zu diesem Zweck und falls es notwendig sein sollte, die Datenbank manuell zu befüllen, wird die Abbilddatei `clanms.sql` im Verzeichnis `/system/` mitgeliefert.
+
+### 8.1.3 Integration und Zugriff auf die Datenbank
+
+Die Datenbankintegration erfolgt im "Kern" des Systems (unter 5.2.1 - Bausteinsicht und hier folgend als core beschrieben). Teil des core ist die Datei `db_functions.php`, welche bei Aufruf der Funktion `connect_DB();` die Datenbankverbindung herstellt und ein mysqli-Objekt zurück liefert:
+
+```
+/** Establish a database-connection and return the mysqli-object
+     * @return Object The mysqli-object
+     */
+    function connect_DB() {
+        global $installFlag, $dbhost, $dbuser, $dbpw, $db;
+        $mysqli = new mysqli($dbhost, $dbuser, $dbpw, $db);
+        if($mysqli->connect_error) {
+            if($installFlag == false) {
+                die("Connection to Database failed..." . $mysqli->connect_error);
+            } else {
+                header('Location: ./install');
+            }
+        } else {
+            return $mysqli;
+        }
+    }
+```
+
+Die Zugangsdaten zur Datenbank sind in der Datei `db_settings.php` zu finden und werden im Laufe der Installation des Systems oder händisch eingetragen.
+
+Die jeweilige weitere Verwendung des Objekts obliegt dem jeweiligen Script. Zu beachten sind also jeweilige Sicherheitsmaßnahmen, vor allen Dingen beim Umgang mit direkten Benutzereingaben. Außerdem sollte darauf geachtet werden, die Verbindung, sobald nicht mehr benötigt, zu schließen. Eine dahingehend Beispielhafte Verwendung zeigt die Funktion selectOneRow_DB(), ebenfalls in der Datei `db_functions.php` zu finden:
+
+```
+function selectOneRow_DB($column, $tablename, $condition, $value) {
+        $mysqli = connect_DB();
+
+        $column = mysqli_escape_string($mysqli, $column);
+        $tablename = mysqli_escape_string($mysqli, $tablename);
+        $condition = mysqli_escape_string($mysqli, $condition);
+        $value = mysqli_escape_string($mysqli, $value);
+        
+        $query = "SELECT $column FROM $tablename WHERE $condition=$value";
+        $select = $mysqli->query($query);
+        while($row = $select->fetch_row()) {
+            $return = $row[0];
+        }
+        $select->close();
+        $mysqli->close();
+        return $return;
+    }
+```
+
+Für INSERT- oder UPDATE-Statements, die von direkten Benutzereingaben aufgerufen werden sollen, empfehlen wir mit prepared-Statements zu arbeiten um möglichst gut einer böswilligen Nutzung des Systems entgegenzuwirken. Beispielhaft an der Funktion saveSocialMedia() zu sehen:
+
+```
+function saveSocialMedia($id, $checked, $content) {
+    if($content != "") {
+        $checked = $checked == "true" ? 1 : 0;
+        $mysqli = connect_DB();
+        $update = $mysqli->prepare("UPDATE clanms_social_media SET url=?, display=? WHERE id=?");
+        $update->bind_param("sii", $content, $checked, $id);
+        $update->execute();
+        $update->close();
+        $mysqli->close();
+    }
+}
+```
+
+(zu finden in `/admin/dashboard/settings_functions.php` ).
 
 ###  Nutzersicht vs. Administratorsicht
 ![UML - Kalender](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Kalender.jpg)
