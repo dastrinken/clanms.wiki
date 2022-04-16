@@ -101,3 +101,6 @@ Analog zu Content wurden auch die, in Admin liegenden, Blackboxen nach dem gleic
 | Variabilität | |
 
 ![Bausteinsicht Whitebox- component admin](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Bausteinsicht%20admin-component.jpg)
+
+## Bootstrap
+Um das Ziel des Responsive Designs leichter zu erreichen, haben wir uns dafür entschieden das Bootstrap Framework zu verwenden. Bootstrap ermöglicht es mittels Inline CSS schnell responsive Webseiten zu bauen.
