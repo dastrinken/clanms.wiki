@@ -300,12 +300,23 @@ _Auf Smartphone/Tablet/PC ist Browser installiert, Dateien/CSS, php files liegen
 __3 Schicht Architektur: Browser, Webserver und Datenbank_
 _-> Beschreibung, wie wird der Zugriff auf die Datenbank gemacht: Tutorial für Datenbank Zugriff, lesen, schreiben, löschen, inklusive Quellcode_
 
+## 8.1 Datenbank
+### 8.1.1 Architektur der Datenbank
+
+![Datenbank - ERM](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Datenbank%20%C3%84nderung.jpg)
+### 8.1.2 Datenbankverwaltung
 
 ###  Nutzersicht vs. Administratorsicht
 ![UML - Kalender](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Kalender.jpg)
 
+## 8.2 GUI
+### 8.2.1 Benutzeransicht
+### 8.2.2 Administrationsansicht
 
 # 9. Architekturentscheidungen
+-> Warum haben wir uns für versch. Technologien entschieden?
+- Bootstrap
+- Datenbank: Warum MariaDB?
 
 # 10. Glossar
 
@@ -317,3 +328,4 @@ _-> Beschreibung, wie wird der Zugriff auf die Datenbank gemacht: Tutorial für 
 | Client | Ein Endgerät, das Dienste von einem Webserver abruft |
 | CSS | Cascading Style Sheet - Eine Sprache für die Gestaltung und Formatierung von html Inhalten |
 | Bootstrap | Ein bereits vorhandenes und in die Webseite eingebundenes CSS Framework |
+| GUI | -- |
