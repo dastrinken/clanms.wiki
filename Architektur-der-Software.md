@@ -246,7 +246,6 @@ Bausteinsicht Ebene 1
 | Schnittstellen | Ausgehend: Liefert anderen Komponenten Datenbankverbindung mittels Funktion connect_DB(). |
 | Code-Artefakte | Code liegt in `/System` und Unterordnern |
 | Erfüllte Anforderungen | Umfasst unter anderem User Stories 1.6, 2.3 und 2.6 |
-| Variabilität |  |
 
 
 
@@ -258,7 +257,7 @@ Bausteinsicht Ebene 1
 | Schnittstellen | Eingehend: Von System, zwecks Datenbankverbindung. Datenbank, zwecks anzuzeigender Inhalte. Ausgehend: Zu Admin, zwecks Nutzerinformationen |
 | Code-Artefakte | Code liegt in `/Content` und Unterordnern |
 | Erfüllte Anforderungen| Anzeige diverser Seiteninhalte |
-| Variabilität | |
+| Variabilität | Kann modular erweitert werden. Siehe 8.2.2 |
 
 
 ### 5.1.3 Blackbox-Beschreibung Admin
@@ -269,7 +268,7 @@ Bausteinsicht Ebene 1
 | Schnittstellen | Eingehend: Von System, zwecks Datenbankverbindung. Datenbank, zwecks Lesen von Datenbankeinträgen. Ausgehend: Datenbank, zwecks schreiben von Datenbankeinträgen |
 | Code-Artefakte | Code liegt in `/Admin` und Unterordnern |
 | Erfüllte Anforderungen | Verwaltung aller Seiteninhalte |
-| Variabilität | |
+| Variabilität | Kann modular erweitert werden. Siehe 8.2.2 |
 
 ## 5.2 Bausteinsicht, Verfeinerungsebene 2
 ### 5.2.1 Beschreibung Core
@@ -300,7 +299,6 @@ Da die, in Content liegenden, Blackboxen nach dem gleichen Schema gebaut wurden 
 | Schnittstellen | Eingehend: Von System, zwecks Datenbankverbindung. Datenbank, zwecks Lesen von Datenbankeinträgen.  |
 | Code-Artefakte | Code liegt in `/Content/Newsblog` und Unterordnern |
 | Erfüllte Anforderungen | Anzeige von Blogeinträgen und Kommentarfunktion |
-| Variabilität | |
 
 ![Whitebox component content](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Bausteinsicht%20content-component.jpg)
 
@@ -325,7 +323,6 @@ Analog zu Content wurden auch die, in Admin liegenden, Blackboxen nach dem gleic
 | Schnittstellen | Eingehend: Von System, zwecks Datenbankverbindung. Datenbank, zwecks Lesen von Datenbankeinträgen. Ausgehend: Datenbank, zwecks Schreiben von Datenbankeinträgen |
 | Code-Artefakte | Code liegt in `/Admin/Newsblog` und Unterordnern |
 | Erfüllte Anforderungen | Anzeige von Übersich von Blogeinträgen, Verwalten von Blogeinträgen und Anzeige/Verwaltung von Kommentaren |
-| Variabilität | |
 
 ![Bausteinsicht Whitebox- component admin](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Bausteinsicht%20admin-component.jpg)
 
