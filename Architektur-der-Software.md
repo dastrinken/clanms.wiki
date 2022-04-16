@@ -519,6 +519,118 @@ function saveSocialMedia($id, $checked, $content) {
 
 (zu finden in `/admin/dashboard/settings_functions.php` ).
 
+
+## 8.2 GUI
+
+ClanMS bietet dem Anwender zwei grundlegend verschiedene Weboberflächen, mit unterschiedlichen Anforderungen und entsprechender Umsetzung. Die im folgenden Nutzersicht genannte Oberfläche dient der optisch ansprechenden Aufbereitung der gespeicherten Daten. Bei der Entwicklung standen hier also vor allem anderen gestalterische Aspekte und die "User experience" im Vordergrund. Die dem gegenübergestellte Administratorsicht dient dazu, Inhalte der Seite (also die Datengrundlage) ohne Programmierkenntnisse verwalten zu können. Hier war bei der Entwicklung vor allem die Funktionalität entscheident, ohne jedoch zu große Abstriche hinsichtlich Gestaltung oder User experience hinnehmen zu müssen.
+
+### 8.2.3 GUI-Konzept
+#### Nutzersicht
+Das Layout der Nutzersicht kann grob in drei Bereiche aufgeteilt werden: Header, Content und Footer. Der Header enthält ein Logo sowie die komplette Seitennavigation und gibt der Seite ihr typisches Aussehen. Der Contentbereich wird von den jeweiligen Modulen befüllt und der Footer enthält einen Hinweis auf ClanMS, das Impressum, sowie Social-Media links, die vom Benutzer nach Bedarf angepasst werden können. Im folgenden wird nur auf einige Besonderheiten hingewiesen und ein grober Überblick ermöglicht, nicht jedes einzelne Layout-Element beschrieben.
+
+Das Layout der Nutzersicht wurde nach dem Prinzip "Mobile First" entworfen und mit Bootstrap umgesetzt.
+Wie beschrieben ist die gesamte Navigation in den am oberen Rand platzierten Header integriert. Da dieser auf kleineren Bildschirmen viel Platz einnimmt, und so die Sicht auf den eigentlichen Inhalt vermindert, wird dessen Verhalten mit JavaScript angepasst. Je nach Bildschirmgröße wird ihm die Bootstrap-Klasse "sticky-top" hinzugefügt. Das geschieht über folgende Funktion (`system/js/script.js`):
+```JS
+// Device width, making header sticky
+function makeItSticky(dwidth) {
+    var header = document.getElementById("stickyHeader");
+    if (dwidth.matches) {
+        header.classList.add("sticky-top");
+    } else {
+        if(header.classList.contains("sticky-top")) {
+            header.classList.remove("sticky-top");
+        }
+    }
+}
+var dwidth = window.matchMedia("screen and (min-width:768px)");
+makeItSticky(dwidth);
+dwidth.addEventListener("change", makeItSticky);
+```
+Inhalte werden dynamisch je nach angewähltem Menüpunkt ausgegeben. Dafür sorgt ein entsprechendes PHP-Script, auf welches unter 8.2.2 noch etwas genauer eingegangen wird. Die Hauptsächliche Darstellung der Seite erfolgt durch den main-Bereich in `index.php`:
+
+```HTML
+<main>
+	<div class="container">
+		<div class="row">
+			<div class="col">
+				<!-- interface for all user contents: site.php -->
+				<?php require(__DIR__."/site.php") ?>
+
+			</div>
+		</div>
+		<div class="row"><!-- Footer -->
+			<?php include("./footer.php"); ?>
+		</div>
+	</div>
+</main>
+```
+
+#### Administratorsicht
+Im Gegensatz zur Nutzersicht wurde davon ausgegangen, dass Inhalte an einem Gerät mit entsprechender Bildschirmgröße verwaltet werden. Die Administratorsicht teilt sich also in header - sidebar - content auf. Die Navigation erfolgt über ein- und ausklappbare Teilmenüs (Accordions) innerhalb der Sidebar (`siehe /admin/sidebar.php`). Die entsprechende Darstellung der zu verwaltenden Inhalte wird über JavaScript geladen.
+
+### 8.2.2 GUI-Integration
+
+Jedes einzelne Teilstück des Systems soll sowohl eine Nutzersicht (Frontend), als auch eine Administratorsicht zur Verwaltung der Inhalte (Backend) bieten. Folgendes Aktivitätsdiagramm zeigt die zu Grunde liegenden Überlegungen Beispielhaft am Modul "Kalender":
+![UML - Kalender](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Kalender.jpg)
+
+Den Vorgang ein neues Modul in ClanMS zu integrieren kann man analog dazu in zwei grobe Schritte unterteilen:
+
+1.  Nutzersicht im Frontend einbinden
+2.  Administratorsicht im Backend hinzufügen
+
+#### 1 - Nutzersicht einbinden
+
+Hierzu dient die Datei `site.php` als Schnittstelle, hier befinden sich sowohl die Navigation der Homepage, als auch der Teil, der das entsprechende PHP-Script einbindet und/oder direkt Funktionen aufrufen kann.
+
+Für einen neuen Menüpunkt muss also die Hauptnavigation in oben genannter Datei angepasst, und einfach um einen Listeneintrag erweitert werden (oder als Hyperlink auf index.php an beliebiger Stelle der Homepage):
+
+```HTML
+<!-- Hauptnavigation (oben) -->
+<ul class="nav justify-content-center">
+    <li><a href="./" class="nav-link px-2 link-dark nav-darkmode">Home</a></li>
+    <li><a href="./?nav=news&page=1" class="nav-link px-2 link-dark nav-darkmode">Blog</a></li>
+    <li><a href="./?nav=info" class="nav-link px-2 link-dark nav-darkmode">About us</a></li>
+    <li><a href="./?nav=calendar" class="nav-link px-2 link-dark nav-darkmode">Events</a></li>
+    <li><a href="./?nav=gallery" class="nav-link px-2 link-dark nav-darkmode">Gallery</a></li>
+    <li><a href="./?nav=faq" class="nav-link px-2 link-dark nav-darkmode">FAQ</a></li>
+</ul>
+```
+
+Wie im gezeigten Listing zu sehen, enthält der href-Teil des a-Tags den GET-Parameter "nav" mit einem jeweiligen Wert. Im zweiten Schritt muss nur noch in der entsprechenden Kontrollstruktur weiter unterhalb eine neue Verzweigung ergänzt werden:
+
+```PHP
+if($_GET['code']) {
+            include(__DIR__."/system/account/login/activation.php");
+        } elseif($_GET['nav'] === 'news') {
+            include(__DIR__."/content/newsblog/newsblog_functions.php");
+            showAllNews();
+        } elseif($_GET['nav'] === 'info') {
+            include(__DIR__."/content/about_us/about_us.php");
+        } elseif($_GET['nav'] === 'profile') {
+            include(__DIR__."/system/account/settings.php");
+        } elseif($_GET['nav'] === 'calendar') {
+            include(__DIR__."/content/calendar/calendar_functions.php");
+            include(__DIR__."/content/calendar/calendar_page.php");
+        } elseif($_GET['nav'] === 'gallery') {
+            include(__DIR__."/content/gallery/gallery_functions.php");
+            getGalleriesFromDB();
+        } elseif($_GET['nav'] === 'faq'){
+            include(__DIR__."/content/faq/faq_functions.php");
+            include(__DIR__."/content/faq/faq.php");
+        } elseif($_GET['nav'] === 'imp') {
+            include(__DIR__."/content/impressum/impressum_funtions.php");
+            include(__DIR__."/content/impressum/impressum.php");
+        } /* elseif($_GET['nav'] === '42') {
+            -- Template for new modules --
+        } */
+        else { include(__DIR__."/content/calendar/calendar_functions.php");
+            include(__DIR__."/content/calendar/eventorganizer/widget.php");
+        }
+```
+
+#### 2 - Administratorsicht hinzufügen
+Um eine neue Funktionalität in der Administratorsicht hinzuzufügen, muss ein entsprechender Eintrag in der Datei sidebar.php vorgenommen werden.
+
 ###  Nutzersicht vs. Administratorsicht
 ![UML - Kalender](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Kalender.jpg)
 
