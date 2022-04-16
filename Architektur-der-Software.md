@@ -310,6 +310,10 @@ _-> Beschreibung, wie wird der Zugriff auf die Datenbank gemacht: Tutorial für 
 ![UML - Kalender](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Kalender.jpg)
 
 ## 8.2 GUI
+Die Benutzeroberfläche ist grob in zwei Ansichten unterteilt. Eine Ansicht richtet sich an den Nutzer der Seite, die andere soll administrative Tätigkeiten vereinfachen.
+
+-> Admin der Seite verwalten möchte -> erleichtern durch Admin GUI
+
 ### 8.2.1 Benutzeransicht
 ### 8.2.2 Administrationsansicht
 
