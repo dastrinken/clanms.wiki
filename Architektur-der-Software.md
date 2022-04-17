@@ -783,10 +783,6 @@ Es wird also ein String eingefügt, der später als Parameter übergeben wird. D
 Anschließend kann das neue Recht wie unter 8.3.3 beschrieben integriert werden.
 
 # 9. Architekturentscheidungen
--> Warum haben wir uns für versch. Technologien entschieden?
-- Bootstrap
-- Datenbank: Warum MariaDB?
-
 Dieses Kapitel bietet einen Einblick in die Entscheidungen, die im Laufe des Entwurfs von ClanMS getroffen wurden und soll diese Nachvollziehbar machen. Dazu werden x übergeordnete Fragestellungen betrachtet:
 ## 9.1 Verfügbarkeit und Verbreitung
 Verschiedene Fragestellungen wie zum Beispiel "*Welche Programmiersprachen sollen verwendet werden?*" oder "*Auf welchem Betriebssystem läuft die Software?*" wurden zusammengefasst in: *Wie schaffen wir es, ClanMS für jeden zugänglich zu machen?*
@@ -801,17 +797,36 @@ Verschiedene Fragestellungen wie zum Beispiel "*Welche Programmiersprachen solle
 - Nginx oder IIS als Webserver
 - Entwicklung mit Laravel als Framework
 - Verschiedene Lizenzmodelle
+- Java Servlets, Python Webanwendung
+- Verschiedene Datenbanksysteme
 
 
 **Entscheidung:**
-**Webserver**: Prinzipiell ist ClanMS auf jedem Webserver einsatzfähig. Im Bezug auf die Entwicklung haben wir uns jedoch für einen Apache Webserver entschieden, da dieser frei verfügbar und den größten Marktanteil hat. So ist der Betrieb auf einer vielzahl von Webservern möglich.
+**Webserver, Programmiersprachen und Datenbank**: Prinzipiell soll ClanMS auf jedem Webserver einsatzfähig sein. Im Bezug auf die Entwicklung haben wir uns daher für einen Apache Webserver entschieden, da dieser frei verfügbar ist und den größten Marktanteil hat. So ist der Betrieb auf einer vielzahl von Webservern möglich. Die verbreiteste Methode, einen Apache Webserver einzurichten ist wohl über XAMPP. Vorteilhaft ist hier die Möglichkeit Apache auf allen gängigen Betriebssystemen einrichten zu können. Zu XAMPP gehören zusätzlich die Skriptsprache PHP, sowie (in der aktuellen Version) das Datenbanksystem MariaDB. Da die oben genannte Fragestellung die Zugänglichkeit behandelt, haben wir uns unter genannten Einflussfaktoren für die unserer Meinung nach simpelste Kombination entschieden:
+- **Webserver**: Apache2, prinzipiell auch andere denkbar, für die Entwicklung jedoch aus genannten Gründen diese Entscheidung.
+- **Entwicklungssprachen**: HTML, CSS, JS, PHP - keine zusätzliche Installation außer XAMPP notwendig, gängige Sprachen zur Webentwicklung, Unterstützung in allen Browsern.
+- **Datenbank**: MariaDB, da diese in XAMPP integriert ist und auf MySQL basiert, also zur not auch (mit eventuell einigen Anpassungen) in andere Datenbanksysteme integriert werden kann.
+- Als einzige **Ergänzung** zu JavaScript: Integration von jQuery, um die Entwicklungsarbeit an manchen Stellen zu erleichten.
 
-**Entwicklung mit einem Framework wie Laravel**: Auch wenn ein Framework viele Vorteile bietet, sollte ClanMS so einfach wie möglich gehalten werden, Entwickler mit unterschiedlichen Fähigkeiten haben so die gleichen Einstiegsvoraussetzungen und können ClanMS nach belieben erweitern und verändern. Wir haben uns gegen den Einsatz eines Frameworks entschieden, so kann jeder Entwickler mit einfachsten Mitteln an ClanMS arbeiten.
+**Entwicklung mit einem Framework wie Laravel**: Auch wenn ein Framework viele Vorteile bietet, sollte ClanMS so einfach wie möglich gehalten werden, Entwickler mit unterschiedlichen Fähigkeiten haben so die gleichen Einstiegsvoraussetzungen und können ClanMS nach belieben erweitern und verändern. Wir haben uns gegen den Einsatz eines Frameworks entschieden, denn so kann jeder Entwickler mit einfachsten Mitteln an ClanMS arbeiten.
 
-**Zugang und Lizenz**: ClanMS soll von jedem genutzt, erweitert und verändert werden können. Daher sichern wir als Projektteam uns keinerlei Rechte. Unsere Wahl ist hierfür die GNU-GPL v3. Zusätzlich verwenden wir Fremdsoftware, die unter GPL oder MIT veröffentlicht ist
+**Zugang und Lizenz**: ClanMS soll von jedem genutzt, erweitert und verändert werden können. Daher sichern wir als Projektteam uns keinerlei Rechte. Unsere Wahl ist hierfür die GNU-GPL v3. Zusätzlich verwenden wir Fremdsoftware, die unter GPL oder MIT veröffentlicht ist und frei verwendet werden darf.
 
 ## 9.2 Responsive Design und Bedienbarkeit
-Eines der wichtigsten Ziele, wie auch in diesem Dokument mehrmals beschrieben, ist das Responsive Design. Die Seite soll also von Besuchern auf möglichst vielen verschiedenen Endgeräten betrachtet werden können und dabei eine vergleichbare User Experience bieten.
+Eines der wichtigsten Ziele, wie auch in diesem Dokument mehrmals beschrieben, ist das Responsive Design. Die Seite soll also von Besuchern auf möglichst vielen verschiedenen Endgeräten betrachtet werden können und dabei eine vergleichbare User Experience bieten. Dazu wurden verschiedene Technologien betrachtet, einige Entscheidungen wurden jedoch im Laufe der Entwicklung getroffen.
+
+**Relevante Einflussfaktoren**
+- Software, Frameworks und ähnliches soll frei verwendet werden dürfen, kein Einsatz von proprietärer Software
+- Prinzip "Mobile-First", Responsive Design muss im Mittelpunkt stehen
+- Bedienbarkeit ist entscheident
+
+**Untersuchte Alternativen**
+- CSS Framworks wie Skeleton, Bulma, Pure.css
+
+**Entscheidung**:
+**Bootstrap**: Dieses CSS-Framework ist für die Mobile-First Entwicklung konzipiert und eignet sich daher perfekt um der Anforderung nach einem Responsive Design gerecht zu werden. Zusätzlich ist Bootstrap Open-Source und weit verbreitet, was wiederum mit anderen im Projekt formulierten Anforderungen gut zusammen passt und sich so perfekt in das gesamte Konzept von ClanMS einfügt.
+
+**SimpleMDE und ParseDown**: Um Texteingaben einfach formatieren zu können (und auch wieder formatiert auszugeben) fiel die Entscheidung auf diese beiden Open-Source Programme, überzeugt hat vor allem die einfache Integration und Bedienbarkeit.
 
 
 # 10. Glossar
