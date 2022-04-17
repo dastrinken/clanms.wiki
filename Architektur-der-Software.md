@@ -729,6 +729,7 @@ Das Rechtesystem ist bereits auf der gesamten Seite eingebunden. Sollte ein neue
 require_once(__DIR__."/rights_system.php");
 ```
 *Die Datei befindet sich unter `/admin/scripts/`*
+
 Damit werden alle benötigten Funktionen eingebunden. Eine ist dabei besonders, da sie alles zusammenführt und die einzige ist, die direkt aufgerufen werden sollte:
 ```PHP
 /**
@@ -750,7 +751,7 @@ if(checkPermission("manageRights", true, false)) {
 ```
 
 ### 8.3.4 Erweiterbarkeit
-Beim erweitern des Rechtesystems um ein neues Recht sind zwei wesentliche Schritte zu beachten, da dies nicht über die grafische Benutzeroberfläche erfolgt:
+Beim Erweitern des Rechtesystems um ein neues Recht sind zwei wesentliche Schritte zu beachten, da dies nicht über die grafische Benutzeroberfläche erfolgt:
 1. Einpflegen eines neuen Rechts in Datenbank und GUI
 2. Erweitern der Kontrollstruktur der Funktion checkPermission
 
