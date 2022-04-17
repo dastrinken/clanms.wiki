@@ -293,10 +293,10 @@ Front Controller gestellt wird. Im Beispiel sieht man den Request eines Benutzer
 ![Laufzeitdiagramm - Newsblog](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Laufzeitsicht%20-%20Newsblog.jpg)
 
 ### Requestvorgang
-Wenn ein Benutzer auf den Newsblock klickt, löst der auf dem Endgerät laufende Browser einen HTTP GET Request mit dem Namen und Wertpaar "nav" und "news" aus und sendet diesen an den Webserver Apache.
+Wenn ein Benutzer auf einen Menüpunkt klickt (im Beispiel: Newsblock), löst der auf dem Endgerät laufende Browser einen HTTP GET Request mit dem Namen und Wertpaar "nav" und "news" aus und sendet diesen an den Webserver Apache.
 
 ### Webserver übergibt Request an php
-Apache übergibt den Request an PHP. PHP interpretiert diesen und sendet eine Response.
+Apache übergibt den Request an PHP. PHP interpretiert diesen und führt entsprechend Programmcode aus. Nach erfolgreicher oder auch nicht erfolgreicher Ausführung sendet der Webserver seinen Response.
 ClanMS besitzt eine Index-Seite als Einstiegspunkt, die als Front Controller dient.
 
 ### Front Controller
