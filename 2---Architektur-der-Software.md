@@ -160,26 +160,26 @@ _Apache Webserver,_
 ### 4.1 Einstieg in die Lösungsstrategie
 
 
-Clan MS ist ein CMS, eine Software für Clans und Gilden, um Content auf Webseiten zu verwalten.
+ClanMS ist ein CMS, eine Software für Clans und Gilden, um Content auf Webseiten zu verwalten.
 
-Für die Erstellung der Webseite wird ein Linux Webserver mit einer Datenbank in PHP benötigt.
+Für die Erstellung der Webseite wird ein Linux Webserver mit einer Datenbank in php benötigt.
 Die Datenbank ist die Voraussetzung für den Webseitenbetreiber, um Inhalte darin zu speichern und zu verwalten.
-Der Webseitenbetreiber setzt Clan MS inklusive Datenbank auf einem Apache Webserver auf und kann Inhalte durch die Admin-GUI ohne jegliche Programmierkenntnisse verwalten.
+Der Webseitenbetreiber setzt ClanMS inklusive Datenbank auf einem Apache Webserver auf und kann Inhalte durch die Admin-GUI ohne jegliche Programmierkenntnisse verwalten. Sämtliche Inhalte, die sich durch den Admin verwalten lassen, werden in MariaDB, einem Open Source DBMS gespeichert. 
 Mit Hilfe von Bootstrap wird die Struktur und Darstellung der Inhalte definiert.
   
-Folgend eine kurze Beschreibung der verwendeten Technologien, dies wird in [Kapitel 9 Architekurentscheidungen](https://github.com/dastrinken/clanms/wiki/Architektur-der-Software#9-architekturentscheidungen) weiter ausgeführt.
+Folgend eine kurze Beschreibung der verwendeten Technologien, diese werden in [Kapitel 9 Architekurentscheidungen] (https://github.com/dastrinken/clanms/wiki/Architektur-der-Software#9-architekturentscheidungen) weiter ausgeführt.
 
 | Verwendete Technologie |        Beschreibung                                                                            |
 |:----------------------:|------------------------------------------------------------------------------------------------------------|
-| php   |  | 
-| javascript | |
-| HTML/CSS  | |                                                                                                              
-| Bootstrap | |
-| jQuery |  |
-| Apache | |
-| MariaDB| |
-| SimpleMDE | |
-| Parsedown | |
+| php   |  |  php ist eine Skriptsprache für das serverseitige Generieren von Webinhalte und eine gängige Methode für CM-Systeme.
+| javascript | | ist eine objektorientierte Scriptsprache für Webanwendungen
+| HTML/CSS  | |  Während HTML für Seiteninhalte der ClanMS Webseite zuständig ist, ist CSS für die Formatierung der Seiteninhalte zuständig                                                                                                         
+| Bootstrap | | Bootstrap ist ein CSS Muster, das auf die Webseite angewendet wird. Einzelne Bootstrap Darstellungen werden in einer separaten style.css Date überschrieben und angepasst
+| jQuery |  | stellt Funktionen zur DOM-Navigation und -Manipulation zur Verfügung
+| Apache | | Auf einem Apache Server wird ClanMS aufgesetzt
+| MariaDB| | ist ein Open Source Datenbankmanagement System und lässt sich leicht in sämtlichen Systemen integrieren
+| SimpleMDE | | speichert Content in der Datenbank
+| Parsedown | | liest Content aus der Datenbank und stellt sie in Form von HTML zur Verfügung
 
 ### 4.2 Der Aufbau der Homepage
 
@@ -195,22 +195,6 @@ Folgend eine kurze Beschreibung der verwendeten Technologien, dies wird in [Kapi
 
 # 5. Bausteinsicht - Module / Teilsysteme
 
-Unterschiedliche Ebenen: Von der oberen in die untere Ebene wird es immer verfeinert
-- Gliederung
-
-_in jeder Ebene hat man eine Whitebox (oder mehrere) und da drin sieht man, welche Bestandteile der Baustein hat_
-_-> Wie ist das System intern aufgebaut._
-_A hat Verbindung oder Abhängigkeit zu B_
-_-> Whitebox Template_
-_Wenn man eine Whitebox beschreibt (das System):_
-_Tabelle, Name, Übersichtsdiagramm, welche lokalen Bausteine (Blackboxen zb A und B) gibt es, welche lokalen Beziehungen und Abhängigkeiten gibt es, welche Entwurfsentscheidungen gibt es, was hat man verworfen_
-_-> Whitebox Template und Blackboxtemplate_
-_-> Wie wurde System aufgeteilt?_
-
-_System: Clan MS_
-_Fachliche Aufteilung zB Content: Galerie, Kalender, ..
-Events braucht Informationen über Mitglieder = Abhängigkeit: Schnittstelle, um Nutzerdaten zu verwalten
-
 
 ## 5.1 Bausteinsicht Verfeinerungsebene 1
 
@@ -222,7 +206,7 @@ Bausteinsicht Ebene 1
 | Subsystem | Beschreibung |
 |:---------:|-----------------------------------------|
 | System | Stellt die Datenbankverbindung her und ermöglicht das Registrieren und Anmelden von Nutzern |
-| Content | Dient der Darstellung allem, dem Nutzer sichtbaren, Seiteninhalts.   |
+| Content | Dient der Darstellung allem, dem Nutzer sichtbaren Seiteninhalts.   |
 | Admin | Dient der Verwaltung aller Seiteninhalte | 
 
 ### 5.1.1 Blackbox-Beschreibung Core
