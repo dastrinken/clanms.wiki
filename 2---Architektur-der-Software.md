@@ -805,7 +805,7 @@ Verschiedene Fragestellungen wie zum Beispiel "*Welche Programmiersprachen solle
 
 **Webserver, Programmiersprachen und Datenbank**: Prinzipiell soll ClanMS auf jedem Webserver einsatzfähig sein. Im Bezug auf die Entwicklung haben wir uns daher für einen Apache Webserver entschieden, da dieser frei verfügbar ist und den größten Marktanteil hat. So ist der Betrieb auf einer vielzahl von Webservern möglich. Die verbreiteste Methode, einen Apache Webserver einzurichten ist wohl über XAMPP. Vorteilhaft ist hier die Möglichkeit Apache auf allen gängigen Betriebssystemen einrichten zu können. Zu XAMPP gehören zusätzlich die Skriptsprache PHP, sowie (in der aktuellen Version) das Datenbanksystem MariaDB. Da die oben genannte Fragestellung die Zugänglichkeit behandelt, haben wir uns unter genannten Einflussfaktoren für die unserer Meinung nach simpelste Kombination entschieden:
 - **Webserver**: Apache2, prinzipiell auch andere denkbar, für die Entwicklung jedoch aus genannten Gründen diese Entscheidung.
-- **Entwicklungssprachen**: HTML, CSS, JS, PHP - keine zusätzliche Installation außer XAMPP notwendig, gängige Sprachen zur Webentwicklung, Unterstützung in allen Browsern.
+- **Entwicklungssprachen**: HTML, CSS, JS, PHP - keine zusätzliche Installation außer XAMPP notwendig, gängige Sprachen zur Webentwicklung, Unterstützung in allen Browsern auf allen Geräten.
 - **Datenbank**: MariaDB, da diese in XAMPP integriert ist und auf MySQL basiert, also zur not auch (mit eventuell einigen Anpassungen) in andere Datenbanksysteme integriert werden kann.
 - Als einzige **Ergänzung** zu JavaScript: Integration von jQuery, um die Entwicklungsarbeit an manchen Stellen zu erleichten.
 
