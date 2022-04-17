@@ -26,9 +26,9 @@ Nachfolgendes Dokument gibt einen relevanten Einblick in die Architektur, Bewegg
 |:----------------------:|------------------------------------------------------------------------------------------------------------|
 | Responsive Web Design   | Die Webseite soll auf möglichst allen Endgeräten problemlos und überschaubar dargestellt werden, dafür muss das Layout und Design jederzeit flexibel sein.                                                                           |
 | Einfache Bedienung/Funktionalität   | Da ClanMS von jeder beliebigen Person ohne jegliche Vorkenntnisse bedient werden können soll, ist ein selbst erklärendes GUI des Adminbereichs sowie eine einfache Aufsetzung des Systems unter Verwendung von robusten und bewährten Technologien notwendig |
-| Sicherheit  | nur berechtigte Clients sollen Zugang zu bestimmten Features erhalten, zb soll nur der Admin Zugriff auf den Admin-Bereich bekommen, nur eingeloggte Clients sollen Kommentare erstellen dürfen etc.                                                                                                                 |
+| Sicherheit  | nur berechtigte Clients sollen Zugang zu bestimmten Features erhalten, z.B. soll nur der Admin Zugriff auf den Admin-Bereich bekommen, nur eingeloggte Clients sollen Kommentare, etc. erstellen dürfen |
 | Kompatibilität | Das System soll auf jedem Webserver möglichst effizient laufen |
-| Nutzerinteraktion | Um Besuchern einen Anreiz zur Registrierung zu geben, erhalten eingeloggte Mitglieder mehr Funktionen als Gäste, zB Kommentare zu schreiben, ein Profilbild zu erstellen, etc.                                                                                                                        |
+| Nutzerinteraktion | Um Besuchern einen Anreiz zur Registrierung zu geben, erhalten eingeloggte Mitglieder mehr Funktionen als Gäste, z.B. Kommentare zu schreiben oder ein Profilbild zu erstellen                                                                                                                        |
 
 
 ### 1.3 Stakeholder
@@ -48,7 +48,7 @@ Nachfolgendes Dokument gibt einen relevanten Einblick in die Architektur, Bewegg
 |:----------------------:|------------------------------------------------------------------------------------------------------------|
 | Moderate und unterschiedliche Hardware Ausstattung | Das Team besitzt unterschiedliche Geräte (PC’s und Laptops), auf denen ClanMS entwickelt wird |
 | Unterschiedliche Betriebssoftware | Die Teammitglieder arbeiten mit unterschiedlicher Betriebssoftware, von Linux über Windows bis hin zu macOS |
-| Implementierung in PHP und Javascript | Für die Webseite werden neben HTML und CSS hauptsächlich PHP in der Version 7.0 und, wo benötigt, Javascript eingesetzt |
+| Implementierung in PHP und JavaScript | Für die Webseite werden neben HTML und CSS hauptsächlich PHP in der Version 7.0 und, wo benötigt, JavaScript eingesetzt |
 | Bootstrap | Um sich viel Arbeit für das Layout und Design zu sparen, hat sich das Team für die Integrierung von Bootstrap entschieden | 
 
 ### 2.2 Organisatorische Randbedingungen
@@ -72,22 +72,22 @@ Nachfolgendes Dokument gibt einen relevanten Einblick in die Architektur, Bewegg
 - Projektabgabe geplant für den 17.04.2022
 
 **Herausforderungen:**
-- unterschiedlicher Kenntnisstand in PHP und Javascript
+- unterschiedlicher Kenntnisstand in PHP und JavaScript
 - zeitliche Überschneidung mit Klausuren, Arbeit
 
 **Vorgehensmodell:**
 - Agile Entwicklung nach dem Scrum Modell, beginnend mit einem Brainstorming der Teammitglieder
 - Formulierung der Anforderungen in Form von User Stories und herunter brechen von Teilaufgaben in 2-wöchentlichen Sprints
 - Am Ende jedes Sprints folgt ein Sprint Review und Sprint Backlog
-- Zur Dokumentation kommt die arc42 Vorlage inklusive Gliederung zum Einsatz
+- Die Dokumentation ist an das arc42 Template angelehnt
 
 **Entwicklungswerkzeuge:**
 - Datenaustausch über Github bzw. Github Desktop
 - Implementierung in Visual Studio Code
-- Design inklusive Integrierung von Bootstrap.
+- Design inklusive Integrierung von Bootstrap
 
 **Testwerkzeuge und Prozesse:**
-- Zum Testen werden die Seiteninhalte mit unterschiedlichen Browsern und unterschiedlichen Endgeräten manuell aufgerufen, sämtliche Funktionen im Admin-GUI und der Seite aus Sicht der verschiedenen Rollen getestet.
+- Zum Testen werden die Seiteninhalte mit unterschiedlichen Browsern und unterschiedlichen Endgeräten manuell aufgerufen, sämtliche Funktionen im Admin-GUI und der Seite aus Sicht der verschiedenen Rollen getestet
 
 **Veröffentlichung als Open Source:**
 - Die Software wird Interessenten online als open Source zum Download zur Verfügung gestellt, gehostet über GitHub https://github.com/dastrinken/clanms 
@@ -168,7 +168,7 @@ Um die aus dem oben beschriebenen Aufbau hervorgehenden Herausforderungen zu bew
 | PHP   |   PHP ist eine Skriptsprache für das serverseitige Generieren von Webinhalte und eine gängige Methode für CM-Systeme. PHP bietet eine breite Datenbankunterstützung |
 | JavaScript | Front-End Skriptsprache. Vor allem zum generieren von Client-seitigen Inhalten wie dem Kalender verwendet.  | 
 | HTML/CSS  | Während HTML für Seiteninhalte der ClanMS Webseite zuständig ist, ist CSS für die Formatierung der Seiteninhalte zuständig  |                                                                                                       
-| Bootstrap | Bootstrap ist ein Frontend-CSS-Framework. Bootstrap basiert auf HTML, CSS und Javascript und bietet verschiedene HTML-Komponenten, die individuell angepasst werden können |
+| Bootstrap | Bootstrap ist ein Frontend-CSS-Framework. Bootstrap basiert auf HTML, CSS und JavaScript und bietet verschiedene HTML-Komponenten, die individuell angepasst werden können |
 | jQuery | Ist ein JavaScript Framework. Wird im Kontext des Projekts vor allem als Schnittstelle zwischen Front- und Back-End verwendet (AJAX) |
 | Apache HTTP Server | Auf einem Apache Server wird ClanMS aufgesetzt |
 | MariaDB | Ist ein Open Source Datenbankmanagement System und lässt sich leicht in sämtlichen Systemen integrieren |
@@ -320,7 +320,7 @@ Apache nimmt die Daten entgegen und sendet einen HTTP-Response an den Browser. D
 Im Browser erscheinen nun alle Newsblogeinträge aus der Datenbank in aufgelisteter Form, diese werden durch die eingebundenen Bootstrap und style.css Dateien grafisch dargestellt. JavaScript ermöglicht dem Benutzer weitere Informationen zu dem Blogeintrag auszuklappen, z.B. alle vorhandenen Kommentare auszuklappen und einzusehen.
 
 ### 6.6 HTTP Statuscodes
-Zusammen mit der Response sendet der Apache Server immer einen Rückgabewert. Der HTTP Statuscode 200 zeigt dem Client, dass alles in Ordnung ist und die Response problemlos verschickt wurde. Typ 403 bedeutet Forbidden und wird gesendet, wenn der Client keine Zugangsberechtigung auf die angefragten Inhalte hat. Typ 404 not found wird gesendet, wenn die Seite oder Ressource nicht gefunden werden konnte.
+Zusammen mit der Response sendet der Apache Server immer einen Rückgabewert. Der HTTP Statuscode 200 zeigt dem Client, dass alles in Ordnung ist und die Response problemlos verschickt wurde. Typ 403 bedeutet Forbidden und wird gesendet, wenn der Client keine Zugangsberechtigung auf die angefragten Inhalte hat. Typ 404 Not Found wird gesendet, wenn die Seite oder Ressource nicht gefunden werden konnte.
 Insgesamt gibt es viele verschiedene Statuscodes, die den Client über den Erfolg oder Misserfolg einer Response informieren.
 
 
@@ -800,9 +800,9 @@ Eines der wichtigsten Ziele, wie auch in diesem Dokument mehrmals beschrieben, i
 | CSS | Cascading Style Sheet - Eine Sprache für die Gestaltung und Formatierung von HTML Inhalten |
 | CMS | Content Management System - Eine Software, um gemeinschaftliche Inhalte wie Text oder Multimedia-Dokumente zu verwalten, dazu gehören die Erstellung, Bearbeitung, Organisation und Darstellung digitaler Inhalte. |
 | DBMS | Datenbankmanagementsystem |
-| GUI | Graphical User Interface - Grafische Benutzeroberfäche |
+| GUI | Graphical User Interface - Grafische Benutzeroberfläche |
 | Responsive webdesign | Die Gestaltung einer Webseite reagiert auf die jeweils benutzten Eigenschaften eines Endgerätes |
-| Session | Eine zeitliche Interaktion zwischen einer Webseite und dem Anwender, der mindestens eine Seite geladen hat. Die Session speichert Informationen für einen bestimmten Zeitraum, zB Login-Information, damit die Daten nicht verloren gehen. |
+| Session | Eine zeitliche Interaktion zwischen einer Webseite und dem Anwender, der mindestens eine Seite geladen hat. Die Session speichert Informationen für einen bestimmten Zeitraum, z.B. Login-Information, damit die Daten nicht verloren gehen. |
 | SWEP | Softwareentwicklungsprojekt, ein Modul der THM in Medieninformatik |
-| Userstories | Eine Software-Anforderung oder kurze Beschreibung (Story) darüber, was ein Benutzer (user) von der Software erwartet. User Stories werden für agile Vorgehen eines Software-Projektes verwendet. |
+| User Stories | Eine Software-Anforderung oder kurze Beschreibung (Story) darüber, was ein Benutzer (User) von der Software erwartet. User Stories werden für agile Vorgehen eines Software-Projektes verwendet. |
 | THM | Technische Hochschule Mittelhessen |
