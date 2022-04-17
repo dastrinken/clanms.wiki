@@ -4,6 +4,7 @@ Die Installation des Systems ist möglich, jedoch sind einige Dinge zu beachten:
 (Stand: 15.04.2022)
 Der Installer hat aktuell noch Probleme mit Dateiberechtigungen, folgende Dateiberechtigung muss manuell angepasst werden:
    - ./system/db_settings.php (Je nach Benutzerberechtigung, unsere Empfehlung ist: nach dem Upload und vor der Installation einmal manuell auf 0777, nach erfolgreicher Installation wieder auf 0644).
+
 Bitte lese dir die Erläuterungen und Hinweise sowohl hier, als auch im Laufe der Installation genau durch. Viele Fehler können schon dadurch vermieden werden. Solltest du doch einmal nicht weiterkommen und im Wiki keine Hilfe finden, kontaktiere uns einfach.
 
 ## Voraussetzungen und Empfehlungen
