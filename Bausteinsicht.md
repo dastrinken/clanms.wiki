@@ -161,3 +161,49 @@ Ein Webbrowser bildet die Schnittstelle zwischen Nutzer, dem Webserver Apache2 u
 ![Verteilungssicht Artefakte](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Veteilungsartefakte.jpg)
 |:----:|
 |*Übersicht Artefakte*|
+
+# 4. Lösungsstrategie
+
+_-> nicht die Qualitätsziele,_
+_stattdessen: oberflächliche Beschreibung der Anwendung(technisch), welche Technologien werden verwendet?_
+_Linux Anwendung mit normalen Webserver mit Datenbank in PHP, mit Bootstrap_
+_-> beschreibung der Technologie_
+_DB: SQL (Maria DB)_
+_Apache Webserver,_
+
+
+### 4.1 Einstieg in die Lösungsstrategie
+
+
+Clan MS ist ein CMS, eine Software für Clans und Gilden, um Content auf Webseiten zu verwalten.
+
+Für die Erstellung der Webseite wird ein Linux Webserver mit einer Datenbank in PHP benötigt.
+Die Datenbank ist die Voraussetzung für den Webseitenbetreiber, um Inhalte darin zu speichern und zu verwalten.
+Der Webseitenbetreiber setzt Clan MS inklusive Datenbank auf einem Apache Webserver auf und kann Inhalte durch die Admin-GUI ohne jegliche Programmierkenntnisse verwalten.
+Mit Hilfe von Bootstrap wird die Struktur und Darstellung der Inhalte definiert.
+  
+Folgend eine kurze Beschreibung der verwendeten Technologien, dies wird in [Kapitel 9 Architekurentscheidungen](https://github.com/dastrinken/clanms/wiki/Architektur-der-Software#9-architekturentscheidungen) weiter ausgeführt.
+
+| Verwendete Technologie |        Beschreibung                                                                            |
+|:----------------------:|------------------------------------------------------------------------------------------------------------|
+| php   |  | 
+| javascript | |
+| HTML/CSS  | |                                                                                                              
+| Bootstrap | |
+| jQuery |  |
+| Apache | |
+| MariaDB| |
+| SimpleMDE | |
+| Parsedown | |
+
+### 4.2 Der Aufbau der Homepage
+
+
+| Bezeichnung Akteur / System |                                                                             Beschreibung                                                                            |
+|:---------------------------:|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+| Besucher                    | Besucher fordert Homepage an und bekommt diese vom System geliefert.                                                                                                |
+| Admin                       | Administratoren haben die Möglichkeit Änderungen am laufenden System vorzunehmen. Beispiel: Änderungen am Design, Module hinzufügen/entfernen, Datenbank verwalten. |
+| Admin-GUI                   | Schnittstelle zwischen Administrator und System                                                                                                                     |
+| Homepage                    | System bestehend aus einzelnen Teilmodulen.                                                                                                                         |
+| Datenbank                   | Datenbanksystem zur Verwaltung von Nutzer- und Systemdaten.                                                                                                         |
+| Bootstrap                   | Liefert Designinformationen, Layout und JavaScript-Komponenten.                                                                                                     |
