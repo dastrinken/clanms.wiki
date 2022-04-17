@@ -355,7 +355,7 @@ In Apache2 liegt der Quellcode sämtlicher Module. In MariaDB ist die Datenbank 
 Ein Webbrowser bildet die Schnittstelle zwischen Nutzer, dem Webserver Apache2 und der Datenbank MariaDB.
 
 ### 7.1.2 Verteilungsartefakte
-Die folgende Tabelle ordnet die Bausteine des Systems der oben dargestellten Verteilungsumgebung zu.
+Die folgende Tabelle ordnet die Bausteine des Systems der oben dargestellten Verteilungsumgebung zu, dies wird in der darauffolgenden Grafik visualisiert.
 
 | Verteilungsartefakt | Baustein (aus Bausteinsicht)|
 |:------------------:|----------|
