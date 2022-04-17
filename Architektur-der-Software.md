@@ -377,28 +377,61 @@ Folgendes Modell beschreibt die jeweiligen Systemzustände im Laufe des Login-Vo
 _Klassiker: Deployment Diagramme; Browser, Endnutzer Devices,.._
 _Auf Smartphone/Tablet/PC ist Browser installiert, Dateien/CSS, php files liegen liegen auf Apache webserver, wo sind die Bauteile verteilt? auf Webserver/Rechner, Apache Dienst und Maria DB Dienst_
 
-![Verteilungsdiagramm ClanMS](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Verteilungsdiagramm.jpg)
 
-Software-Vorraussetzungen auf dem PC:
+Diese Sicht beschreibt den Betrieb von ClanMS. Als großteils in PHP entwickelte Webanwendung, verteilt sich die Anwendung auf den Clientseitigen Webbrowser und den serverseitigen Webserver mit Datenbank.
+
+Client-Randbedingungen:
 * Webbrowser
+* Internetanbindung
 
-Webserver-Vorraussetzungen (Empfehlung):
+Webserver-Randbedingungen:
 * PHP 7,x oder neuer
 * Datenbank: MariaDB, MySQL oder kompatibles System
+* ClanMS Ordnerstruktur auf Server deployed
+* eingerichtete Datenbank
 
-### 7.1 Infrastruktur der einzelnen Seitenbestandteile
+## 7.1 Verteilung System
 
-- Admin-Bereich
 
-- Bootstrap
+### 7.1.1 Übersicht Verteilungsumgebung
+![Verteilungsdiagramm ClanMS](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Verteilungsdiagramm.jpg)
+|:----:|
+|*UML Deployment Diagram*|
 
-- Content
+In Apache2 liegt der Quellcode sämtlicher Module. In MariaDB ist die Datenbank des Systems, inklusive aller Einträge, hinterlegt.
+Ein Webbrowser bildet die Schnittstelle zwischen Nutzer, dem Webserver Apache2 und der Datenbank MariaDB.
 
-- 1. Kalender
+### 7.1.2 Verteilungsartifakte
+| Verteilungsartifakt | Baustein (aus Bausteinsicht)|
+|:------------------:|----------|
+| Apache2 | Core |
+| | gallery (content) |
+| | about_us (content) |
+| | newsblog (content) |
+| | calender (content) |
+| | faq (content) |
+| | Impressum (content) |
+| | gallery (admin) |
+| | newsblog (admin) |
+| | groups (admin) |
+| | dashboard (admin) |
+| | events (admin) |
+| | user (admin) |
+| MariaDB | Core |
+| | gallery (content) |
+| | newsblog (content) |
+| | calender (content) |
+| | faq (content) |
+| | gallery (admin) |
+| | newsblog (admin) |
+| | groups (admin) |
+| | dashboard (admin) |
+| | events (admin) |
+| | user (admin) |
 
-- 2. Galerie
-
-- 3. Newsblog
+![Verteilungssicht Artefakte](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Veteilungsartefakte.jpg)
+|:----:|
+|*Übersicht Artefakte*|
 
 # 8\. Querschnittliche Konzepte
 
