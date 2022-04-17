@@ -183,18 +183,18 @@ Der Webseitenbetreiber setzt Clan MS inklusive Datenbank auf einem Apache Webser
 Mit Hilfe von Bootstrap wird die Struktur und Darstellung der Inhalte definiert.
   
 Folgend eine kurze Beschreibung der verwendeten Technologien, dies wird in [Kapitel 9 Architekurentscheidungen](https://github.com/dastrinken/clanms/wiki/Architektur-der-Software#9-architekturentscheidungen) weiter ausgeführt.
-
 | Verwendete Technologie |        Beschreibung                                                                            |
 |:----------------------:|------------------------------------------------------------------------------------------------------------|
-| php   |  | 
-| javascript | |
-| HTML/CSS  | |                                                                                                              
-| Bootstrap | |
-| jQuery |  |
-| Apache | |
-| MariaDB| |
-| SimpleMDE | |
-| Parsedown | |
+| PHP   |   PHP ist eine Skriptsprache für das serverseitige Generieren von Webinhalte und eine gängige Methode für CM-Systeme. PHP bietet eine breite Datenbankunterstützung |
+| JavaScript | Front-End Skriptsprache. Vor allem zum generieren von Client-seitigen Inhalten wie dem Kalender verwendet.  | 
+| HTML/CSS  | Während HTML für Seiteninhalte der ClanMS Webseite zuständig ist, ist CSS für die Formatierung der Seiteninhalte zuständig  |                                                                                                       
+| Bootstrap | Bootstrap ist ein Frontend-CSS-Framework. Bootstrap basiert auf HTML, CSS und Javascript und bietet verschiedene HTML-Komponenten, die individuell angepasst werden können |
+| jQuery | Ist ein JavaScript Framework. Wird im Kontext des Projekts vor allem als Schnittstelle zwischen Front- und Back-End verwendet (AJAX) |
+| Apache HTTP Server | Auf einem Apache Server wird ClanMS aufgesetzt |
+| MariaDB | Ist ein Open Source Datenbankmanagement System und lässt sich leicht in sämtlichen Systemen integrieren |
+| SimpleMDE | Ein, in JavaScript geschriebener, Open-Source Markdown Editor, ermöglicht Beiträge auf der Seite als Markdown zu formatieren. |
+| Parsedown | Ein PHP Open-Source Markdown Parser, ermöglicht die Ausgabe von Markdown formatiertem Text. |
+
 
 ### 4.2 Der Aufbau der Homepage
 
