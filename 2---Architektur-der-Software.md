@@ -108,23 +108,7 @@ Nachfolgendes Dokument gibt einen relevanten Einblick in die Architektur, Bewegg
 
 # 3. Kontextabgrenzungen
 
-_Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei sowohl der fachliche (Benutzer / Akteure) als auch der technische Kontext (Systeme / Schnittstellen)._
-
-_-> Bausteinsicht der obersten Ebene:_
-_Abbildung_
-
-_Fachlicher Kontext. Akteur: Administrator und andere Rollen, Nachbarsysteme fallen weg, da nicht vorhanden_
-_-> Welche Grundsätzlichen Akteure oder Stakeholder hat man?_
-_-> Wer nutzt das System?_
-_bsp: Admin arbeitet an Desktop/Computeransicht, andere _
-_Datenbank fällt mit ins System _
-
-Technische Betrachtung: Wie wird das System betrieben, wie werden die Nachbarsysteme betrieben
- zb Linux Server auf dem das System läuft, Schnittstelle mit anderen 
-Wie werden die Nachbarsysteme auf dem Mainframe etc. betrieben? Cloudservice?
-Auf welche Art und Weise (technisch) werden Kundendaten ausgetauscht? (Restschnittstelle, Protokoll, FTP).
--> Administrator am PC, Moderator Smartphone, Gast tablet etc.
-
+_Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei sowohl der fachliche (Benutzer / Akteure) als auch der technische Kontext (Systeme / Schnittstellen).
 
 
 ### 3.1 Fachlicher Kontext
@@ -133,23 +117,23 @@ Auf welche Art und Weise (technisch) werden Kundendaten ausgetauscht? (Restschni
 
 
 **Admin**
-- Das System wird von einem Admin aufgesetzt, welcher anschließend über alle Rechte verfügt und zugriff auf das Admin-GUI hat, mit dem er die Rechte aller Registrierten Nutzer, sowie den Inhalt der Seite verwalten kann. Diese Rolle kann nur einmalig vergeben sein und sie kann sich ihre eigenen Rechte nicht entziehen.
+- Das System wird von einem Admin aufgesetzt, welcher anschließend über alle Rechte verfügt und Zugriff auf das Admin-GUI hat, mit dem er die Rechte aller Registrierten Nutzer, sowie den Inhalt der Seite verwalten kann. Diese Rolle kann nur einmalig vergeben sein und sie kann sich ihre eigenen Rechte nicht entziehen.
 
 **Gast**
-- Jeder erstmalige Besucher der Seite ist ein Gast. Dieser kann sich lediglich den Inhalt der Seite ansehen oder sich Registrieren um einen Account anzulegen.
+- Jeder erstmalige Besucher der Seite ist ein Gast. Dieser kann lediglich den Inhalt der Seite ansehen oder sich Registrieren um einen Account anzulegen.
 
 **Benutzer mit Account**
 
- Es gibt verschiedene Arten von Nutzern auf der Seite, jeder werden spezifische Rechte vom Admin zugewiesen.
+ Es gibt verschiedene Arten von Nutzern auf der Seite, der Admin weist jedem Nutzer spezifische Rechte zu.
   
- - Der Registrierte: Ein Gast der sich einen Account angelegt hat, er wurde jedoch keiner Nutzergruppe zugeteilt. Diese Nutzer verfügen über eine eigene 
-                    Profilseite so wie die Möglichkeit Kommentare zu verfassen.
+ - Der Registrierte: Ein Gast der sich einen Account angelegt hat und keiner Nutzergruppe zugeteilt wurde. Diese Nutzer verfügen über eine eigene 
+                    Profilseite so wie die Möglichkeit, Kommentare zu verfassen.
 
  - Das Mitglied:     Ein Account dem die Nutzergruppe des Mitgliedes in der Gemeinschaft zugewiesen wurde. Es ist dieser Gruppe möglich, mit allen 
-                    Systemen der Seite, beispielsweise dem Eventsystem zu Interagieren. 
+                    Systemen der Seite, beispielsweise dem Eventsystem zu interagieren. 
 
- - Der Moderator:    Eine vom Admin zugewiesene Rolle für Mitglieder, ihr ist es möglich in Verwaltender Rolle mit allen Inhaltssystemen der Seite zu 
-                    Interagieren.
+ - Der Moderator:    Eine vom Admin zugewiesene Rolle für Mitglieder, ihr ist es möglich, in Verwaltender Rolle mit allen Inhaltssystemen der Seite zu 
+                    interagieren.
 
 
 ### 3.2 Technischer Kontext
@@ -157,11 +141,12 @@ Auf welche Art und Weise (technisch) werden Kundendaten ausgetauscht? (Restschni
 ![Kontextabgrenzung - Technischer Kontext](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Technischer%20Kontext.jpg)
 
 **Apache Webserver (Fremdsystem)**
-* Das System wird auf einem Apache Webserver, welches nicht Teil von CLANMS ist betrieben. Dieser Webserver dient dazu die Interaktion zwischen Browser 
+* Das System wird auf einem Apache Webserver, welcher nicht Teil von CLANMS ist, betrieben. Dieser Webserver dient dazu, die Interaktion zwischen Browser 
   und System zu ermöglichen.
 
 **Webbrowser (Fremdsystem)**
-* Hierbei handelt es sich um die Benutzeroberfläche des Menschlichen Users. Es kann jeder herkömmliche Webbrowser verwendet werden.
+* Hierbei handelt es sich um die Benutzeroberfläche des menschlichen Users. Es kann jeder herkömmliche Webbrowser verwendet werden.
+
 # 4. Lösungsstrategie
 
 _-> nicht die Qualitätsziele,_
