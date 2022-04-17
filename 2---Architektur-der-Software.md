@@ -334,13 +334,16 @@ Analog zu Content wurden auch die, in Admin liegenden, Blackboxen nach dem gleic
 ![Laufzeitdiagramm - Newsblog](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Laufzeitsicht%20-%20Newsblog.jpg)
 
 **Requestvorgang**
+
 Wenn ein Benutzer auf den Newsblock klickt, löst der auf dem Endgerät laufende Browser einen HTTP GET Request mit dem Namen und Wertpaar 'nav' und 'news' aus und sendet diesen an den Webserver Apache.
 
 **Webserver übergibt Request an php**
+
 Apache übergibt den Request an PHP. PHP interpretiert diesen und sendet eine Response.
 ClanMS besitzt eine Index-Seite als Einstiegspunkt, die als Front Controller dient.
 
 **Front Controller**
+
 Bei der Abfrage befindet sich der Nutzer auf der index.php Seite, die einen Header, Footer, sowie CSS, Bootstrap und ein Sitemenü als Main Content einbindet.
 Dabei prüft die Index-Seite, ob eine Login-Session aktiv ist (true oder false).
 Ist die Login Session auf false gesetzt, hat der Benutzer die Möglichkeit, sich über Buttons einzuloggen oder zu registrieren.
@@ -348,13 +351,16 @@ Ist eine Session aktiv, werden die Sign-in und Log-in Buttons mit Hilfe von eine
 Im Header befindet sich die Navigation mit dem Unterpunkt Blog (href="./?nav=news").
 
 **Datenbankzugriff**
+
 Durch den übergebenen GET Parameter 'news' bindet php die Seite newsblog_functions.php in den Mainbereich der Index Seite ein. Diese php-Datei wiederum bindet db_functions.php mit in die Seite ein und liest den Inhalt aus der Datebank MariaDB mit Hilfe von mySQLi und wählt die entsprechenden Inhalte mit SELECT aus. 
 
 **HTTP Response an den Client**
+
 PHP übergibt das Ergebnis an Apache, der einen HTTP-Responde zurück an den Browser schickt. Der Browser rendert das Ergebnis und gibt dieses dem Benutzer in Form einer Kombination aus HTML, CSS und Javascript aus.
 Im Browser erscheinen nun alle Newsblog Einträge aus der Datenbank in aufgelisteter Form und optisch dargestellt durch die eingebundenen Bootstrap und style.css Dateien.
 
 **HTTP Statuscodes**
+
 Zusammen mit der Response sendet der Apache Server immer einen Rückgabewert. Der HTTP Statuscode 200 zeigt dem Client, dass alles in Ordnung ist und die Response problemlos verschickt wurde. Typ 403 bedeutet Forbidden und wird gesendet, wenn der Client zB. keine Zugangsberechtigung hat. Typ 404 not found wird gesendet, wenn die Seite oder Ressource nicht gefunden werden konnte.
 Insgesamt gibt es viele verschiedene Statuscodes, die den Client über den Erfolg der Response informieren.
 
