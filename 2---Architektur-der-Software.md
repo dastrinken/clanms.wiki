@@ -110,7 +110,7 @@ Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei
 
 ![Kontextabgrenzung - Fachlicher Kontext](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Systemkontext.jpg)
 |:------:|
-| Fachlicher Kontext |
+| *Fachlicher Kontext* |
 
 **Admin**
 - Das System wird von einem Admin aufgesetzt, welcher anschließend über alle Rechte verfügt und Zugriff auf das Admin-GUI hat, mit dem er die Rechte aller anderen Registrierten Nutzer, sowie den Inhalt der Seite verwalten kann.
@@ -136,7 +136,7 @@ Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei
 
 ![Kontextabgrenzung - Technischer Kontext](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Technischer%20Kontext.jpg)
 |:--------:|
-| Technischer Kontext |  
+| *Technischer Kontext* |  
  
 **Apache Webserver (Fremdsystem)**
 * Das System wird auf einem Apache Webserver, welcher nicht Teil von ClanMS ist, betrieben. Dieser Webserver dient dazu, die Interaktion zwischen Browser 
@@ -189,7 +189,7 @@ Folgend eine kurze Beschreibung der verwendeten Technologien, diese werden in [K
 Folgende Abbildung bietet einen Gesamtüberblick über den Aufbau des Systems. Auf die einzelnen Verfeinerungsebenen wird im Folgenden noch detaillierter eingegangen.
 ![Bausteinsicht Übersicht](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Bausteinsicht.jpg)
 |:----:|
-|Bausteinsicht Übersicht|
+|*Bausteinsicht Übersicht*|
 
 ## 5.1 Bausteinsicht Verfeinerungsebene 1
 
@@ -197,7 +197,7 @@ ClanMS zerfällt im wesentlichen in 3 Subsysteme, die gestrichelten Pfeile stell
 
 ![Bausteinsicht Ebene 1](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Bausteinsicht%20Ebene%201.jpg)
 |:-----:|
-|Bausteinsicht Ebene 1|  
+|*Bausteinsicht Ebene 1*|  
 
 
 | Subsystem | Beschreibung |
@@ -256,7 +256,10 @@ Dateien, die zu dem Core gehören sind:
 | Lokale Beziehungen und Abhängigkeiten | Abhängig von Core, zwecks Datenbankzugriff und Einbindung von Inhalten |
 | Entwurfsentscheidungen | Alle beinhalteten Module wurden bewusst einheitlich nach dem gleichen Schema gebaut [siehe 5.2.2.1](https://github.com/dastrinken/clanms/wiki/2---Architektur-der-Software#5221-blackbox-beschreibung) |
 
-![Bausteinsicht Content](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/clanms_baustein%20content)
+![Bausteinsicht Content](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/Bausteinsicht-Content%20Detail)
+|:-------:|
+| *Bausteinsicht Content* |
+
 #### 5.2.2.1 Blackbox-Beschreibung
 Um modulare Erweiterung zu erleichtern, sind die Blackboxen in Content nach dem gleichen Schema gebaut und ähneln sich in ihrer Funktionalität. Daher wird hier nur eine der Komponenten exemplarisch beschrieben, hier der Newsblog
  
@@ -269,7 +272,8 @@ Um modulare Erweiterung zu erleichtern, sind die Blackboxen in Content nach dem 
 | Erfüllte Anforderungen | Anzeige von Blogeinträgen und Kommentarfunktion |
 
 ![Whitebox component content](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Bausteinsicht%20content-component.jpg)
-
+|:-----:|
+| *Whitebox Component Content* |
 
 ### 5.2.3 Whitebox-Sicht Admin
 | Bezeichnung | Bedeutung |
@@ -280,6 +284,8 @@ Um modulare Erweiterung zu erleichtern, sind die Blackboxen in Content nach dem 
 | Entwurfsentscheidungen | Anders als bei Modulen von Content können Module unabhängig von Core dargestellt werden. Die Module wurden ebenfalls bewusst einheitlich nach dem gleichen Schema gebaut [siehe 5.2.3.1](https://github.com/dastrinken/clanms/wiki/2---Architektur-der-Software#5231-blackbox-beschreibung) |
 
 ![Bausteinsicht Admin](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Bausteinsicht%20admin.jpg)
+|:---:|
+| *Bausteinsicht Admin* |
 
 #### 5.2.3.1 Blackbox-Beschreibung
 Analog zu Content wurden auch die in Admin liegenden Blackboxen nach dem gleichen Schema gebaut und ähneln sich in ihrer Funktionalität. Daher wird auch hier nur eine Komponente exemplarisch beschrieben, hier die Verwaltung des Newsblogs.
@@ -293,12 +299,16 @@ Analog zu Content wurden auch die in Admin liegenden Blackboxen nach dem gleiche
 | Erfüllte Anforderungen | Anzeige von Übersich von Blogeinträgen, Verwalten von Blogeinträgen und Anzeige/Verwaltung von Kommentaren |
 
 ![Bausteinsicht Whitebox- component admin](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Bausteinsicht%20admin-component.jpg)
+|:----:|
+| *Bausteinsicht Component Admin* |
 
 # 6. Laufzeitsicht
 Folgendes Sequenzdiagramm zeigt Beispielhaft den Ablauf eines Requests, der vom Benutzer an den Webserver über den
 Front Controller gestellt wird. Im Beispiel sieht man den Request eines Benutzers, der sich den Newsblog anzeigen lassen möchte, dieses Beispiel kann man jedoch ebenso auf den größten Teil der Requests beziehen, die vom Besucher über ClanMS übermittelt werden.
 
 ![Laufzeitdiagramm - Newsblog](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Laufzeitsicht%20-%20Newsblog.jpg)
+|:----:|
+| *Laufzeitdiagramm - Newsblog* |
 
 ### 6.1 Requestvorgang
 Wenn ein Benutzer auf einen Menüpunkt klickt (im Beispiel: Newsblock), löst der auf dem Endgerät laufende Browser einen HTTP GET Request mit dem Namen und Wertpaar "nav" und "news" aus und sendet diesen an den Webserver Apache.
@@ -397,6 +407,8 @@ Grundlage hierfür bietet ein Datenbanksystem. Der wichtigste Aspekt der Datenba
 Die oben beschriebenen Anforderungen wurden in folgendem ER-Modell umgesetzt:
 
 ![Datenbank - ERM](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Datenbank%20%C3%84nderung.jpg)
+|:-----:|
+| *Datenbank ER-Modell* |
 
 *Ergänzung zum Modell:*
 Auf Grund multipler Fremdschlüsselvererbungen innerhalb einzelner Relationen kann das Datenmanagement durchaus komplex werden und bei falscher Benutzung zum entstehen von Datenmüll führen. Um die Datenbasis dahingehend durch automatisches Löschen dieser Daten konsistent zu halten wurden bei der Erstellung zwei Trigger hinzugefügt. Diese werden hier noch einmal gesondert, da nicht dem Modell zu entnehmen, aufgeführt:
@@ -556,6 +568,8 @@ Im Gegensatz zur Nutzersicht wurde davon ausgegangen, dass Inhalte an einem Ger�
 
 Jedes einzelne Teilstück des Systems soll sowohl eine Nutzersicht (Frontend), als auch eine Administratorsicht zur Verwaltung der Inhalte (Backend) bieten. Folgendes Aktivitätsdiagramm zeigt die zu Grunde liegenden Überlegungen Beispielhaft am Modul "Kalender":
 ![UML - Kalender](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Kalender.jpg)
+|:---:|
+|*Aktivitätsdiagramm Kalender*|
 
 Bei dem Vorhaben eine neue Unterseite in ClanMS zu integrieren, soll der folgende Abschnitt eine Hilfestellung bieten, indem die grobe Struktur zusammengefasst und die allgemeine Vorgehensweise erklärt wird. Die grundlegenden Schritte sind:
 
@@ -633,6 +647,10 @@ Um kontrollieren zu können, welcher Nutzer welchen Inhalt verwalten darf, wurde
 
 ### 8.3.1 Konzeptionelle Überlegungen
 ![image](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Usecase%20Homepage%20v2.jpg)
+|:----:|
+|*Use-Case Rechte und Rollen*|  
+ 
+
 | **Bezeichnung Akteur** | **Beziehung** |                                               **Beschreibung**                                               |
 |:------------------:|:----------------:|------------------------------------------------------------------------------------------------------------|
 | Gast | Registrieren              | Nutzer hat die Möglichkeit, sich zu registrieren                                                           |
