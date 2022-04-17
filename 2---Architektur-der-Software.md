@@ -48,7 +48,7 @@ Nachfolgendes Dokument gibt einen relevanten Einblick in die Architektur, Bewegg
 |:----------------------:|:------------------------------------------------------------------------------------------------------------:|
 | Moderate und unterschiedliche Hardware Ausstattung | Das Team besitzt unterschiedliche Geräte (PC’s und Laptops), auf denen ClanMS entwickelt wird |
 | Unterschiedliche Betriebssoftware | Die Teammitglieder arbeiten mit unterschiedlicher Betriebssoftware, von Linux über Windows bis hin zu macOS |
-| Implementierung in php und Javascript | Für die Webseite werden neben HTML und CSS hauptsächlich php in der Version 7.0 und, wo benötigt, Javascript eingesetzt |
+| Implementierung in PHP und Javascript | Für die Webseite werden neben HTML und CSS hauptsächlich PHP in der Version 7.0 und, wo benötigt, Javascript eingesetzt |
 | Bootstrap | Um sich viel Arbeit für das Layout und Design zu sparen, hat sich das Team für die Integrierung von Bootstrap entschieden | 
 
 ### 2.2 Organisatorische Randbedingungen
@@ -149,7 +149,7 @@ Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei
 
 ClanMS ist ein CMS, eine Software für Clans und Gilden, um Content auf Webseiten zu verwalten.
 
-Für die Erstellung der Webseite wird ein Linux Webserver mit einer Datenbank in php benötigt.
+Für die Erstellung der Webseite wird ein Linux Webserver mit einer Datenbank in PHP benötigt.
 Die Datenbank ist die Voraussetzung für den Webseitenbetreiber, um Inhalte darin zu speichern und zu verwalten.
 Der Webseitenbetreiber setzt ClanMS inklusive Datenbank auf einem Apache Webserver auf und kann Inhalte durch die Admin-GUI ohne jegliche Programmierkenntnisse verwalten. Sämtliche Inhalte, die sich durch den Admin verwalten lassen, werden in MariaDB, einem Open Source DBMS gespeichert. 
 Mit Hilfe von Bootstrap wird die Struktur und Darstellung der Inhalte definiert.
@@ -295,7 +295,7 @@ Front Controller gestellt wird. Im Beispiel sieht man den Request eines Benutzer
 ### Requestvorgang
 Wenn ein Benutzer auf einen Menüpunkt klickt (im Beispiel: Newsblock), löst der auf dem Endgerät laufende Browser einen HTTP GET Request mit dem Namen und Wertpaar "nav" und "news" aus und sendet diesen an den Webserver Apache.
 
-### Webserver übergibt Request an php
+### Webserver übergibt Request an PHP
 Apache übergibt den Request an PHP. PHP interpretiert diesen und führt entsprechend Programmcode aus. Nach erfolgreicher oder auch nicht erfolgreicher Ausführung sendet der Webserver seinen Response.
 ClanMS besitzt eine Index-Seite als Einstiegspunkt, die als Front Controller dient.
 
@@ -307,7 +307,7 @@ Ist eine Session aktiv, werden die Sign-in und Log-in Buttons mit Hilfe von eine
 Im Header befindet sich die Navigation mit dem Unterpunkt Blog (href="./?nav=news").
 
 ### Datenbankzugriff
-Durch den übergebenen GET Parameter "news" bindet php die Seite newsblog_functions.php in den Mainbereich der Index Seite ein. Diese php-Datei wiederum bindet db_functions.php mit in die Seite ein welche eine Verbindung (connection) erstellt und  den Inhalt aus der Datebank MariaDB mit Hilfe von mySQLi liest. Die entsprechenden Inhalte werden mit SELECT ausgewählt. 
+Durch den übergebenen GET Parameter "news" bindet PHP die Seite newsblog_functions.php in den Mainbereich der Index Seite ein. Diese php-Datei wiederum bindet db_functions.php mit in die Seite ein welche eine Verbindung (connection) erstellt und  den Inhalt aus der Datebank MariaDB mit Hilfe von mySQLi liest. Die entsprechenden Inhalte werden mit SELECT ausgewählt. 
 
 ### HTTP Response an den Client
 PHP übergibt das Ergebnis an Apache, der einen HTTP-Responde zurück an den Browser schickt. Der Browser rendert das Ergebnis und gibt dieses dem Benutzer in Form einer Kombination aus HTML für Inhalte, CSS für Formatierung und Javascript für interaktive Elemente aus.
