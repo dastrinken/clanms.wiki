@@ -23,7 +23,7 @@ Nachfolgendes Dokument gibt einen relevanten Einblick in die Architektur, Bewegg
 ### 1.2 Qualitätsziele
 
 | Qualitätsziel          |        Motivation und Erläuterung                                                                            |
-|:----------------------:|:------------------------------------------------------------------------------------------------------------:|
+|:----------------------:|------------------------------------------------------------------------------------------------------------|
 | Responsive Web Design   | Die Webseite soll auf möglichst allen Endgeräten problemlos und überschaubar dargestellt werden, dafür muss das Layout und Design jederzeit flexibel sein.                                                                           |
 | Einfache Bedienung/Funktionalität   | Da ClanMS von jeder beliebigen Person ohne jegliche Vorkenntnisse bedient werden können soll, ist ein selbst erklärendes GUI des Adminbereichs sowie eine einfache Aufsetzung des Systems unter Verwendung von robusten und bewährten Technologien notwendig |
 | Sicherheit  | nur berechtigte Clients sollen Zugang zu bestimmten Features erhalten, zb soll nur der Admin Zugriff auf den Admin-Bereich bekommen, nur eingeloggte Clients sollen Kommentare erstellen dürfen etc.                                                                                                                 |
@@ -34,7 +34,7 @@ Nachfolgendes Dokument gibt einen relevanten Einblick in die Architektur, Bewegg
 ### 1.3 Stakeholder
 
 | Wer?          |        Interesse, Bezug                                                                            |
-|:----------------------:|:------------------------------------------------------------------------------------------------------------:|
+|:----------------------:|------------------------------------------------------------------------------------------------------------|
 | Das Projektteam | Das Team benötigt ein Projekt für das Modul SWEP und hat ein hohes Interesse daran, ein voll umfängliches, bugfreies CMS für potentielle Nutzer zu entwickeln, um das Modul zu bestehen. | 
 | THM | Möchte eine eigenständig entwickelte Software von den Studenten, die in Projektteams eingeteilt wurden, um ihren Lernerfolg als Team zu beurteilen und zu benoten. |
 | Potentielle Nutzer | Interessenten, die selbst eine Spielergemeinschaft gründen möchten und dafür eine Webseite mit Admin Bereich ohne Programmier-Vorkenntnissen erstellen wollen. Nutzer, die einer bereits vorhandenen Spielergemeinschaft beitreten möchten und Besucher, die sich für Spielergemeinschaften interessieren, aber nicht (oder noch nicht) beitreten möchten. |
@@ -45,7 +45,7 @@ Nachfolgendes Dokument gibt einen relevanten Einblick in die Architektur, Bewegg
 
 
 | Randbedingungen | Erläuterungen, Hintergrund |
-|:----------------------:|:------------------------------------------------------------------------------------------------------------:|
+|:----------------------:|------------------------------------------------------------------------------------------------------------|
 | Moderate und unterschiedliche Hardware Ausstattung | Das Team besitzt unterschiedliche Geräte (PC’s und Laptops), auf denen ClanMS entwickelt wird |
 | Unterschiedliche Betriebssoftware | Die Teammitglieder arbeiten mit unterschiedlicher Betriebssoftware, von Linux über Windows bis hin zu macOS |
 | Implementierung in PHP und Javascript | Für die Webseite werden neben HTML und CSS hauptsächlich PHP in der Version 7.0 und, wo benötigt, Javascript eingesetzt |
@@ -95,7 +95,7 @@ Nachfolgendes Dokument gibt einen relevanten Einblick in die Architektur, Bewegg
 ### 2.3 Konventionen 
 
 | Konvention | Erläuterung, Hintergrund |
-|:----------------------:|:------------------------------------------------------------------------------------------------------------:|
+|:----------------------:|------------------------------------------------------------------------------------------------------------|
 | Architekturdokumentation | Gliederung nach dem deutschen arc-42 Template in der Version 6.0 |
 | Anforderungen | Die Anforderungen werden entsprechend dem Scrum Modell als User Stories formuliert |
 | Sprache (Deutsch vs Englisch) | Der Code, einschließlich Variablennamen, ID-tags und Attribute wird auf Englisch angepasst, Kommentare können sowohl auf Deutsch als auch auf Englisch formuliert sein. |
@@ -797,7 +797,7 @@ Eines der wichtigsten Ziele, wie auch in diesem Dokument mehrmals beschrieben, i
 # 10. Glossar
 
 | Begriff | Beschreibung |
-|:------------------:|:--------------------------------:|
+|:------------------:|--------------------------------|
 | Bootstrap | Ein bereits vorhandenes und in die Webseite eingebundenes CSS Framework |
 | bugfrei | ohne Programmfehler |
 | Clan / Gilde | Eine organisierte Spielergemeinschaft bzw. -vereinigung |
