@@ -217,7 +217,7 @@ Bausteinsicht Ebene 1
 | Schnittstellen | Eingehend: Von System, zwecks Datenbankverbindung. Datenbank, zwecks anzuzeigender Inhalte. Ausgehend: Zu Admin, zwecks Nutzerinformationen |
 | Code-Artefakte | Code liegt in `/Content` und Unterordnern |
 | Erfüllte Anforderungen| Anzeige diverser Seiteninhalte |
-| Variabilität | Kann modular erweitert werden. [Siehe 8.2.2](https://github.com/dastrinken/clanms/wiki/Architektur-der-Software#822-gui-integration) |
+| Variabilität | Kann modular erweitert werden. [Siehe 8.2.2](https://github.com/dastrinken/clanms/wiki/2---Architektur-der-Software#822-gui-integration) |
 
 
 ### 5.1.3 Blackbox-Beschreibung Admin
@@ -228,7 +228,7 @@ Bausteinsicht Ebene 1
 | Schnittstellen | Eingehend: Von System, zwecks Datenbankverbindung. Datenbank, zwecks Lesen von Datenbankeinträgen. Ausgehend: Datenbank, zwecks schreiben von Datenbankeinträgen |
 | Code-Artefakte | Code liegt in `/Admin` und Unterordnern |
 | Erfüllte Anforderungen | Verwaltung aller Seiteninhalte |
-| Variabilität | Kann modular erweitert werden. [Siehe 8.2.2](https://github.com/dastrinken/clanms/wiki/Architektur-der-Software#822-gui-integration) |
+| Variabilität | Kann modular erweitert werden. [Siehe 8.2.2](https://github.com/dastrinken/clanms/wiki/2---Architektur-der-Software#822-gui-integration) |
 
 ## 5.2 Bausteinsicht, Verfeinerungsebene 2
 ### 5.2.1 Beschreibung Core
@@ -246,7 +246,7 @@ Dateien, die zu dem Core gehören sind:
 | Whitebox zu  | Content |
 | Übersichtsdiagramm| Siehe unten |
 | Lokale Beziehungen und Abhängigkeiten | Abhängig von Core, zwecks Datenbankzugriff und Einbindung von Inhalten |
-| Entwurfsentscheidungen | Alle beinhalteten Module wurden bewusst einheitlich nach dem gleichen Schema gebaut [siehe 5.2.2.1](https://github.com/dastrinken/clanms/wiki/Architektur-der-Software#5221-blackbox-beschreibung) |
+| Entwurfsentscheidungen | Alle beinhalteten Module wurden bewusst einheitlich nach dem gleichen Schema gebaut [siehe 5.2.2.1](https://github.com/dastrinken/clanms/wiki/2---Architektur-der-Software#5221-blackbox-beschreibung) |
 
 ![Bausteinsicht Content](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/clanms_baustein%20content)
 #### 5.2.2.1 Blackbox-Beschreibung
@@ -269,7 +269,7 @@ Um modulare Erweiterung zu erleichtern, sind die Blackboxen in Content nach dem 
 | Whitebox zu | Admin |
 | Übersichtsdiagramm| Siehe unten |
 | Lokale Beziehungen und Abhängigkeiten | Abhängigkeit von Core, zwecks Datenbankzugriff|
-| Entwurfsentscheidungen | Anders als bei Modulen von Content können Module unabhängig von Core dargestellt werden. Die Module wurden ebenfalls bewusst einheitlich nach dem gleichen Schema gebaut [siehe 5.2.3.1](https://github.com/dastrinken/clanms/wiki/Architektur-der-Software#5231-blackbox-beschreibung) |
+| Entwurfsentscheidungen | Anders als bei Modulen von Content können Module unabhängig von Core dargestellt werden. Die Module wurden ebenfalls bewusst einheitlich nach dem gleichen Schema gebaut [siehe 5.2.3.1](https://github.com/dastrinken/clanms/wiki/2---Architektur-der-Software#5231-blackbox-beschreibung) |
 
 ![Bausteinsicht Admin](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Bausteinsicht%20admin.jpg)
 
@@ -437,7 +437,7 @@ Die Datenbank wird bei Installation des Systems automatisch befüllt. Zu diesem 
 
 ### 8.1.3 Integration und Zugriff auf die Datenbank
 
-Die Datenbankintegration erfolgt im "Kern" des Systems ([unter 5.2.1](https://github.com/dastrinken/clanms/wiki/Architektur-der-Software#521-beschreibung-core) - Bausteinsicht und hier folgend als core beschrieben). Teil des core ist die Datei `db_functions.php`, welche bei Aufruf der Funktion `connect_DB();` die Datenbankverbindung herstellt und ein mysqli-Objekt zurück liefert:
+Die Datenbankintegration erfolgt im "Kern" des Systems ([unter 5.2.1](https://github.com/dastrinken/clanms/wiki/2---Architektur-der-Software#521-beschreibung-core) - Bausteinsicht und hier folgend als core beschrieben). Teil des core ist die Datei `db_functions.php`, welche bei Aufruf der Funktion `connect_DB();` die Datenbankverbindung herstellt und ein mysqli-Objekt zurück liefert:
 
 ```PHP
 /** Establish a database-connection and return the mysqli-object
