@@ -12,17 +12,14 @@ Nachfolgendes Dokument gibt einen relevanten Einblick in die Architektur, Bewegg
 - Ziel des Systems ist es, der Spielergemeinschaft die Möglichkeit zu bieten, eine Internetpräsenz nach heutigen Standards aufzubauen und zu verwalten.
 - Das System kann auch als kontextunabhängiges CMS genutzt werden.
 
-**Anforderungen:**
-- Als Anforderung wurden folgende Userstories ermittelt:
-1. Als Besucher der Webseite möchte ich die Möglichkeit haben, ein Benutzerkonto zu registrieren.
-2. Als Nutzer möchte ich mich im System mit Nutzername und Passwort anmelden.
-3. Als Nutzer möchte ich meine Anmeldeinformationen (Passwort, email) ändern können.
-4. Als Nutzer möchte ich mein Nutzerkonto und alle damit verbundenen Daten endgültig löschen können.
-
 **Wesentliche Features:**
+
+- ClanMS enthält als zentrales Element einen Terminkalender, über den Events erstellt und verwaltet werden können.
 - Neue Nutzer haben die Möglichkeit, sich über die Spielergemeinschaft zu informieren, sich zu registrieren und Teil des Clans/der Gilde zu werden.
-- Wiederkehrende Nutzer bzw. Mitglieder können sich einloggen, ihr Profilbild ändern, Kommentare erstellen, sowie sich für anstehende Events anmelden.
-- Der Admin kann zusätzlich zu den Funktionen der Mitglieder Seiteninhalte wie FAQ, Bildergalerien, Newsbeiträge, Events und About us erstellen oder ändern, sowie die Rechte der einzelnen Mitglieder verwalten oder einzelne Mitglieder bannen.
+- Wiederkehrende Nutzer bzw. Mitglieder können sich einloggen, ihr Profilbild ändern, sich für Events eintragen, Kommentare schreiben oder Bilder hochladen.
+- Eine Benutzerverwaltung ermöglicht zusätzlich die Verwaltung von Gruppen, Gruppenzugehörigkeiten und Rollen, sowie deren Berechtigungen eigene Inhalte zu erstellen. 
+- Die Software unterstützt den Benutzer durch einfache Bedienbarkeit beim Erstellen und Verwalten von Inhalten verschiedener Art.
+- Responsive Design: Das System soll auf möglichst vielen, unterschiedlichen Geräten und Auflösungen fehlerfrei darstellbar sein.
 
 
 ### 1.2 Qualitätsziele
