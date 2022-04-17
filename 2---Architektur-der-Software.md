@@ -287,8 +287,7 @@ Analog zu Content wurden auch die in Admin liegenden Blackboxen nach dem gleiche
 ![Bausteinsicht Whitebox- component admin](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Bausteinsicht%20admin-component.jpg)
 
 # 6. Laufzeitsicht
-
-
+Folgendes Sequenzdiagramm zeigt Beispielhaft den Ablauf eines Requests, der vom Benutzer an den Webserver über ClanMS gestellt wird. Im Beispiel sieht man den Request eines Benutzers, der sich den Newsblog anzeigen lassen möchte, dieses Beispiel kann man jedoch ebenso auf den größten Teil der Requests beziehen, die vom Besucher über ClanMS übermittelt werden.
 
 ![Laufzeitdiagramm - Newsblog](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Laufzeitsicht%20-%20Newsblog.jpg)
 
