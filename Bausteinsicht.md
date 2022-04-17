@@ -119,7 +119,7 @@ Webserver-Randbedingungen:
 * ClanMS Ordnerstruktur auf Server deployed
 * eingerichtete Datenbank
 
-## 7.1 Verteilungsvariante
+## 7.1 Verteilung System
 
 
 ### 7.1.1 Übersicht Verteilungsumgebung
