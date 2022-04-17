@@ -17,9 +17,7 @@ Nachfolgendes Dokument gibt einen relevanten Einblick in die Architektur, Bewegg
 - ClanMS enthält als zentrales Element einen Terminkalender, über den Events erstellt und verwaltet werden können.
 - Neue Nutzer haben die Möglichkeit, sich über die Spielergemeinschaft zu informieren, sich zu registrieren und Teil des Clans/der Gilde zu werden.
 - Wiederkehrende Nutzer bzw. Mitglieder können sich einloggen, ihr Profilbild ändern, sich für Events eintragen, Kommentare schreiben oder Bilder hochladen.
-- Eine Benutzerverwaltung ermöglicht zusätzlich die Verwaltung von Gruppen, Gruppenzugehörigkeiten und Rollen, sowie deren Berechtigungen eigene Inhalte zu erstellen. 
-- Die Software unterstützt den Benutzer durch einfache Bedienbarkeit beim Erstellen und Verwalten von Inhalten verschiedener Art.
-- Responsive Design: Das System soll auf möglichst vielen, unterschiedlichen Geräten und Auflösungen fehlerfrei darstellbar sein.
+- Eine Benutzerverwaltung ermöglicht zusätzlich die Verwaltung von Gruppen, Gruppenzugehörigkeiten und Rollen, sowie deren Berechtigungen eigene Inhalte zu erstellen.
 
 
 ### 1.2 Qualitätsziele
