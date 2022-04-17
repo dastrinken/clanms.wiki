@@ -147,18 +147,17 @@ Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei
 
 # 4. Lösungsstrategie
 
-### 4.1 Einstieg in die Lösungsstrategie
+### 4.1 verwendete technlogien
 
 
-ClanMS ist ein CMS, eine Software für Clans und Gilden, um Content auf Webseiten zu verwalten.
-
-Für die Erstellung der Webseite wird ein Linux Webserver mit einer Datenbank in PHP benötigt.
-Die Datenbank ist die Voraussetzung für den Webseitenbetreiber, um Inhalte darin zu speichern und zu verwalten.
-Der Webseitenbetreiber setzt ClanMS inklusive Datenbank auf einem Apache Webserver auf und kann Inhalte durch die Admin-GUI ohne jegliche Programmierkenntnisse verwalten. Sämtliche Inhalte, die sich durch den Admin verwalten lassen, werden in MariaDB, einem Open Source DBMS gespeichert. 
-Mit Hilfe von Bootstrap wird die Struktur und Darstellung der Inhalte definiert.
-  
-Folgend eine kurze Beschreibung der verwendeten Technologien, diese werden in [Kapitel 9 Architekurentscheidungen](https://github.com/dastrinken/clanms/wiki/2---Architektur-der-Software#9-architekturentscheidungen) weiter ausgeführt.
-
+| Bezeichnung Akteur / System |                                                                             Beschreibung                                                                            |
+|:---------------------------:|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Besucher                    | Besucher fordert Homepage an und bekommt diese vom System geliefert.                                                                                                |
+| Admin                       | Administratoren haben die Möglichkeit Änderungen am laufenden System vorzunehmen. Beispiel: Änderungen am Design, Module hinzufügen/entfernen, Datenbank verwalten. |
+| Admin-GUI                   | Schnittstelle zwischen Administrator und System                                                                                                                     |
+| Homepage                    | System bestehend aus einzelnen Teilmodulen.                                                                                                                         |
+| Datenbank                   | Datenbanksystem zur Verwaltung von Nutzer- und Systemdaten.                                                                                                         |
+| Bootstrap                   | Liefert Designinformationen, Layout und JavaScript-Komponenten.   
 
 | Verwendete Technologie |        Beschreibung                                                                            |
 |:----------------------:|------------------------------------------------------------------------------------------------------------|
@@ -170,20 +169,16 @@ Folgend eine kurze Beschreibung der verwendeten Technologien, diese werden in [K
 | Apache HTTP Server | Auf einem Apache Server wird ClanMS aufgesetzt |
 | MariaDB | Ist ein Open Source Datenbankmanagement System und lässt sich leicht in sämtlichen Systemen integrieren |
 | SimpleMDE | Ein, in JavaScript geschriebener, Open-Source Markdown Editor, ermöglicht Beiträge auf der Seite als Markdown zu formatieren. |
-| Parsedown | Ein PHP Open-Source Markdown Parser, ermöglicht die Ausgabe von Markdown formatiertem Text. |
+| Parsedown | Ein PHP Open-Source Markdown Parser, ermöglicht die Ausgabe von Markdown formatiertem Text. |                                                                                                  |
 
+ClanMS ist ein CMS, eine Software für Clans und Gilden, um Content auf Webseiten zu verwalten.
 
-### 4.2 Der Aufbau der Homepage
-
-
-| Bezeichnung Akteur / System |                                                                             Beschreibung                                                                            |
-|:---------------------------:|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Besucher                    | Besucher fordert Homepage an und bekommt diese vom System geliefert.                                                                                                |
-| Admin                       | Administratoren haben die Möglichkeit Änderungen am laufenden System vorzunehmen. Beispiel: Änderungen am Design, Module hinzufügen/entfernen, Datenbank verwalten. |
-| Admin-GUI                   | Schnittstelle zwischen Administrator und System                                                                                                                     |
-| Homepage                    | System bestehend aus einzelnen Teilmodulen.                                                                                                                         |
-| Datenbank                   | Datenbanksystem zur Verwaltung von Nutzer- und Systemdaten.                                                                                                         |
-| Bootstrap                   | Liefert Designinformationen, Layout und JavaScript-Komponenten.                                                                                                     |
+Für die Erstellung der Webseite wird ein Linux Webserver mit einer Datenbank in PHP benötigt.
+Die Datenbank ist die Voraussetzung für den Webseitenbetreiber, um Inhalte darin zu speichern und zu verwalten.
+Der Webseitenbetreiber setzt ClanMS inklusive Datenbank auf einem Apache Webserver auf und kann Inhalte durch die Admin-GUI ohne jegliche Programmierkenntnisse verwalten. Sämtliche Inhalte, die sich durch den Admin verwalten lassen, werden in MariaDB, einem Open Source DBMS gespeichert. 
+Mit Hilfe von Bootstrap wird die Struktur und Darstellung der Inhalte definiert.
+  
+Folgend eine kurze Beschreibung der verwendeten Technologien, diese werden in [Kapitel 9 Architekurentscheidungen](https://github.com/dastrinken/clanms/wiki/2---Architektur-der-Software#9-architekturentscheidungen) weiter ausgeführt.
 
 # 5. Bausteinsicht - Module / Teilsysteme
 Folgende Abbildung bietet einen Gesamtüberblick über den Aufbau des Systems. Auf die einzelnen Verfeinerungsebenen wird im Folgenden noch detaillierter eingegangen.
