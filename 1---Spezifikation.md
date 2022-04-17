@@ -3,7 +3,7 @@ Das nachfolgende Dokument enthält die gesammelten Informationen zur Systemspezi
 Die Userstories selbst wurden jeweils mit dem gesamten Team erarbeitet und anschließend eingepflegt, priorisiert und im Laufe der einzelnen Sprints (größtenteils) Umgesetzt. Zwischen jedem Sprint wurden die einzelnen Punkte neu bewertet und neu Priorisiert. Als unterstützendes Werkzeug zur Organisation und Planung wurde [KanBoard](https://kanboard.org/) eingesetzt. Anzumerken ist, dass nicht alle Funktionen, die als User Stories ermittelt wurden es auch in die Entwicklung geschafft haben, andere, obwohl in Entwicklung, zum jetzigen Stand (16.04.2022) nicht fertig gestellt sind (z.B. Welcome, FAQ, Impressum).
 
 # 1. Erstes Product Backlog (vor Entwicklungsstart 31. Januar bis 6. Februar)
-Zu beginn des Projektes wurden im Laufe eines Workshops Ideen gesammelt, welche Userstories relevant wären und diese in ein erstes Product Backlog eingepflegt.
+Zu Beginn des Projektes wurden im Laufe eines Workshops Ideen gesammelt, welche Userstories relevant wären und diese in ein erstes Product Backlog eingepflegt.
  
 Idee Projektname: **ClanMS** 
 
