@@ -300,11 +300,7 @@ Apache übergibt den Request an PHP. PHP interpretiert diesen und führt entspre
 ClanMS besitzt eine Index-Seite als Einstiegspunkt, die als Front Controller dient.
 
 ### Front Controller
-Bei der Abfrage befindet sich der Nutzer auf der index.php Seite, die einen Header, Footer, sowie CSS, Bootstrap und ein Sitemenu als Main Content einbindet.
-Dabei prüft die Index-Seite, ob eine Login-Session aktiv ist (true oder false).
-Ist die Login Session auf false gesetzt, hat der Benutzer die Möglichkeit, sich über Buttons einzuloggen oder zu registrieren.
-Ist eine Session aktiv, werden die Sign-in und Log-in Buttons mit Hilfe von einer if-Bedingung durch einen Logout Button ersetzt.
-Im Header befindet sich die Navigation mit dem Unterpunkt Blog (href="./?nav=news").
+Der Benutzer befindet sich stets auf der Seite index.php, diese bindet sämtliche funktional notwendigen Komponenten, sowie den angeforderten Inhalt mit ein. Zu den funktionalen Komponenten zählen der Header mit integrierter Navigation und Kontrollstruktur, ein Footer mit einstellbaren Social-Media Buttons sowie alle benötigten Scripte.
 
 ### Datenbankzugriff
 Durch den übergebenen GET Parameter "news" bindet PHP die Seite newsblog_functions.php in den Mainbereich der Index Seite ein. Diese php-Datei wiederum bindet db_functions.php mit in die Seite ein welche eine Verbindung (connection) erstellt und  den Inhalt aus der Datebank MariaDB mit Hilfe von mySQLi liest. Die entsprechenden Inhalte werden mit SELECT ausgewählt. 
