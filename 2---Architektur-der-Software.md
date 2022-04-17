@@ -186,12 +186,12 @@ Folgend eine kurze Beschreibung der verwendeten Technologien, diese werden in [K
 | Bootstrap                   | Liefert Designinformationen, Layout und JavaScript-Komponenten.                                                                                                     |
 
 # 5. Bausteinsicht - Module / Teilsysteme
+Folgende Abbildung bietet einen Gesamtüberblick über den Aufbau des Systems. Auf die einzelnen Verfeinerungsebenen wird im Folgenden noch detaillierter eingegangen.
 ![Bausteinsicht Übersicht](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Bausteinsicht.jpg)
 |:----:|
 |Bausteinsicht Übersicht|
 
 ## 5.1 Bausteinsicht Verfeinerungsebene 1
-
 
 ClanMS zerfällt im wesentlichen in 3 Subsysteme, die gestrichelten Pfeile stellen Abhängigkeiten der Subsysteme untereinander dar.  
 
