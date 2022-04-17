@@ -303,10 +303,10 @@ ClanMS besitzt eine Index-Seite als Einstiegspunkt, die als Front Controller die
 Der Benutzer befindet sich stets auf der Seite index.php, diese bindet sämtliche funktional notwendigen Komponenten, sowie den angeforderten Inhalt mit ein. Zu den funktionalen Komponenten zählen der Header mit integrierter Navigation und Kontrollstruktur, ein Footer mit einstellbaren Social-Media Buttons sowie alle benötigten Scripte.
 
 ### 6.4 Datenbankzugriff
-Durch den übergebenen GET Parameter "news" bindet PHP die Seite newsblog_functions.php in den Mainbereich der Index.php ein. Die newsblog_functions.php wiederum bindet db_functions.php ein, welche die Funktion connect_DB() aufruft. Diese stellte eine Verbindung mit der Datenbank her und liefert ein MySQLi Objekt zurück. Die Funktion showAllNews() kann dieses Objekt verwenden um eine Datenbankabfrage durchzuführen und die gelieferten Daten für die weitere Darstellung zuverarbeiten.
+Durch den übergebenen GET Parameter "news" bindet PHP die Seite newsblog_functions.php in den Mainbereich der Index.php ein. Die newsblog_functions.php wiederum bindet db_functions.php ein, welche die Funktion connect_DB() aufruft. Diese stellte eine Verbindung mit der Datenbank her und liefert ein MySQLi Objekt zurück. Die Funktion showAllNews() kann dieses Objekt verwenden um eine Datenbankabfrage durchzuführen und die gelieferten Daten für die weitere Darstellung zu verarbeiten.
 
 ### 6.5 HTTP Response an den Client
-PHP übergibt das Ergebnis an Apache, der einen HTTP-Responde zurück an den Browser schickt. Der Browser rendert das Ergebnis und gibt dieses dem Benutzer in Form einer Kombination aus HTML für Inhalte, CSS für Formatierung und Javascript für interaktive Elemente aus.
+Apache nimmt das Ergebnis entgegen und sendet einen HTTP-Response an den Browser. Der Browser rendert das Ergebnis und gibt dieses dem Benutzer in Form einer Kombination aus HTML für Inhalte, CSS für Formatierung und Javascript für interaktive Elemente aus.
 Im Browser erscheinen nun alle Newsblog Einträge aus der Datenbank in aufgelisteter Form und optisch dargestellt durch die eingebundenen Bootstrap und style.css Dateien. Javascript ermöglicht dem Benutzer weitere Informationen zu dem Event auszuklappen, zb alle vorhandenen Kommentare auszuklappen und einzusehen.
 
 ### 6.6 HTTP Statuscodes
