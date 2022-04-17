@@ -112,7 +112,7 @@ Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei
 
 
 **Admin**
-- Das System wird von einem Admin aufgesetzt, welcher anschließend über alle Rechte verfügt und Zugriff auf das Admin-GUI hat, mit dem er die Rechte aller Registrierten Nutzer, sowie den Inhalt der Seite verwalten kann. Diese Rolle kann nur einmalig vergeben sein und sie kann sich ihre eigenen Rechte nicht entziehen.
+- Das System wird von einem Admin aufgesetzt, welcher anschließend über alle Rechte verfügt und Zugriff auf das Admin-GUI hat, mit dem er die Rechte aller anderen Registrierten Nutzer, sowie den Inhalt der Seite verwalten kann.
 
 **Gast**
 - Jeder erstmalige Besucher der Seite ist ein Gast. Dieser kann lediglich den Inhalt der Seite ansehen oder sich Registrieren um einen Account anzulegen.
@@ -136,7 +136,7 @@ Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei
 ![Kontextabgrenzung - Technischer Kontext](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Technischer%20Kontext.jpg)
 
 **Apache Webserver (Fremdsystem)**
-* Das System wird auf einem Apache Webserver, welcher nicht Teil von CLANMS ist, betrieben. Dieser Webserver dient dazu, die Interaktion zwischen Browser 
+* Das System wird auf einem Apache Webserver, welcher nicht Teil von ClanMS ist, betrieben. Dieser Webserver dient dazu, die Interaktion zwischen Browser 
   und System zu ermöglichen.
 
 **Webbrowser (Fremdsystem)**
