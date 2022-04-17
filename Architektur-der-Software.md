@@ -769,7 +769,9 @@ switch($moduleName) {
             case "newsblog":
                 $rightsId = 1;
                 break;
-			...
+		.
+                .
+                .
 	    case "neuesRecht":
 		$rightsId = 42;
 		break;
