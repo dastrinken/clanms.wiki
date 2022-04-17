@@ -385,7 +385,7 @@ Client-Randbedingungen:
 * Internetanbindung
 
 Webserver-Randbedingungen:
-* PHP 7,x oder neuer
+* PHP 7.x oder neuer
 * Datenbank: MariaDB, MySQL oder kompatibles System
 * ClanMS Ordnerstruktur auf Server deployed
 * eingerichtete Datenbank
@@ -401,8 +401,8 @@ Webserver-Randbedingungen:
 In Apache2 liegt der Quellcode sämtlicher Module. In MariaDB ist die Datenbank des Systems, inklusive aller Einträge, hinterlegt.
 Ein Webbrowser bildet die Schnittstelle zwischen Nutzer, dem Webserver Apache2 und der Datenbank MariaDB.
 
-### 7.1.2 Verteilungsartifakte
-| Verteilungsartifakt | Baustein (aus Bausteinsicht)|
+### 7.1.2 Verteilungsartefakte
+| Verteilungsartefakt | Baustein (aus Bausteinsicht)|
 |:------------------:|----------|
 | Apache2 | Core |
 | | gallery (content) |
