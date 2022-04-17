@@ -802,6 +802,7 @@ Verschiedene Fragestellungen wie zum Beispiel "*Welche Programmiersprachen solle
 
 
 **Entscheidung:**
+
 **Webserver, Programmiersprachen und Datenbank**: Prinzipiell soll ClanMS auf jedem Webserver einsatzfähig sein. Im Bezug auf die Entwicklung haben wir uns daher für einen Apache Webserver entschieden, da dieser frei verfügbar ist und den größten Marktanteil hat. So ist der Betrieb auf einer vielzahl von Webservern möglich. Die verbreiteste Methode, einen Apache Webserver einzurichten ist wohl über XAMPP. Vorteilhaft ist hier die Möglichkeit Apache auf allen gängigen Betriebssystemen einrichten zu können. Zu XAMPP gehören zusätzlich die Skriptsprache PHP, sowie (in der aktuellen Version) das Datenbanksystem MariaDB. Da die oben genannte Fragestellung die Zugänglichkeit behandelt, haben wir uns unter genannten Einflussfaktoren für die unserer Meinung nach simpelste Kombination entschieden:
 - **Webserver**: Apache2, prinzipiell auch andere denkbar, für die Entwicklung jedoch aus genannten Gründen diese Entscheidung.
 - **Entwicklungssprachen**: HTML, CSS, JS, PHP - keine zusätzliche Installation außer XAMPP notwendig, gängige Sprachen zur Webentwicklung, Unterstützung in allen Browsern.
@@ -824,6 +825,7 @@ Eines der wichtigsten Ziele, wie auch in diesem Dokument mehrmals beschrieben, i
 - CSS Framworks wie Skeleton, Bulma, Pure.css
 
 **Entscheidung**:
+
 **Bootstrap**: Dieses CSS-Framework ist für die Mobile-First Entwicklung konzipiert und eignet sich daher perfekt um der Anforderung nach einem Responsive Design gerecht zu werden. Zusätzlich ist Bootstrap Open-Source und weit verbreitet, was wiederum mit anderen im Projekt formulierten Anforderungen gut zusammen passt und sich so perfekt in das gesamte Konzept von ClanMS einfügt.
 
 **SimpleMDE und ParseDown**: Um Texteingaben einfach formatieren zu können (und auch wieder formatiert auszugeben) fiel die Entscheidung auf diese beiden Open-Source Programme, überzeugt hat vor allem die einfache Integration und Bedienbarkeit.
