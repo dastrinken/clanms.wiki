@@ -786,6 +786,33 @@ Anschließend kann das neue Recht wie unter 8.3.3 beschrieben integriert werden.
 - Bootstrap
 - Datenbank: Warum MariaDB?
 
+Dieses Kapitel bietet einen Einblick in die Entscheidungen, die im Laufe des Entwurfs von ClanMS getroffen wurden und soll diese Nachvollziehbar machen. Dazu werden x übergeordnete Fragestellungen betrachtet:
+## 9.1 Verfügbarkeit und Verbreitung
+Verschiedene Fragestellungen wie zum Beispiel "*Welche Programmiersprachen sollen verwendet werden?*" oder "*Auf welchem Betriebssystem läuft die Software?*" wurden zusammengefasst in: *Wie schaffen wir es, ClanMS für jeden zugänglich zu machen?*
+
+**Relevante Einflussfaktoren**
+- Betrieb der Software auf Webservern
+- Einfacher Zugang zur Software
+- Verlässlichkeit der Software und den zu Grunde liegenden Systemen
+- Möglichkeit moderne Technologien einzusetzen
+
+**Untersuchte Alternativen:**
+- Nginx oder IIS als Webserver
+- Entwicklung mit Laravel als Framework
+- Verschiedene Lizenzmodelle
+
+
+**Entscheidung:**
+**Webserver**: Prinzipiell ist ClanMS auf jedem Webserver einsatzfähig. Im Bezug auf die Entwicklung haben wir uns jedoch für einen Apache Webserver entschieden, da dieser frei verfügbar und den größten Marktanteil hat. So ist der Betrieb auf einer vielzahl von Webservern möglich.
+
+**Entwicklung mit einem Framework wie Laravel**: Auch wenn ein Framework viele Vorteile bietet, sollte ClanMS so einfach wie möglich gehalten werden, Entwickler mit unterschiedlichen Fähigkeiten haben so die gleichen Einstiegsvoraussetzungen und können ClanMS nach belieben erweitern und verändern. Wir haben uns gegen den Einsatz eines Frameworks entschieden, so kann jeder Entwickler mit einfachsten Mitteln an ClanMS arbeiten.
+
+**Zugang und Lizenz**: ClanMS soll von jedem genutzt, erweitert und verändert werden können. Daher sichern wir als Projektteam uns keinerlei Rechte. Unsere Wahl ist hierfür die GNU-GPL v3. Zusätzlich verwenden wir Fremdsoftware, die unter GPL oder MIT veröffentlicht ist
+
+## 9.2 Responsive Design und Bedienbarkeit
+Eines der wichtigsten Ziele, wie auch in diesem Dokument mehrmals beschrieben, ist das Responsive Design. Die Seite soll also von Besuchern auf möglichst vielen verschiedenen Endgeräten betrachtet werden können und dabei eine vergleichbare User Experience bieten.
+
+
 # 10. Glossar
 
 | Begriff | Beschreibung |
