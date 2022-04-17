@@ -604,7 +604,7 @@ Inhalte werden dynamisch je nach angewähltem Menüpunkt ausgegeben. Dafür sorg
 ```
 
 #### Administratorsicht
-Im Gegensatz zur Nutzersicht wurde davon ausgegangen, dass Inhalte an einem Gerät mit entsprechender Bildschirmgröße verwaltet werden. Die Administratorsicht teilt sich also in header - sidebar - content auf. Die Navigation erfolgt über ein- und ausklappbare Teilmenüs (Accordions) innerhalb der Sidebar (siehe `/admin/sidebar.php`). Die entsprechende Darstellung der zu verwaltenden Inhalte wird über asynchron über JavaScript geladen.
+Im Gegensatz zur Nutzersicht wurde davon ausgegangen, dass Inhalte an einem Gerät mit entsprechender Bildschirmgröße verwaltet werden. Die Administratorsicht teilt sich also in header - sidebar - content auf. Die Navigation erfolgt über ein- und ausklappbare Teilmenüs (Accordions) innerhalb der Sidebar (siehe `/admin/sidebar.php`). Die entsprechende Darstellung der zu verwaltenden Inhalte wird asynchron über JavaScript geladen.
 
 ### 8.2.2 GUI-Integration
 
@@ -714,7 +714,7 @@ Das Rechtesystem besteht aus drei festgelegten Werten, die jeweils die "Berechti
     define('VAL_ADM', 75);
 ```
 *Zu finden in `/system/constants.php`*
-Das Rechtesystem in seiner aktuellen Form ist nicht auf Veränderungen vorbereitet, jegliche integration neuer Stufen bedingt eine Änderung der entsprechenden Tabelle innerhalb der Datenbank, dort sind momentan nur 25-er Schritte von 0-100 möglich.
+Das Rechtesystem in seiner aktuellen Form ist nicht auf Veränderungen vorbereitet, jegliche Integration neuer Stufen bedingt eine Änderung der entsprechenden Tabelle innerhalb der Datenbank, dort sind momentan nur 25-er Schritte von 0-100 möglich.
 
 **Erläuterung der Werte:**
 - `VAL_MIN` repräsentiert die niedrigste Stufe. Der darunterliegende Wert (0) bedeutet, eine Benutzergruppe besitzt kein Recht auf ein Teilsystem / eine Funktion zuzugreifen.
@@ -757,13 +757,13 @@ Beim Erweitern des Rechtesystems um ein neues Recht sind zwei wesentliche Schrit
 
 **1. Einpflegen eines neuen Rechts in Datenbank und GUI**
 
-Dazu sollte die Tabelle `clanms_rights`betrachtet werden. Hier wird einfach eine neue Zeile hinzugefügt. Für den weiteren Verlauf wird die hier automatisch zugewiesene `id` benötigt.
+Dazu sollte die Tabelle `clanms_rights` betrachtet werden. Hier wird einfach eine neue Zeile hinzugefügt. Für den weiteren Verlauf wird die hier automatisch zugewiesene `id` benötigt.
 
 Weiterhin sollte in `clanms_group_has_rights` jeder Gruppe ein Wert zugewiesen werden. der Einfachheit halber kann hier für jede Gruppe der Wert 0 eingetragen (außer Grp.1 - Administrator, diese sollte direkt auf 100 gesetzt werden), und anschließend über die Admin-GUI eingestellt werden.
 
 **2. Erweitern der Kontrollstruktur der Funktion checkPermission**
 
-Um das neue Recht auch verwenden zu können, muss die Funktion checkPermission erweitert werden. Dazu wird die Eingangs in der Datenbank zugewiesene Rechte-id benötigt. Die zu erweiternde Kontrollstruktur ist folgender switch:
+Um das neue Recht auch verwenden zu können, muss die Funktion checkPermission erweitert werden. Dazu wird die Eingangs in der Datenbank zugewiesene Rechte-Id benötigt. Die zu erweiternde Kontrollstruktur ist folgender switch:
 ```PHP
 switch($moduleName) {
             case "newsblog":
@@ -771,12 +771,13 @@ switch($moduleName) {
                 break;
 		.
                 .
-                .
+                .  
+
 	    case "neuesRecht":
 		$rightsId = 42;
 		break;
 ```
-Es wird also ein String eingefügt, der später als Parameter übergeben wird. Der Name ist frei wählbar, die Namensgebung sollte sich jedoch an den anderen Orientieren. Die `$rightsId` ist die id, unter welcher dieses Recht in der Datenbank eingepflegt wurde.
+Es wird also ein String eingefügt, der später als Parameter übergeben wird. Der Name ist frei wählbar, die Namensgebung sollte sich jedoch an den anderen Orientieren. Die `$rightsId` ist die Id, unter welcher dieses Recht in der Datenbank eingepflegt wurde.
 
 Anschließend kann das neue Recht wie unter 8.3.3 beschrieben integriert werden.
 
