@@ -292,24 +292,24 @@ Front Controller gestellt wird. Im Beispiel sieht man den Request eines Benutzer
 
 ![Laufzeitdiagramm - Newsblog](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Laufzeitsicht%20-%20Newsblog.jpg)
 
-### Requestvorgang
+### 6.1 Requestvorgang
 Wenn ein Benutzer auf einen Menüpunkt klickt (im Beispiel: Newsblock), löst der auf dem Endgerät laufende Browser einen HTTP GET Request mit dem Namen und Wertpaar "nav" und "news" aus und sendet diesen an den Webserver Apache.
 
-### Webserver übergibt Request an PHP
+### 6.2 Webserver übergibt Request an PHP
 Apache übergibt den Request an PHP. PHP interpretiert diesen und führt entsprechend Programmcode aus. Nach erfolgreicher oder auch nicht erfolgreicher Ausführung sendet der Webserver seinen Response.
 ClanMS besitzt eine Index-Seite als Einstiegspunkt, die als Front Controller dient.
 
-### Front Controller
+### 6.3 Front Controller
 Der Benutzer befindet sich stets auf der Seite index.php, diese bindet sämtliche funktional notwendigen Komponenten, sowie den angeforderten Inhalt mit ein. Zu den funktionalen Komponenten zählen der Header mit integrierter Navigation und Kontrollstruktur, ein Footer mit einstellbaren Social-Media Buttons sowie alle benötigten Scripte.
 
-### Datenbankzugriff
-Durch den übergebenen GET Parameter "news" bindet PHP die Seite newsblog_functions.php in den Mainbereich der Index Seite ein. Diese php-Datei wiederum bindet db_functions.php mit in die Seite ein welche eine Verbindung (connection) erstellt und  den Inhalt aus der Datebank MariaDB mit Hilfe von mySQLi liest. Die entsprechenden Inhalte werden mit SELECT ausgewählt. 
+### 6.4 Datenbankzugriff
+Durch den übergebenen GET Parameter "news" bindet PHP die Seite newsblog_functions.php in den Mainbereich der Index.php ein. Diese php-Datei wiederum bindet db_functions.php mit in die Seite ein welche eine Verbindung (connection) erstellt und den Inhalt aus der Datenbank MariaDB mit Hilfe von mySQLi liest. Die entsprechenden Inhalte werden als SELECT ausgewählt.
 
-### HTTP Response an den Client
+### 6.5 HTTP Response an den Client
 PHP übergibt das Ergebnis an Apache, der einen HTTP-Responde zurück an den Browser schickt. Der Browser rendert das Ergebnis und gibt dieses dem Benutzer in Form einer Kombination aus HTML für Inhalte, CSS für Formatierung und Javascript für interaktive Elemente aus.
 Im Browser erscheinen nun alle Newsblog Einträge aus der Datenbank in aufgelisteter Form und optisch dargestellt durch die eingebundenen Bootstrap und style.css Dateien. Javascript ermöglicht dem Benutzer weitere Informationen zu dem Event auszuklappen, zb alle vorhandenen Kommentare auszuklappen und einzusehen.
 
-### HTTP Statuscodes
+### 6.6 HTTP Statuscodes
 Zusammen mit der Response sendet der Apache Server immer einen Rückgabewert. Der HTTP Statuscode 200 zeigt dem Client, dass alles in Ordnung ist und die Response problemlos verschickt wurde. Typ 403 bedeutet Forbidden und wird gesendet, wenn der Client keine Zugangsberechtigung auf die angefragten Inhalte hat. Typ 404 not found wird gesendet, wenn die Seite oder Ressource nicht gefunden werden konnte.
 Insgesamt gibt es viele verschiedene Statuscodes, die den Client über den Erfolg oder Misserfolg einer Response informieren.
 
