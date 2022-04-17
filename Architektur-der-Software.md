@@ -726,4 +726,4 @@ require_once(__DIR__."/rights_system.php");
 | Client | Ein Endgerät, das Dienste von einem Webserver abruft |
 | CSS | Cascading Style Sheet - Eine Sprache für die Gestaltung und Formatierung von html Inhalten |
 | Bootstrap | Ein bereits vorhandenes und in die Webseite eingebundenes CSS Framework |
-| GUI | -- |
+| GUI | Graphical User Interface - Grafische Benutzeroberfäche |
