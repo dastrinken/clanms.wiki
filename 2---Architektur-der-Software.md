@@ -719,8 +719,8 @@ Das Rechtesystem in seiner aktuellen Form ist nicht auf Veränderungen vorbereit
 
 **Erläuterung der Werte:**
 - `VAL_MIN` repräsentiert die niedrigste Stufe. Der darunterliegende Wert (0) bedeutet, eine Benutzergruppe besitzt kein Recht auf ein Teilsystem / eine Funktion zuzugreifen.
-- `VAL_MOD` ist der Wert für einen Moderator. Dieser soll über eigene Inhalte verfügen und diese Verwalten dürfen. Er darf nicht Inhalte von anderen Moderatoren oder Administratoren verwalten.
-- `VAL_ADM` ist der höchste vergebene Wert und ermöglich voll umfängliche Kontrolle über alle Nutzerinhalte.
+- `VAL_MOD` ist der Wert für einen Moderator. Dieser soll über eigene Inhalte verfügen und diese Verwalten dürfen. Er darf keine Inhalte von anderen Moderatoren oder Administratoren verwalten.
+- `VAL_ADM` ist der höchste vergebene Wert und ermöglicht voll umfängliche Kontrolle über alle Nutzerinhalte.
 
 Soll nun ein Inhalt geschützt werden, ist eine entsprechende Schranke einzubauen, mehr dazu unter 8.3.3 - Integration.
 
