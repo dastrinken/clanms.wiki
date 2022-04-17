@@ -108,7 +108,7 @@ Nachfolgendes Dokument gibt einen relevanten Einblick in die Architektur, Bewegg
 
 # 3. Kontextabgrenzungen
 
-_Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei sowohl der fachliche (Benutzer / Akteure) als auch der technische Kontext (Systeme / Schnittstellen).
+Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei sowohl der fachliche (Benutzer / Akteure) als auch der technische Kontext (Systeme / Schnittstellen).
 
 
 ### 3.1 Fachlicher Kontext
@@ -171,15 +171,15 @@ Folgend eine kurze Beschreibung der verwendeten Technologien, diese werden in [K
 
 | Verwendete Technologie |        Beschreibung                                                                            |
 |:----------------------:|------------------------------------------------------------------------------------------------------------|
-| php   |  |  php ist eine Skriptsprache für das serverseitige Generieren von Webinhalte und eine gängige Methode für CM-Systeme.
-| javascript | | ist eine objektorientierte Scriptsprache für Webanwendungen
-| HTML/CSS  | |  Während HTML für Seiteninhalte der ClanMS Webseite zuständig ist, ist CSS für die Formatierung der Seiteninhalte zuständig                                                                                                         
-| Bootstrap | | Bootstrap ist ein CSS Muster, das auf die Webseite angewendet wird. Einzelne Bootstrap Darstellungen werden in einer separaten style.css Date überschrieben und angepasst
-| jQuery |  | stellt Funktionen zur DOM-Navigation und -Manipulation zur Verfügung
-| Apache | | Auf einem Apache Server wird ClanMS aufgesetzt
-| MariaDB| | ist ein Open Source Datenbankmanagement System und lässt sich leicht in sämtlichen Systemen integrieren
-| SimpleMDE | | speichert Content in der Datenbank
-| Parsedown | | liest Content aus der Datenbank und stellt sie in Form von HTML zur Verfügung
+| php   |   php ist eine Skriptsprache für das serverseitige Generieren von Webinhalte und eine gängige Methode für CM-Systeme. |
+| javascript | Ist eine objektorientierte Scriptsprache für Webanwendungen. | 
+| HTML/CSS  | Während HTML für Seiteninhalte der ClanMS Webseite zuständig ist, ist CSS für die Formatierung der Seiteninhalte zuständig  |                                                                                                       
+| Bootstrap | Bootstrap ist ein CSS Muster, das auf die Webseite angewendet wird. Einzelne Bootstrap Darstellungen werden in einer separaten style.css Datei überschrieben und angepasst |
+| jQuery | Stellt Funktionen zur DOM-Navigation und -Manipulation zur Verfügung |
+| Apache | Auf einem Apache Server wird ClanMS aufgesetzt |
+| MariaDB | ist ein Open Source Datenbankmanagement System und lässt sich leicht in sämtlichen Systemen integrieren |
+| SimpleMDE | speichert Content in der Datenbank |
+| Parsedown | Liest Content aus der Datenbank und stellt sie in Form von HTML zur Verfügung |
 
 ### 4.2 Der Aufbau der Homepage
 
