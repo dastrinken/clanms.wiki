@@ -780,7 +780,7 @@ Eines der wichtigsten Ziele, wie auch in diesem Dokument mehrmals beschrieben, i
 | bugfrei | ohne Programmfehler |
 | Clan / Gilde | Eine organisierte Spielergemeinschaft bzw. -vereinigung |
 | Client | Ein Endgerät, das Dienste von einem Webserver abruft |
-| CSS | Cascading Style Sheet - Eine Sprache für die Gestaltung und Formatierung von html Inhalten |
+| CSS | Cascading Style Sheet - Eine Sprache für die Gestaltung und Formatierung von HTML Inhalten |
 | CMS | Content Management System - Eine Software, um gemeinschaftliche Inhalte wie Text oder Multimedia-Dokumente zu verwalten, dazu gehören die Erstellung, Bearbeitung, Organisation und Darstellung digitaler Inhalte. |
 | DBMS | Datenbankmanagementsystem |
 | GUI | Graphical User Interface - Grafische Benutzeroberfäche |
