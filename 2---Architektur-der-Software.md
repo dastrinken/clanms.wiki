@@ -109,7 +109,8 @@ Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei
 ### 3.1 Fachlicher Kontext
 
 ![Kontextabgrenzung - Fachlicher Kontext](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Systemkontext.jpg)
-
+|:------:|
+| Fachlicher Kontext |
 
 **Admin**
 - Das System wird von einem Admin aufgesetzt, welcher anschließend über alle Rechte verfügt und Zugriff auf das Admin-GUI hat, mit dem er die Rechte aller anderen Registrierten Nutzer, sowie den Inhalt der Seite verwalten kann.
@@ -134,7 +135,9 @@ Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei
 ### 3.2 Technischer Kontext
 
 ![Kontextabgrenzung - Technischer Kontext](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Technischer%20Kontext.jpg)
-
+|:--------:|
+| Technischer Kontext |  
+ 
 **Apache Webserver (Fremdsystem)**
 * Das System wird auf einem Apache Webserver, welcher nicht Teil von ClanMS ist, betrieben. Dieser Webserver dient dazu, die Interaktion zwischen Browser 
   und System zu ermöglichen.
@@ -174,7 +177,7 @@ Folgend eine kurze Beschreibung der verwendeten Technologien, diese werden in [K
 
 
 | Bezeichnung Akteur / System |                                                                             Beschreibung                                                                            |
-|:---------------------------:|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+|:---------------------------:|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Besucher                    | Besucher fordert Homepage an und bekommt diese vom System geliefert.                                                                                                |
 | Admin                       | Administratoren haben die Möglichkeit Änderungen am laufenden System vorzunehmen. Beispiel: Änderungen am Design, Module hinzufügen/entfernen, Datenbank verwalten. |
 | Admin-GUI                   | Schnittstelle zwischen Administrator und System                                                                                                                     |
@@ -183,14 +186,19 @@ Folgend eine kurze Beschreibung der verwendeten Technologien, diese werden in [K
 | Bootstrap                   | Liefert Designinformationen, Layout und JavaScript-Komponenten.                                                                                                     |
 
 # 5. Bausteinsicht - Module / Teilsysteme
-
+![Bausteinsicht Übersicht](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Bausteinsicht.jpg)
+|:----:|
+|Bausteinsicht Übersicht|
 
 ## 5.1 Bausteinsicht Verfeinerungsebene 1
 
+
 ClanMS zerfällt im wesentlichen in 3 Subsysteme, die gestrichelten Pfeile stellen Abhängigkeiten der Subsysteme untereinander dar.  
 
-![Bausteinsicht Ebene 1](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Bausteinsicht%20Ebene%201.jpg)  
-Bausteinsicht Ebene 1
+![Bausteinsicht Ebene 1](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Bausteinsicht%20Ebene%201.jpg)
+|:-----:|
+|Bausteinsicht Ebene 1|  
+
 
 | Subsystem | Beschreibung |
 |:---------:|-----------------------------------------|
