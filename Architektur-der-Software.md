@@ -646,10 +646,13 @@ In diesem Beispiel wird die Funktion `getTableView(Ordner, Dateiname, Anzeigeopt
  ```JS
 var mainContent = document.getElementById("mainContentWrapper");
 ```
-
 der Anzeigebereich selektiert und dessen Inhalt nach Ausführung des Requests durch den gewünschten ersetzt werden.
+Um die Rechteverwaltung zu ermöglichen und zugriff auf Systemfunktionen wie beispielsweise connect_DB() zu haben, kann die zugehörige Script-Datei in adminfunctions.js über include_once eingebunden werden. Diese kann ebenfalls dazu genutzt werden, POST- oder GET-Parameter entgegenzunehmen und bspw. synchrone PHP-Funktionen auszuführen.
 
 ## 8.3   Rechte und Rollenkonzept
+Um kontrollieren zu können, welcher Nutzer welchen Inhalt verwalten darf, wurde folgendes Rechte- und Rollenkonzept entwickelt. Die zu Grunde liegenden Überlegungen sind in nachfolgender Usecase-Modellierung ersichtlich. Die Nutzer sind in Gruppen eingeteilt, welche unterschiedliche Rechte besitzen. *Hinweis: Mit diesen Rollen wird ClanMS ausgeliefert. Diese können zur Laufzeit nach Wunsch des Nutzers angepasst werden, auch neue Gruppen mit anderen Rechten sind möglich*
+
+### 8.3.1 Konzeptionelle Überlegungen
 ![image](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Usecase%20Homepage%20v2.jpg)
 | **Bezeichnung Akteur** | **Beziehung** |                                               **Beschreibung**                                               |
 |:------------------:|:----------------:|------------------------------------------------------------------------------------------------------------|
@@ -669,7 +672,11 @@ der Anzeigebereich selektiert und dessen Inhalt nach Ausführung des Requests du
 |  Admin | Seiteninhalte ändern  | Der Admin kann Inhalte verfassen und bereitstellen. Dazu gehören neben Events und Newsbeiträgen auch der Begrüßungstext auf der Startseite, die About us Seite, die eine kurze Beschreibung der Spielergemeinschaft beinhalten soll, die FAQ, die der Admin selbst hinzufügen und beantworten kann, sowie Verlinkungen zu weiteren Social Media Kanälen der Spielergemeinschaft, die sich im Footer befinden                 |
 | Admin | Rechte verwalten | Der Admin kann registrierten Benutzern unterschiedliche Rollen und Rechte zuweisen |
 
-
+### 8.3.2 Integration
+Das Rechtesystem ist bereits auf der gesamten Seite eingebunden. Sollte ein neuer Bereich entstehen, der keine Verbindung zu index.php oder adminfunctions.php besitzt, so muss einmalig die Datei rights_system.php eingebunden werden:
+```PHP
+require_once(__DIR__."/rights_system.php");
+```
 
 # 9. Architekturentscheidungen
 -> Warum haben wir uns für versch. Technologien entschieden?
