@@ -390,6 +390,7 @@ Die folgende Tabelle ordnet die Bausteine des Systems der oben dargestellten Ver
 
 # 8. Querschnittliche Konzepte
 
+Der folgende Abschnitt beschreibt allgemeine Strukturen und Aspekte, die systemweit gelten. Darüber hinaus bietet er Informationen, wie mit Teilsystemen und -aspekten umzugehen ist.
 
 ## 8.1 Datenbank
 
