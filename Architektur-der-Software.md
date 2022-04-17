@@ -705,11 +705,75 @@ Um kontrollieren zu können, welcher Nutzer welchen Inhalt verwalten darf, wurde
 |  Admin | Seiteninhalte ändern  | Der Admin kann Inhalte verfassen und bereitstellen. Dazu gehören neben Events und Newsbeiträgen auch der Begrüßungstext auf der Startseite, die About us Seite, die eine kurze Beschreibung der Spielergemeinschaft beinhalten soll, die FAQ, die der Admin selbst hinzufügen und beantworten kann, sowie Verlinkungen zu weiteren Social Media Kanälen der Spielergemeinschaft, die sich im Footer befinden                 |
 | Admin | Rechte verwalten | Der Admin kann registrierten Benutzern unterschiedliche Rollen und Rechte zuweisen |
 
-### 8.3.2 Integration
+### 8.3.2 Werte / Stufen
+Das Rechtesystem besteht aus drei festgelegten Werten, die jeweils die "Berechtigungsstufe" angeben:
+```PHP
+    /* Rights values */
+    define('VAL_MIN', 25);
+    define('VAL_MOD', 50);
+    define('VAL_ADM', 75);
+```
+*Zu finden in `/system/constants.php`*
+Das Rechtesystem in seiner aktuellen Form ist nicht auf Veränderungen vorbereitet, jegliche integration neuer Stufen bedingt eine Änderung der entsprechenden Tabelle innerhalb der Datenbank, dort sind momentan nur 25-er Schritte von 0-100 möglich.
+
+**Erläuterung der Werte:**
+`VAL_MIN` repräsentiert die niedrigste Stufe. Der darunterliegende Wert (0) bedeutet, eine Benutzergruppe besitzt kein Recht auf ein Teilsystem / eine Funktion zuzugreifen.
+`VAL_MOD` ist der Wert für einen Moderator. Dieser soll über eigene Inhalte verfügen und diese Verwalten dürfen. Er darf nicht Inhalte von anderen Moderatoren oder Administratoren verwalten.
+`VAL_ADM` ist der höchste vergebene Wert und ermöglich voll umfängliche Kontrolle über alle Nutzerinhalte.
+
+Soll nun ein Inhalt geschützt werden, ist eine entsprechende Schranke einzubauen, mehr dazu unter 8.3.3 - Integration.
+
+### 8.3.3 Integration
 Das Rechtesystem ist bereits auf der gesamten Seite eingebunden. Sollte ein neuer Bereich entstehen, der keine Verbindung zu index.php oder adminfunctions.php besitzt, so muss einmalig die Datei rights_system.php eingebunden werden:
 ```PHP
 require_once(__DIR__."/rights_system.php");
 ```
+*Die Datei befindet sich unter `/admin/scripts/`*
+Damit werden alle benötigten Funktionen eingebunden. Eine ist dabei besonders, da sie alles zusammenführt und die einzige ist, die direkt aufgerufen werden sollte:
+```PHP
+/**
+     * @param String $moduleName String representation of the modules name
+     * @param bool $checkSameUser You might want to check if user is the author e.g new article and edit old article
+     * @param $creatorId Optional but needed when you pass checkSameUser as true
+     * @return bool user permission
+     */
+    function checkPermission($moduleName, $checkSameUser, ?int $creatorId = null) {
+		...
+	}
+```
+
+Um ein bestehendes Recht zu prüfen, beispielsweise ob ein Nutzer einen Kommentar schreiben darf, ist also im Prinzip nur eine if-Abfrage beispielsweise zu Beginn eines Scripts notwendig:
+```PHP
+if(checkPermission("manageRights", true, false)) {
+	//Program code to manage rights...
+}
+```
+
+### 8.3.4 Erweiterbarkeit
+Beim erweitern des Rechtesystems um ein neues Recht sind zwei wesentliche Schritte zu beachten, da dies nicht über die grafische Benutzeroberfläche erfolgt:
+1. Einpflegen eines neuen Rechts in Datenbank und GUI
+2. Erweitern der Kontrollstruktur der Funktion checkPermission
+
+**1. Einpflegen eines neuen Rechts in Datenbank und GUI**
+Dazu sollte die Tabelle `clanms_rights`betrachtet werden. Hier wird einfach eine neue Zeile hinzugefügt. Für den weiteren Verlauf wird die hier automatisch zugewiesene `id` benötigt.
+
+Weiterhin sollte in `clanms_group_has_rights` jeder Gruppe ein Wert zugewiesen werden. der Einfachheit halber kann hier für jede Gruppe der Wert 0 eingetragen (außer Grp.1 - Administrator, diese sollte direkt auf 100 gesetzt werden), und anschließend über die Admin-GUI eingestellt werden.
+
+**2. Erweitern der Kontrollstruktur der Funktion checkPermission**
+Um das neue Recht auch verwenden zu können, muss die Funktion checkPermission erweitert werden. Dazu wird die Eingangs in der Datenbank zugewiesene Rechte-id benötigt. Die zu erweiternde Kontrollstruktur ist folgender switch:
+```PHP
+switch($moduleName) {
+            case "newsblog":
+                $rightsId = 1;
+                break;
+			....
+			case "neuesRecht":
+				 $rightsId = 42;
+				 break;
+```
+Es wird also ein String eingefügt, der später als Parameter übergeben wird. Der Name ist frei wählbar, die Namensgebung sollte sich jedoch an den anderen Orientieren. Die `$rightsId` ist die id, unter welcher dieses Recht in der Datenbank eingepflegt wurde.
+
+Anschließend kann das neue Recht wie unter 8.3.3 integriert werden.
 
 # 9. Architekturentscheidungen
 -> Warum haben wir uns für versch. Technologien entschieden?
