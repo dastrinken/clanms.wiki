@@ -756,11 +756,13 @@ Beim Erweitern des Rechtesystems um ein neues Recht sind zwei wesentliche Schrit
 2. Erweitern der Kontrollstruktur der Funktion checkPermission
 
 **1. Einpflegen eines neuen Rechts in Datenbank und GUI**
+
 Dazu sollte die Tabelle `clanms_rights`betrachtet werden. Hier wird einfach eine neue Zeile hinzugefügt. Für den weiteren Verlauf wird die hier automatisch zugewiesene `id` benötigt.
 
 Weiterhin sollte in `clanms_group_has_rights` jeder Gruppe ein Wert zugewiesen werden. der Einfachheit halber kann hier für jede Gruppe der Wert 0 eingetragen (außer Grp.1 - Administrator, diese sollte direkt auf 100 gesetzt werden), und anschließend über die Admin-GUI eingestellt werden.
 
 **2. Erweitern der Kontrollstruktur der Funktion checkPermission**
+
 Um das neue Recht auch verwenden zu können, muss die Funktion checkPermission erweitert werden. Dazu wird die Eingangs in der Datenbank zugewiesene Rechte-id benötigt. Die zu erweiternde Kontrollstruktur ist folgender switch:
 ```PHP
 switch($moduleName) {
