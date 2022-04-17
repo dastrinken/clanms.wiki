@@ -147,7 +147,7 @@ Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei
 
 # 4. Lösungsstrategie
 
-### 4.1 verwendete technlogien
+### 4.1 verwendete technologien
 
 
 | Bezeichnung Akteur / System |                                                                             Beschreibung                                                                            |
