@@ -146,23 +146,24 @@ Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei
 * Hierbei handelt es sich um die Benutzeroberfläche des menschlichen Users. Es kann jeder herkömmliche Webbrowser verwendet werden.
 
 # 4. Lösungsstrategie
+Folgender Abschnitt versucht einen groben Überblick über den Aufbau von ClanMS zu geben und darauf aufbauend die von uns eingesetzten Technologien zu beschreiben.
 
 ### 4.1 Aufbau von ClanMS
 
-
 | Bezeichnung System | Beschreibung |
 |:---------------------------:|------------------------------------------------------------------------------------------------------------------------|
-| Admin-GUI                   | Schnittstelle zwischen Administrator und System |
-| Homepage                    | System bestehend aus einzelnen Teilmodulen. |
-| Datenbank                   | Datenbanksystem zur Verwaltung von Nutzer- und Systemdaten. |
+| Admin-GUI | Schnittstelle zwischen Administrator und System |
+| Homepage | System bestehend aus einzelnen Teilmodulen. |
+| Content | Wird dynamisch nach Bedarf in Homepage integriert |
+| Datenbank | Datenbanksystem zur Verwaltung von Nutzer- und Systemdaten. |
 | Webserver | Das System wird auf einem Webserver gehostet |
 | Webbrowser | Das System wird auf einem Webbrowser dargestellt |
 
 ### 4.2 Verwendete Technologien
 
-Folgend eine kurze Beschreibung der verwendeten Technologien, diese werden in [Kapitel 9 Architekurentscheidungen](https://github.com/dastrinken/clanms/wiki/2---Architektur-der-Software#9-architekturentscheidungen) weiter ausgeführt.
+Um die aus dem oben beschriebenen Aufbau hervorgehenden Herausforderungen zu bewältigen, werden folgende Technologien verwendet. 
 
-| Verwendete Technologie |        Beschreibung                                                                            |
+| Verwendete Technologie | Beschreibung |
 |:----------------------:|------------------------------------------------------------------------------------------------------------|
 | PHP   |   PHP ist eine Skriptsprache für das serverseitige Generieren von Webinhalte und eine gängige Methode für CM-Systeme. PHP bietet eine breite Datenbankunterstützung |
 | JavaScript | Front-End Skriptsprache. Vor allem zum generieren von Client-seitigen Inhalten wie dem Kalender verwendet.  | 
@@ -172,9 +173,9 @@ Folgend eine kurze Beschreibung der verwendeten Technologien, diese werden in [K
 | Apache HTTP Server | Auf einem Apache Server wird ClanMS aufgesetzt |
 | MariaDB | Ist ein Open Source Datenbankmanagement System und lässt sich leicht in sämtlichen Systemen integrieren |
 | SimpleMDE | Ein, in JavaScript geschriebener, Open-Source Markdown Editor, ermöglicht Beiträge auf der Seite als Markdown zu formatieren. |
-| Parsedown | Ein PHP Open-Source Markdown Parser, ermöglicht die Ausgabe von Markdown formatiertem Text. |                                                                                                  |
+| Parsedown | Ein PHP Open-Source Markdown Parser, ermöglicht die Ausgabe von Markdown formatiertem Text. |
 
-Folgend eine kurze Beschreibung der verwendeten Technologien, diese werden in [Kapitel 9 Architekurentscheidungen](https://github.com/dastrinken/clanms/wiki/2---Architektur-der-Software#9-architekturentscheidungen) weiter ausgeführt.
+Warum wir uns für diese Architekturen entschieden haben, wird in [Kapitel 9 Architekurentscheidungen](https://github.com/dastrinken/clanms/wiki/2---Architektur-der-Software#9-architekturentscheidungen) weiter ausgeführt.
 
 # 5. Bausteinsicht - Module / Teilsysteme
 Folgende Abbildung bietet einen Gesamtüberblick über den Aufbau des Systems. Auf die einzelnen Verfeinerungsebenen wird im Folgenden noch detaillierter eingegangen.
@@ -740,7 +741,7 @@ Es wird also ein String eingefügt, der später als Parameter übergeben wird. D
 Anschließend kann das neue Recht wie unter 8.3.3 beschrieben integriert werden.
 
 # 9. Architekturentscheidungen
-Dieses Kapitel bietet einen Einblick in die Entscheidungen, die im Laufe des Entwurfs von ClanMS getroffen wurden und soll diese Nachvollziehbar machen. Dazu werden x übergeordnete Fragestellungen betrachtet:
+Dieses Kapitel bietet einen Einblick in die Entscheidungen, die im Laufe des Entwurfs von ClanMS getroffen wurden und soll diese Nachvollziehbar machen. Dazu werden einige übergeordnete Fragestellungen betrachtet:
 ## 9.1 Verfügbarkeit und Verbreitung
 Verschiedene Fragestellungen wie zum Beispiel "*Welche Programmiersprachen sollen verwendet werden?*" oder "*Auf welchem Betriebssystem läuft die Software?*" wurden zusammengefasst in: *Wie schaffen wir es, ClanMS für jeden zugänglich zu machen?*
 
