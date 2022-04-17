@@ -770,13 +770,13 @@ switch($moduleName) {
                 $rightsId = 1;
                 break;
 			....
-			case "neuesRecht":
-				 $rightsId = 42;
-				 break;
+	case "neuesRecht":
+		$rightsId = 42;
+		break;
 ```
 Es wird also ein String eingefügt, der später als Parameter übergeben wird. Der Name ist frei wählbar, die Namensgebung sollte sich jedoch an den anderen Orientieren. Die `$rightsId` ist die id, unter welcher dieses Recht in der Datenbank eingepflegt wurde.
 
-Anschließend kann das neue Recht wie unter 8.3.3 integriert werden.
+Anschließend kann das neue Recht wie unter 8.3.3 beschrieben integriert werden.
 
 # 9. Architekturentscheidungen
 -> Warum haben wir uns für versch. Technologien entschieden?
