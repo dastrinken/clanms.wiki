@@ -5,4 +5,5 @@ Rechts in der Navigation findet sich alles an Informationen: Spezifikation, Arch
 Einige Features sind zum aktuellen Stand (17.04.2022) noch nicht voll Funktionsfähig, wir freuen uns über jedes hilfreiche Issue dahingehend.
 
 Viel Spaß beim Einsatz der Software wünscht:
+
 das ClanMS-Projektteam
