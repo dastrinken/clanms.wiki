@@ -1,6 +1,6 @@
 # Überblick und Beschreibung
 ClanMS ist ein Content-Management-System für Spielergemeinschaften jeglicher Art. 
-Nachfolgendes Dokument soll einen Überblick über das gesamte System und auch jedes individuelle Modul bieten.
+Nachfolgendes Dokument gibt einen relevanten Einblick in die Architektur, Beweggründe und Entscheidungsprozesse im Laufe der Entwicklung.
 
 ## 1. Einführung und Ziele
 
