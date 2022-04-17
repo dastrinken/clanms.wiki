@@ -149,14 +149,6 @@ Dieser Abschnitt befasst sich mit dem Umfeld des Systems, aufgeführt wird dabei
 
 # 4. Lösungsstrategie
 
-_-> nicht die Qualitätsziele,_
-_stattdessen: oberflächliche Beschreibung der Anwendung(technisch), welche Technologien werden verwendet?_
-_Linux Anwendung mit normalen Webserver mit Datenbank in PHP, mit Bootstrap_
-_-> beschreibung der Technologie_
-_DB: SQL (Maria DB)_
-_Apache Webserver,_
-
-
 ### 4.1 Einstieg in die Lösungsstrategie
 
 
@@ -169,6 +161,7 @@ Mit Hilfe von Bootstrap wird die Struktur und Darstellung der Inhalte definiert.
   
 Folgend eine kurze Beschreibung der verwendeten Technologien, diese werden in [Kapitel 9 Architekurentscheidungen] (https://github.com/dastrinken/clanms/wiki/Architektur-der-Software#9-architekturentscheidungen) weiter ausgeführt.
 
+
 | Verwendete Technologie |        Beschreibung                                                                            |
 |:----------------------:|------------------------------------------------------------------------------------------------------------|
 | php   |   php ist eine Skriptsprache für das serverseitige Generieren von Webinhalte und eine gängige Methode für CM-Systeme. |
@@ -177,8 +170,8 @@ Folgend eine kurze Beschreibung der verwendeten Technologien, diese werden in [K
 | Bootstrap | Bootstrap ist ein CSS Muster, das auf die Webseite angewendet wird. Einzelne Bootstrap Darstellungen werden in einer separaten style.css Datei überschrieben und angepasst |
 | jQuery | Stellt Funktionen zur DOM-Navigation und -Manipulation zur Verfügung |
 | Apache | Auf einem Apache Server wird ClanMS aufgesetzt |
-| MariaDB | ist ein Open Source Datenbankmanagement System und lässt sich leicht in sämtlichen Systemen integrieren |
-| SimpleMDE | speichert Content in der Datenbank |
+| MariaDB | Ist ein Open Source Datenbankmanagement System und lässt sich leicht in sämtlichen Systemen integrieren |
+| SimpleMDE | Speichert Content in der Datenbank |
 | Parsedown | Liest Content aus der Datenbank und stellt sie in Form von HTML zur Verfügung |
 
 ### 4.2 Der Aufbau der Homepage
@@ -243,9 +236,9 @@ Bausteinsicht Ebene 1
 
 ## 5.2 Bausteinsicht, Verfeinerungsebene 2
 ### 5.2.1 Beschreibung Core
-Core beschreibt den Kern des Systems, also die Dateien die die Basis des Systems bilden und alle anderen, dem Nutzer zugerichteten, Inhalte einbindet.  
+Core beschreibt den Kern des Systems, also die Dateien, welche die Basis des Systems bilden und alle anderen, die dem Nutzer zugerichtete Inhalte einbinden.  
  
-Dateien die zu dem Core gehören sind:
+Dateien, die zu dem Core gehören sind:
 * Der Systemordner
 * Index.php
 * site.php
@@ -285,7 +278,7 @@ Um modulare Erweiterung zu erleichtern, sind die Blackboxen in Content nach dem 
 ![Bausteinsicht Admin](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Bausteinsicht%20admin.jpg)
 
 #### 5.2.3.1 Blackbox-Beschreibung
-Analog zu Content wurden auch die, in Admin liegenden, Blackboxen nach dem gleichen Schema gebaut und ähneln sich in ihrer Funktionalität. Daher wird auch hier nur eine Komponente exemplarisch beschrieben, hier die Verwaltung des Newsblogs.
+Analog zu Content wurden auch die in Admin liegenden Blackboxen nach dem gleichen Schema gebaut und ähneln sich in ihrer Funktionalität. Daher wird auch hier nur eine Komponente exemplarisch beschrieben, hier die Verwaltung des Newsblogs.
 
 | Bezeichnung | Bedeutung |
 |:-----------:|-----------|
@@ -304,39 +297,36 @@ Analog zu Content wurden auch die, in Admin liegenden, Blackboxen nach dem gleic
 ![Laufzeitdiagramm - Newsblog](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Laufzeitsicht%20-%20Newsblog.jpg)
 
 ### Requestvorgang
-Wenn ein Benutzer auf den Newsblock klickt, löst der auf dem Endgerät laufende Browser einen HTTP GET Request mit dem Namen und Wertpaar 'nav' und 'news' aus und sendet diesen an den Webserver Apache.
+Wenn ein Benutzer auf den Newsblock klickt, löst der auf dem Endgerät laufende Browser einen HTTP GET Request mit dem Namen und Wertpaar "nav" und "news" aus und sendet diesen an den Webserver Apache.
 
 ### Webserver übergibt Request an php
 Apache übergibt den Request an PHP. PHP interpretiert diesen und sendet eine Response.
 ClanMS besitzt eine Index-Seite als Einstiegspunkt, die als Front Controller dient.
 
 ### Front Controller
-Bei der Abfrage befindet sich der Nutzer auf der index.php Seite, die einen Header, Footer, sowie CSS, Bootstrap und ein Sitemenü als Main Content einbindet.
+Bei der Abfrage befindet sich der Nutzer auf der index.php Seite, die einen Header, Footer, sowie CSS, Bootstrap und ein Sitemenu als Main Content einbindet.
 Dabei prüft die Index-Seite, ob eine Login-Session aktiv ist (true oder false).
 Ist die Login Session auf false gesetzt, hat der Benutzer die Möglichkeit, sich über Buttons einzuloggen oder zu registrieren.
 Ist eine Session aktiv, werden die Sign-in und Log-in Buttons mit Hilfe von einer if-Bedingung durch einen Logout Button ersetzt.
 Im Header befindet sich die Navigation mit dem Unterpunkt Blog (href="./?nav=news").
 
 ### Datenbankzugriff
-Durch den übergebenen GET Parameter 'news' bindet php die Seite newsblog_functions.php in den Mainbereich der Index Seite ein. Diese php-Datei wiederum bindet db_functions.php mit in die Seite ein und liest den Inhalt aus der Datebank MariaDB mit Hilfe von mySQLi und wählt die entsprechenden Inhalte mit SELECT aus. 
+Durch den übergebenen GET Parameter "news" bindet php die Seite newsblog_functions.php in den Mainbereich der Index Seite ein. Diese php-Datei wiederum bindet db_functions.php mit in die Seite ein welche eine Verbindung (connection) erstellt und  den Inhalt aus der Datebank MariaDB mit Hilfe von mySQLi liest. Die entsprechenden Inhalte werden mit SELECT ausgewählt. 
 
 ### HTTP Response an den Client
-PHP übergibt das Ergebnis an Apache, der einen HTTP-Responde zurück an den Browser schickt. Der Browser rendert das Ergebnis und gibt dieses dem Benutzer in Form einer Kombination aus HTML, CSS und Javascript aus.
-Im Browser erscheinen nun alle Newsblog Einträge aus der Datenbank in aufgelisteter Form und optisch dargestellt durch die eingebundenen Bootstrap und style.css Dateien.
+PHP übergibt das Ergebnis an Apache, der einen HTTP-Responde zurück an den Browser schickt. Der Browser rendert das Ergebnis und gibt dieses dem Benutzer in Form einer Kombination aus HTML für Inhalte, CSS für Formatierung und Javascript für interaktive Elemente aus.
+Im Browser erscheinen nun alle Newsblog Einträge aus der Datenbank in aufgelisteter Form und optisch dargestellt durch die eingebundenen Bootstrap und style.css Dateien. Javascript ermöglicht dem Benutzer weitere Informationen zu dem Event auszuklappen, zb alle vorhandenen Kommentare auszuklappen und einzusehen.
 
 ### HTTP Statuscodes
-Zusammen mit der Response sendet der Apache Server immer einen Rückgabewert. Der HTTP Statuscode 200 zeigt dem Client, dass alles in Ordnung ist und die Response problemlos verschickt wurde. Typ 403 bedeutet Forbidden und wird gesendet, wenn der Client zB. keine Zugangsberechtigung hat. Typ 404 not found wird gesendet, wenn die Seite oder Ressource nicht gefunden werden konnte.
-Insgesamt gibt es viele verschiedene Statuscodes, die den Client über den Erfolg der Response informieren.
+Zusammen mit der Response sendet der Apache Server immer einen Rückgabewert. Der HTTP Statuscode 200 zeigt dem Client, dass alles in Ordnung ist und die Response problemlos verschickt wurde. Typ 403 bedeutet Forbidden und wird gesendet, wenn der Client keine Zugangsberechtigung auf die angefragten Inhalte hat. Typ 404 not found wird gesendet, wenn die Seite oder Ressource nicht gefunden werden konnte.
+Insgesamt gibt es viele verschiedene Statuscodes, die den Client über den Erfolg oder Misserfolg einer Response informieren.
 
 
 
 # 7. Verteilungssicht
 
-_Klassiker: Deployment Diagramme; Browser, Endnutzer Devices,.._
-_Auf Smartphone/Tablet/PC ist Browser installiert, Dateien/CSS, php files liegen liegen auf Apache webserver, wo sind die Bauteile verteilt? auf Webserver/Rechner, Apache Dienst und Maria DB Dienst_
 
-
-Diese Sicht beschreibt den Betrieb von ClanMS. Als großteils in PHP entwickelte Webanwendung, verteilt sich die Anwendung auf den Clientseitigen Webbrowser und den serverseitigen Webserver mit Datenbank.
+Diese Sicht beschreibt den Betrieb von ClanMS. Als großteils in PHP entwickelte Webanwendung, verteilt sich die Anwendung auf den clientseitigen Webbrowser und den serverseitigen Webserver mit Datenbank.
 
 Client-Randbedingungen:
 * Webbrowser
@@ -391,10 +381,8 @@ Ein Webbrowser bildet die Schnittstelle zwischen Nutzer, dem Webserver Apache2 u
 |:----:|
 |*Übersicht Artefakte*|
 
-# 8\. Querschnittliche Konzepte
+# 8. Querschnittliche Konzepte
 
-_*3 Schicht Architektur: Browser, Webserver und Datenbank*
-*-\> Beschreibung, wie wird der Zugriff auf die Datenbank gemacht: Tutorial für Datenbank Zugriff, lesen, schreiben, löschen, inklusive Quellcode*
 
 ## 8.1 Datenbank
 
@@ -518,7 +506,7 @@ function saveSocialMedia($id, $checked, $content) {
 
 ## 8.2 GUI
 
-ClanMS bietet dem Anwender zwei grundlegend verschiedene Weboberflächen, mit unterschiedlichen Anforderungen und entsprechender Umsetzung. Die im folgenden Nutzersicht genannte Oberfläche ist das Frontend und dient der optisch ansprechenden Aufbereitung der gespeicherten Daten. Bei der Entwicklung standen hier also vor allem anderen gestalterische Aspekte und die User Experience im Vordergrund. Die dem gegenübergestellte Administratorsicht dient dazu, als Backend Inhalte der Seite (also die Datengrundlage) ohne Programmierkenntnisse verwalten zu können. Hier war bei der Entwicklung vor allem die Funktionalität und Bedienbarkeit entscheident, ohne jedoch zu große Abstriche hinsichtlich Gestaltung hinnehmen zu müssen.
+ClanMS bietet dem Anwender zwei grundlegend verschiedene Weboberflächen, mit unterschiedlichen Anforderungen und entsprechender Umsetzung. Die im folgenden Nutzersicht genannte Oberfläche ist das Frontend und dient der optisch ansprechenden Aufbereitung der gespeicherten Daten. Bei der Entwicklung standen hier also vor allem anderen gestalterische Aspekte und die User Experience im Vordergrund. Die dem gegenübergestellte Administratorsicht dient dazu, als Backend Inhalte der Seite (also die Datengrundlage) ohne Programmierkenntnisse verwalten zu können. Hier war bei der Entwicklung vor allem die Funktionalität und Bedienbarkeit entscheidend, ohne jedoch zu große Abstriche hinsichtlich Gestaltung hinnehmen zu müssen.
 
 ### 8.2.1 GUI-Konzept
 #### Nutzersicht
@@ -764,7 +752,7 @@ Verschiedene Fragestellungen wie zum Beispiel "*Welche Programmiersprachen solle
 - **Webserver**: Apache2, prinzipiell auch andere denkbar, für die Entwicklung jedoch aus genannten Gründen diese Entscheidung.
 - **Entwicklungssprachen**: HTML, CSS, JS, PHP - keine zusätzliche Installation außer XAMPP notwendig, gängige Sprachen zur Webentwicklung, Unterstützung in allen Browsern auf allen Geräten.
 - **Datenbank**: MariaDB, da diese in XAMPP integriert ist und auf MySQL basiert, also zur not auch (mit eventuell einigen Anpassungen) in andere Datenbanksysteme integriert werden kann.
-- Als einzige **Ergänzung** zu JavaScript: Integration von jQuery, um die Entwicklungsarbeit an manchen Stellen zu erleichten.
+- Als einzige **Ergänzung** zu JavaScript: Integration von jQuery, um die Entwicklungsarbeit an manchen Stellen zu erleichtern.
 
 **Entwicklung mit einem Framework wie Laravel**: Auch wenn ein Framework viele Vorteile bietet, sollte ClanMS so einfach wie möglich gehalten werden, Entwickler mit unterschiedlichen Fähigkeiten haben so die gleichen Einstiegsvoraussetzungen und können ClanMS nach belieben erweitern und verändern. Wir haben uns gegen den Einsatz eines Frameworks entschieden, denn so kann jeder Entwickler mit einfachsten Mitteln an ClanMS arbeiten.
 
@@ -776,7 +764,7 @@ Eines der wichtigsten Ziele, wie auch in diesem Dokument mehrmals beschrieben, i
 **Relevante Einflussfaktoren**
 - Software, Frameworks und ähnliches soll frei verwendet werden dürfen, kein Einsatz von proprietärer Software
 - Prinzip "Mobile-First", Responsive Design muss im Mittelpunkt stehen
-- Bedienbarkeit ist entscheident
+- Bedienbarkeit ist entscheidend
 
 **Untersuchte Alternativen**
 - CSS Framworks wie Skeleton, Bulma, Pure.css
@@ -792,10 +780,16 @@ Eines der wichtigsten Ziele, wie auch in diesem Dokument mehrmals beschrieben, i
 
 | Begriff | Beschreibung |
 |:------------------:|:--------------------------------:|
-| CMS | Content Management System - Eine Software, um gemeinschaftliche Inhalte wie Text oder Multimedia-Dokumente zu verwalten, dazu gehören die Erstellung, Bearbeitung, Organisation und Darstellung digitaler Inhalte. |
-| Session | Eine zeitliche Interaktion zwischen einer Webseite und dem Anwender, der mindestens eine Seite geladen hat. Die Session speichert Informationen für einen bestimmten Zeitraum, zB Login-Information, damit die Daten nicht verloren gehen. |
+| Bootstrap | Ein bereits vorhandenes und in die Webseite eingebundenes CSS Framework |
+| bugfrei | ohne Programmfehler |
 | Clan / Gilde | Eine organisierte Spielergemeinschaft bzw. -vereinigung |
 | Client | Ein Endgerät, das Dienste von einem Webserver abruft |
 | CSS | Cascading Style Sheet - Eine Sprache für die Gestaltung und Formatierung von html Inhalten |
-| Bootstrap | Ein bereits vorhandenes und in die Webseite eingebundenes CSS Framework |
+| CMS | Content Management System - Eine Software, um gemeinschaftliche Inhalte wie Text oder Multimedia-Dokumente zu verwalten, dazu gehören die Erstellung, Bearbeitung, Organisation und Darstellung digitaler Inhalte. |
+| DBMS | Datenbankmanagementsystem |
 | GUI | Graphical User Interface - Grafische Benutzeroberfäche |
+| Responsive webdesign | Die Gestaltung einer Webseite reagiert auf die jeweils benutzten Eigenschaften eines Endgerätes |
+| Session | Eine zeitliche Interaktion zwischen einer Webseite und dem Anwender, der mindestens eine Seite geladen hat. Die Session speichert Informationen für einen bestimmten Zeitraum, zB Login-Information, damit die Daten nicht verloren gehen. |
+| SWEP | Softwareentwicklungsprojekt, ein Modul der THM in Medieninformatik |
+| Userstories | Eine Software-Anforderung oder kurze Beschreibung (Story) darüber, was ein Benutzer (user) von der Software erwartet. User Stories werden für agile Vorgehen eines Software-Projektes verwendet. |
+| THM | Technische Hochschule Mittelhessen |
