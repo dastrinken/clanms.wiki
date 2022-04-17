@@ -6,15 +6,15 @@ Nachfolgendes Dokument gibt einen relevanten Einblick in die Architektur, Bewegg
 
 ### 1.1 Aufgabenstellung
 
-**Was ist Clan MS?**
-- Clan MS ist ein Content Management System zur gemeinschaftlichen Erstellung, Bearbeitung, Organisation und Darstellung digitaler Inhalte auf einer Webseite im Interesse von Spielergemeinschaften wie Clans und Gilden.
+**Was ist ClanMS?**
+- ClanMS ist ein Content Management System zur gemeinschaftlichen Erstellung, Bearbeitung, Organisation und Darstellung digitaler Inhalte auf einer Webseite im Interesse von Spielergemeinschaften wie Clans und Gilden.
 - Es bietet die Möglichkeit, unterschiedlichen Clients unterschiedliche Rollen und Verantwortungen zuzuweisen.
 - Ziel des Systems ist es, der Spielergemeinschaft die Möglichkeit zu bieten, eine Internetpräsenz nach heutigen Standards aufzubauen und zu verwalten.
 - Das System kann auch als kontextunabhängiges CMS genutzt werden.
 
 **Anforderungen:**
 - Als Anforderung wurden folgende Userstories ermittelt:
-1. Als Besucher der Webseite möchte ich die Möglichkeit haben ein Benutzerkonto zu registrieren.
+1. Als Besucher der Webseite möchte ich die Möglichkeit haben, ein Benutzerkonto zu registrieren.
 2. Als Nutzer möchte ich mich im System mit Nutzername und Passwort anmelden.
 3. Als Nutzer möchte ich meine Anmeldeinformationen (Passwort, email) ändern können.
 4. Als Nutzer möchte ich mein Nutzerkonto und alle damit verbundenen Daten endgültig löschen können.
@@ -30,7 +30,7 @@ Nachfolgendes Dokument gibt einen relevanten Einblick in die Architektur, Bewegg
 | Qualitätsziel          |        Motivation und Erläuterung                                                                            |
 |:----------------------:|:------------------------------------------------------------------------------------------------------------:|
 | Responsive Web Design   | Die Webseite soll auf möglichst allen Endgeräten problemlos und überschaubar dargestellt werden, dafür muss das Layout und Design jederzeit flexibel sein.                                                                           |
-| Einfache Bedienung/Funktionalität   | Da Clan MS von jeder beliebigen Person ohne jegliche Vorkenntnisse bedient werden können soll, ist eine selbst erklärendes GUI des Adminbereichs sowie eine einfache Aufsetzung des Systems unter Verwendung von robusten und bewährten Technologien notwendig |
+| Einfache Bedienung/Funktionalität   | Da ClanMS von jeder beliebigen Person ohne jegliche Vorkenntnisse bedient werden können soll, ist ein selbst erklärendes GUI des Adminbereichs sowie eine einfache Aufsetzung des Systems unter Verwendung von robusten und bewährten Technologien notwendig |
 | Sicherheit  | nur berechtigte Clients sollen Zugang zu bestimmten Features erhalten, zb soll nur der Admin Zugriff auf den Admin-Bereich bekommen, nur eingeloggte Clients sollen Kommentare erstellen dürfen etc.                                                                                                                 |
 | Kompatibilität | Das System soll auf jedem Webserver möglichst effizient laufen |
 | Nutzerinteraktion | Um Besuchern einen Anreiz zur Registrierung zu geben, erhalten eingeloggte Mitglieder mehr Funktionen als Gäste, zB Kommentare zu schreiben, ein Profilbild zu erstellen, etc.                                                                                                                        |
@@ -40,9 +40,9 @@ Nachfolgendes Dokument gibt einen relevanten Einblick in die Architektur, Bewegg
 
 | Wer?          |        Interesse, Bezug                                                                            |
 |:----------------------:|:------------------------------------------------------------------------------------------------------------:|
-| Das Projektteam | Das Team benötigt ein Projekt für das Modul SWEP und hat ein hohes Interesse daran, ein voll umfängliches, Bug-freies CMS für potentielle Nutzer zu entwickeln, um das Modul zu bestehen. | 
+| Das Projektteam | Das Team benötigt ein Projekt für das Modul SWEP und hat ein hohes Interesse daran, ein voll umfängliches, bugfreies CMS für potentielle Nutzer zu entwickeln, um das Modul zu bestehen. | 
 | THM | Möchte eine eigenständig entwickelte Software von den Studenten, die in Projektteams eingeteilt wurden, um ihren Lernerfolg als Team zu beurteilen und zu benoten. |
-| Potentielle Nutzer | Sind Interessenten, die selbst eine Spielergemeinschaft gründen möchten und dafür eine Webseite mit Admin Bereich ohne Programmier-Vorkenntnissen erstellen wollen. Nutzer, die einer bereits vorhandenen Spielergemeinschaft beitreten möchten und Besucher, die sich für Spielergemeinschaften interessieren, aber nicht (oder noch nicht) beitreten möchten. |
+| Potentielle Nutzer | Interessenten, die selbst eine Spielergemeinschaft gründen möchten und dafür eine Webseite mit Admin Bereich ohne Programmier-Vorkenntnissen erstellen wollen. Nutzer, die einer bereits vorhandenen Spielergemeinschaft beitreten möchten und Besucher, die sich für Spielergemeinschaften interessieren, aber nicht (oder noch nicht) beitreten möchten. |
 
 ## 2. Randbedingungen
 
@@ -51,7 +51,7 @@ Nachfolgendes Dokument gibt einen relevanten Einblick in die Architektur, Bewegg
 
 | Randbedingungen | Erläuterungen, Hintergrund |
 |:----------------------:|:------------------------------------------------------------------------------------------------------------:|
-| Moderate und unterschiedliche Hardware Ausstattung | Das Team besitzt unterschiedliche Geräte (PC’s und Laptops), auf denen Clan MS entwickelt wird |
+| Moderate und unterschiedliche Hardware Ausstattung | Das Team besitzt unterschiedliche Geräte (PC’s und Laptops), auf denen ClanMS entwickelt wird |
 | Unterschiedliche Betriebssoftware | Die Teammitglieder arbeiten mit unterschiedlicher Betriebssoftware, von Linux über Windows bis hin zu macOS |
 | Implementierung in php und Javascript | Für die Webseite werden neben HTML und CSS hauptsächlich php in der Version 7.0 und, wo benötigt, Javascript eingesetzt |
 | Bootstrap | Um sich viel Arbeit für das Layout und Design zu sparen, hat sich das Team für die Integrierung von Bootstrap entschieden | 
@@ -61,17 +61,18 @@ Nachfolgendes Dokument gibt einen relevanten Einblick in die Architektur, Bewegg
 **Team:**
 - Armin Prinz
 - Silas Waldschmidt
-- Irina Imranov
+- <s>Irina Imranov </s>
 - Sven Kwiatkowski
 - Rayan Ahmed Bhatti
 - Angela Rutkowski 
 
 **Zeitplan:**
-- Ideenerstellung sowie Projektfindung für Clan MS im Dezember 2021
+- Ideenerstellung sowie Projektfindung für ClanMS im Dezember 2021
 - Rücksprache mit Carsten Lucke, sowie Prototypen des Designs Ende Januar 2022
 - Erster Sprint Anfang Februar
 - Erster Prototyp für die Installation Ende Februar
 - fertiger Kalender und GUI für den Adminbereich, sowie erste Ideen einer Galerie im März
+- Irina Imranov hat das Entwicklungsteam im März 2022 verlassen.
 - letzte Besprechung und Feedback von Prof. Carsten Lucke am 6. April 2022
 - Projektabgabe geplant für den 17.04.2022
 
