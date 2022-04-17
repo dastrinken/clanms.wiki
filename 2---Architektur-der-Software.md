@@ -300,14 +300,14 @@ Apache übergibt den Request an PHP. PHP interpretiert diesen und führt entspre
 ClanMS besitzt eine Index-Seite als Einstiegspunkt, die als Front Controller dient.
 
 ### 6.3 Front Controller
-Der Benutzer befindet sich stets auf der Seite index.php, diese bindet sämtliche funktional notwendigen Komponenten, sowie den angeforderten Inhalt mit ein. Zu den funktionalen Komponenten zählen der Header mit integrierter Navigation und Kontrollstruktur, ein Footer mit einstellbaren Social-Media Buttons sowie alle benötigten Scripte.
+Der Benutzer befindet sich stets auf der Seite index.php, diese bindet sämtliche funktional notwendigen Komponenten, sowie den angeforderten Inhalt mit ein. Zu den funktionalen Komponenten zählen der Header mit integrierter Navigation und Kontrollstruktur, ein Footer mit einstellbaren Social-Media Buttons sowie alle benötigten Skripte.
 
 ### 6.4 Datenbankzugriff
 Durch den übergebenen GET Parameter "news" bindet PHP die Seite newsblog_functions.php in den Mainbereich der Index.php ein. Die newsblog_functions.php wiederum bindet db_functions.php ein, welche die Funktion connect_DB() aufruft. Diese stellte eine Verbindung mit der Datenbank her und liefert ein MySQLi Objekt zurück. Die Funktion showAllNews() kann dieses Objekt verwenden um eine Datenbankabfrage durchzuführen und die gelieferten Daten für die weitere Darstellung zu verarbeiten.
 
 ### 6.5 HTTP Response an den Client
-Apache nimmt die Daten entgegen und sendet einen HTTP-Response an den Browser. Der Browser rendert das Ergebnis und gibt dieses dem Benutzer in Form einer Kombination aus HTML für Inhalte, CSS für Formatierung und Javascript für interaktive Elemente aus.
-Im Browser erscheinen nun alle Newsblog Einträge aus der Datenbank in aufgelisteter Form und optisch dargestellt durch die eingebundenen Bootstrap und style.css Dateien. Javascript ermöglicht dem Benutzer weitere Informationen zu dem Event auszuklappen, zb alle vorhandenen Kommentare auszuklappen und einzusehen.
+Apache nimmt die Daten entgegen und sendet einen HTTP-Response an den Browser. Der Browser rendert das Ergebnis und gibt dieses dem Benutzer in Form einer Kombination aus HTML für Inhalte, CSS für Formatierung und JavaScript für interaktive Elemente aus.
+Im Browser erscheinen nun alle Newsblogeinträge aus der Datenbank in aufgelisteter Form, diese werden durch die eingebundenen Bootstrap und style.css Dateien grafisch dargestellt. JavaScript ermöglicht dem Benutzer weitere Informationen zu dem Blogeintrag auszuklappen, z.B. alle vorhandenen Kommentare auszuklappen und einzusehen.
 
 ### 6.6 HTTP Statuscodes
 Zusammen mit der Response sendet der Apache Server immer einen Rückgabewert. Der HTTP Statuscode 200 zeigt dem Client, dass alles in Ordnung ist und die Response problemlos verschickt wurde. Typ 403 bedeutet Forbidden und wird gesendet, wenn der Client keine Zugangsberechtigung auf die angefragten Inhalte hat. Typ 404 not found wird gesendet, wenn die Seite oder Ressource nicht gefunden werden konnte.
