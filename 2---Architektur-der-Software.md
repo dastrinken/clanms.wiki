@@ -164,15 +164,16 @@ Folgend eine kurze Beschreibung der verwendeten Technologien, diese werden in [K
 
 | Verwendete Technologie |        Beschreibung                                                                            |
 |:----------------------:|------------------------------------------------------------------------------------------------------------|
-| php   |   php ist eine Skriptsprache für das serverseitige Generieren von Webinhalte und eine gängige Methode für CM-Systeme. |
-| javascript | Ist eine objektorientierte Scriptsprache für Webanwendungen. | 
+| PHP   |   PHP ist eine Skriptsprache für das serverseitige Generieren von Webinhalte und eine gängige Methode für CM-Systeme. PHP bietet eine breite Datenbankunterstützung |
+| JavaScript | Front-End Skriptsprache. Vor allem zum generieren von Client-seitigen Inhalten wie dem Kalender verwendet.  | 
 | HTML/CSS  | Während HTML für Seiteninhalte der ClanMS Webseite zuständig ist, ist CSS für die Formatierung der Seiteninhalte zuständig  |                                                                                                       
-| Bootstrap | Bootstrap ist ein CSS Muster, das auf die Webseite angewendet wird. Einzelne Bootstrap Darstellungen werden in einer separaten style.css Datei überschrieben und angepasst |
-| jQuery | Stellt Funktionen zur DOM-Navigation und -Manipulation zur Verfügung |
-| Apache | Auf einem Apache Server wird ClanMS aufgesetzt |
+| Bootstrap | Bootstrap ist ein Frontend-CSS-Framework. Bootstrap basiert auf HTML, CSS und Javascript und bietet verschiedene HTML-Komponenten, die individuell angepasst werden können |
+| jQuery | Ist ein JavaScript Framework. Wird im Kontext des Projekts vor allem als Schnittstelle zwischen Front- und Back-End verwendet (AJAX) |
+| Apache HTTP Server | Auf einem Apache Server wird ClanMS aufgesetzt |
 | MariaDB | Ist ein Open Source Datenbankmanagement System und lässt sich leicht in sämtlichen Systemen integrieren |
-| SimpleMDE | Speichert Content in der Datenbank |
-| Parsedown | Liest Content aus der Datenbank und stellt sie in Form von HTML zur Verfügung |
+| SimpleMDE | Ein, in JavaScript geschriebener, Open-Source Markdown Editor, ermöglicht Beiträge auf der Seite als Markdown zu formatieren. |
+| Parsedown | Ein PHP Open-Source Markdown Parser, ermöglicht die Ausgabe von Markdown formatiertem Text. |
+
 
 ### 4.2 Der Aufbau der Homepage
 
