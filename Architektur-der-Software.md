@@ -223,7 +223,6 @@ _System: Clan MS_
 _Fachliche Aufteilung zB Content: Galerie, Kalender, ..
 Events braucht Informationen über Mitglieder = Abhängigkeit: Schnittstelle, um Nutzerdaten zu verwalten
 
-![Baussteinsicht](https://github.com/dastrinken/clanms/blob/main/ressources/documentation/ClanMS-Bausteinsicht.jpg)
 
 ## 5.1 Bausteinsicht Verfeinerungsebene 1
 
