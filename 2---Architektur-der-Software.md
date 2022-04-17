@@ -154,7 +154,7 @@ Die Datenbank ist die Voraussetzung für den Webseitenbetreiber, um Inhalte dari
 Der Webseitenbetreiber setzt ClanMS inklusive Datenbank auf einem Apache Webserver auf und kann Inhalte durch die Admin-GUI ohne jegliche Programmierkenntnisse verwalten. Sämtliche Inhalte, die sich durch den Admin verwalten lassen, werden in MariaDB, einem Open Source DBMS gespeichert. 
 Mit Hilfe von Bootstrap wird die Struktur und Darstellung der Inhalte definiert.
   
-Folgend eine kurze Beschreibung der verwendeten Technologien, diese werden in [Kapitel 9 Architekurentscheidungen] (https://github.com/dastrinken/clanms/wiki/Architektur-der-Software#9-architekturentscheidungen) weiter ausgeführt.
+Folgend eine kurze Beschreibung der verwendeten Technologien, diese werden in [Kapitel 9 Architekurentscheidungen](https://github.com/dastrinken/clanms/wiki/2---Architektur-der-Software#9-architekturentscheidungen) weiter ausgeführt.
 
 
 | Verwendete Technologie |        Beschreibung                                                                            |
